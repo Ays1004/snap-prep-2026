@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SNAP 2026 Exam Portal">
+  <rect width="64" height="64" rx="14" fill="#101a35"/>
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#4f46e5" stroke-width="2" opacity=".85"/>
+  <text x="28" y="43" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" fill="#ffffff" text-anchor="middle">S</text>
+  <text x="47" y="51" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="800" fill="#f59e0b" text-anchor="middle">26</text>
+</svg>

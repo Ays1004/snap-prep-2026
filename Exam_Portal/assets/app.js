@@ -532,6 +532,10 @@ document.getElementById('nav-practice').textContent=BANK.length.toLocaleString()
 document.getElementById('sideCountdown').textContent=daysLeft();
 document.getElementById('examPill').textContent=daysLeft();
 document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('sidebar').classList.toggle('open'));
+document.querySelectorAll('.nav-item').forEach(b=>b.addEventListener('click',()=>{
+  navigate(b.dataset.route);
+  document.getElementById('sidebar').classList.remove('open');
+}));
 document.getElementById('searchForm').addEventListener('submit',e=>{
   e.preventDefault(); const v=document.getElementById('searchInput').value.trim();
   if(v) navigate('#/search/'+encodeURIComponent(v));
