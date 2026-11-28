@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Offline SNAP 2026 exam preparation portal — mocks, practice, PYQs, revision and study planner.">
+  <title>SNAP 2026 · Exam Portal</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">SNAP<span>26</span></div>
+        <div class="brand-sub">Exam Portal</div>
+      </div>
+      <nav class="nav" id="nav">
+        <button class="nav-item" data-route="#/">🏠 <span>Dashboard</span></button>
+        <button class="nav-item" data-route="#/mocks">📝 <span>Mock Tests</span><small id="nav-mocks">10</small></button>
+        <button class="nav-item" data-route="#/practice">🧠 <span>Practice Bank</span><small id="nav-practice">1250</small></button>
+        <button class="nav-item" data-route="#/pyq">🗂️ <span>Previous Year Qs</span></button>
+        <button class="nav-item" data-route="#/revision">⚡ <span>Revision</span></button>
+        <button class="nav-item" data-route="#/planner">📅 <span>Study Planner</span></button>
+        <button class="nav-item" data-route="#/resources">📚 <span>Resources</span></button>
+      </nav>
+      <div class="sidebar-foot">
+        <div class="countdown-mini" id="sideCountdown">—</div>
+        <button class="ghost-btn" id="resetProgress">Reset progress</button>
+        <p class="small-note">100% offline · Your progress stays in this browser.</p>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+        <form class="search-form" id="searchForm">
+          <input type="search" id="searchInput" placeholder="Search questions and study notes…" autocomplete="off">
+          <button type="submit" aria-label="Search">⌕</button>
+        </form>
+        <div class="topbar-right">
+          <span class="pill" id="examPill">SNAP 2026</span>
+          <span class="avatar" title="Student">S</span>
+        </div>
+      </header>
+
+      <main id="view" class="view"></main>
+      <footer class="footer">
+        <span>Built for the official SNAP 2026 pattern · 4 sections · 60 questions · 60 minutes</span>
+        <span>All questions are original study material, not actual exam papers.</span>
+      </footer>
+    </div>
+  </div>
+  <div id="toast" class="toast"></div>
+
+  <script src="data/questions.js"></script>
+  <script src="data/docs.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

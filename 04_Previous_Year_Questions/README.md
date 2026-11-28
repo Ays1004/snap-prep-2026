@@ -1,0 +1,45 @@
+# Previous Year Questions (PYQ) Repository
+
+## Purpose and rules
+
+This folder is a **provenance-first** PYQ repository. It is deliberately conservative: an incorrect "official PYQ" label is worse than no question at all.
+
+### Mandatory label for every question
+
+| Label | Meaning | Admitted to verified collection? |
+|---|---|---|
+| **Official PYQ** | Directly traceable to an SIU-released paper/bulletin with source URL | ✅ Yes |
+| **Memory-based PYQ** | Recalled by a test-taker; source and year recorded | ❌ No (separate section) |
+| **Reconstructed PYQ** | Rebuilt from secondhand reports; limitations disclosed | ❌ No (separate section) |
+| **Unverified question** | Origin unknown | ❌ No — excluded entirely |
+
+### Research outcome for this build (honest disclosure)
+
+During the 29 Nov 2026 research window:
+- The official SNAP site and bulletin were accessible, but they **do not host downloadable previous-year question papers**.
+- Web search was unavailable (HTTP 402), so reputable third-party PYQ pages could not be retrieved and individually verified.
+- **Therefore: 0 questions are admitted to the Verified PYQ collection in this build.** No question has been fabricated and labelled as a real SNAP PYQ.
+
+This is a limitation, not a failure of the study system: the workspace substitutes **a large original practice bank and 10 full mocks**, and gives you a ready-to-use intake process for adding genuine PYQs later.
+
+### Folder guide
+
+| Path | Contents |
+|---|---|
+| [Verified_PYQs/](Verified_PYQs/README.md) | Empty by design; contains the intake template and admission rules |
+| [Reconstructed_and_Unverified/](Reconstructed_and_Unverified/README.md) | Clearly-labelled illustrative questions; never to be cited as official |
+| [2025/](2025/README.md) … [2021/](2021/README.md) | Year-wise intake files with provenance status per year |
+| [Topic_Wise_PYQs/](Topic_Wise_PYQs/README.md) | Topic taxonomy and how to file a question |
+| [PYQ_Analysis.md](PYQ_Analysis.md) | Trend analysis with explicit evidence-strength labels |
+
+### How to add a genuine PYQ later
+
+1. Copy the question into the correct `20XX/` folder using the entry template in [Verified_PYQs/README.md](Verified_PYQs/README.md).
+2. Fill **every** provenance field, including the exact source URL and date accessed.
+3. If you cannot fill the source URL, it is **Unverified** — put it in `Reconstructed_and_Unverified/`.
+4. Add the topic tag to [Topic_Wise_PYQs/README.md](Topic_Wise_PYQs/README.md).
+5. Update the counts in [PYQ_Analysis.md](PYQ_Analysis.md) and [PROJECT_STATUS.md](../PROJECT_STATUS.md).
+
+### Copyright
+
+Do not reproduce entire copyrighted papers without authorisation. Prefer a short sourced representation + link to the original source.
