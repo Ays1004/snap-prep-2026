@@ -29,6 +29,8 @@ An **offline, self-contained website** that turns the study workspace into a cli
 - **In-app Markdown reader** — every `.md` file in the workspace renders as a formatted page (tables, headings, lists, collapsible answers, internal links). Clicking a link inside a note opens the next note inside the portal.
 - **Timed quizzes** — 60-minute mock mode or custom 20-question practice sets. Flags, question navigator, auto-submit at time-up, score with negative marking, full review with explanations.
 - **Progress tracking** — answers, flagged questions and attempt history are saved in your browser's `localStorage`. Use *Reset progress* in the sidebar to clear.
+- **Dark mode** — the ☀️/🌙 button in the top bar switches theme and remembers your choice.
+- **Clickable document rows** — in *Study Material*, click anywhere on a file row (or press Enter when focused) to open the note; the **Open →** link is just a visual cue.
 - **Global search** — type in the top bar and press Enter.
 
 ## Files

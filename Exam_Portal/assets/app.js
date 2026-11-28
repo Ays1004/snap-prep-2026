@@ -19,6 +19,12 @@ function loadProgress(){
 }
 let prog = Object.assign({seen:{}, answers:{}, flagged:{}, attempts:[]}, loadProgress());
 function saveProgress(){ try{ localStorage.setItem(PKEY, JSON.stringify(prog)); }catch(e){} }
+function applyTheme(){
+  const dark = prog.theme==='dark';
+  document.body.classList.toggle('dark',dark);
+  const b=document.getElementById('themeBtn');
+  if(b){ b.textContent = dark?'☀️':'🌙'; b.title = dark?'Switch to light mode':'Switch to dark mode'; }
+}
 function toast(msg){
   const el=document.getElementById('toast');
   el.textContent=msg; el.classList.add('show');
@@ -277,7 +283,7 @@ function renderMaterial(prefix){
   }).join('');
   const fileRows = files.map(p=>{
     const name=p.split('/').pop(); const [type,cls]=docType(p);
-    return `<div class="file-row" data-mat-name="${esc(name+' '+p)}">
+    return `<div class="file-row" data-mat-name="${esc(name+' '+p)}" data-open="${encodeURIComponent(p)}" tabindex="0" role="button" title="Open ${esc(name)}">
       <span style="font-size:17px">📄</span>
       <div style="flex:1;min-width:0"><div class="f-name">${esc(name)}</div><div class="f-path">${esc(p.replace(/\//g,' / '))}</div></div>
       <span class="badge ${cls}">${type}</span>
@@ -298,6 +304,13 @@ function renderMaterial(prefix){
     const q=e.target.value.toLowerCase();
     view.querySelectorAll('[data-mat-name]').forEach(el=>{
       el.style.display = el.dataset.matName.toLowerCase().includes(q)?'':'none';
+    });
+  });
+  view.querySelectorAll('[data-open]').forEach(row=>{
+    const open=()=>navigate('#/doc/'+row.dataset.open);
+    row.addEventListener('click',open);
+    row.addEventListener('keydown',e=>{
+      if(e.key==='Enter'||e.key===' '){ e.preventDefault(); open(); }
     });
   });
 }
@@ -614,6 +627,10 @@ document.getElementById('nav-practice').textContent=BANK.length.toLocaleString()
 document.getElementById('sideCountdown').textContent=daysLeft();
 document.getElementById('examPill').textContent=daysLeft();
 document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('sidebar').classList.toggle('open'));
+document.getElementById('themeBtn').addEventListener('click',()=>{
+  prog.theme = prog.theme==='dark' ? 'light' : 'dark';
+  saveProgress(); applyTheme();
+});
 document.querySelectorAll('.nav-item').forEach(b=>b.addEventListener('click',()=>{
   navigate(b.dataset.route);
   document.getElementById('sidebar').classList.remove('open');
@@ -624,7 +641,8 @@ document.getElementById('searchForm').addEventListener('submit',e=>{
 });
 document.getElementById('resetProgress').addEventListener('click',()=>{
   if(!confirm('Clear all quiz attempts and question progress stored in this browser?')) return;
-  prog={seen:{},answers:{},flagged:{},attempts:[]}; saveProgress(); toast('Progress reset.'); route();
+  prog={seen:{},answers:{},flagged:{},attempts:[]}; saveProgress(); applyTheme(); toast('Progress reset.'); route();
 });
+applyTheme();
 route();
 })();
