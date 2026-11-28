@@ -15,8 +15,9 @@ An **offline, self-contained website** that turns the study workspace into a cli
 | Area | What you can do |
 |---|---|
 | **Dashboard** | Quick stats, countdown to Test 1, jump cards, your progress |
+| **Study Material** | Browse all 193 Markdown documents by their workspace folder structure (subjects, PYQs, mocks, revision, planner), filter within a folder and open any file in the reader |
 | **Mock Tests** | All 20 mocks: question paper, answer key, detailed solutions, analysis sheet, **plus a 60-minute timed quiz** with −0.25 marking |
-| **Practice Bank** | Filter 1,250 original questions by section, topic and difficulty; show/hide answers; start a 20-question timed set |
+| **Practice Bank** | Filter the original questions by section, topic and difficulty; show/hide answers; start a 20-question timed set |
 | **Previous Year Qs** | Honest PYQ status, year-wise table, provenance rules and all repository documents |
 | **Revision** | All 6 revision documents + section revision maps + full formula sheet |
 | **Study Planner** | 14-day master plan, checklist, CSV trackers and mock analysis method |

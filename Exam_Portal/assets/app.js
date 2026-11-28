@@ -160,6 +160,7 @@ function route(){
   const nav = r.split('/')[1] || '';
   document.querySelectorAll('.nav-item').forEach(b=>b.classList.toggle('active', b.dataset.route==='#/'+nav || (nav===''&&b.dataset.route==='#/')));
   if(r==='/'||r==='') return renderDashboard();
+  if(r.startsWith('/material')) return renderMaterial(r.startsWith('/material/')?decodeURIComponent(r.slice(10)):'');
   if(r.startsWith('/mocks')) return renderMocks();
   if(r.startsWith('/mock/')) return renderMockDetail(r.split('/')[2]);
   if(r.startsWith('/practice')) return renderPractice();
@@ -196,6 +197,7 @@ function renderDashboard(){
     </div>
     <h2>Jump in</h2>
     <div class="grid cols-3">
+      ${card('📖','Study Material','Browse every study note by subject folder — Quant, LR, English, Ethics and more.','#/material','Browse notes')}
       ${card('📝','Mock Tests','20 full 60-question papers with keys, solutions and analysis.','#/mocks','Open mocks')}
       ${card('🧠','Practice Bank','Browse 650 practice questions by section, topic and difficulty, or start a timed set.','#/practice','Browse questions')}
       ${card('🗂️','Previous Year Qs','Provenance-first PYQ framework. No fabricated papers — see the honest status.','#/pyq','Inspect PYQs')}
@@ -219,6 +221,85 @@ function card(icon,title,text,href,cta){
 }
 function bindGo(){
   view.querySelectorAll('[data-go]').forEach(el=>el.addEventListener('click',()=>navigate(el.dataset.go)));
+}
+
+/* ---------------- study material browser ---------------- */
+const FOLDER_INFO = {
+  '00_Exam_Overview':['🧭','Official pattern, syllabus, marking scheme, dates and strategy.'],
+  '01_Quantitative_Aptitude':['🔢','Arithmetic, algebra, geometry, number system, modern maths and DI notes.'],
+  '02_Analytical_and_Logical_Reasoning':['🧩','Arrangements, relations, coding, syllogisms, puzzles and deductions.'],
+  '03_English_and_Verbal_Ability':['✍️','Grammar, vocabulary, RC, para jumbles, idioms and verbal reasoning.'],
+  '04_Previous_Year_Questions':['🗂️','Provenance framework, PYQ analysis and year-wise source pointers.'],
+  '05_Practice_Question_Banks':['🧠','Original question bank files, grouped by section.'],
+  '06_Mock_Tests':['📝','Full-length mock papers, answer keys, solutions and analysis sheets.'],
+  '07_Revision':['⚡','Quick-revision sheets for daily, weekly and final-day study.'],
+  '08_Study_Planner':['📅','Study plan, checklists, progress reviews and CSV trackers.'],
+  '09_Resources':['📚','Official sources, books, free resources and citation log.'],
+  '10_Ethics_Morality_and_Values':['⚖️','New official 2026 section: principles, business ethics and scenarios.'],
+  'Exam_Portal':['🌐','This website. Created after the original build; excluded from the library.']
+};
+function folderIcon(name){ return (FOLDER_INFO[name]||['📁'])[0]; }
+function folderDesc(name){ return (FOLDER_INFO[name]||['📁','Study notes and reference documents.'])[1]; }
+function docCount(prefix){ return Object.keys(DOCS).filter(p=>p.startsWith(prefix+'/')).length; }
+function docType(path){
+  const t=DOCS[path]||'';
+  if(/## 1\. Concept/.test(t)) return ['Topic note','official'];
+  if(/Answer Key/.test(path)) return ['Answer key',''];
+  if(/Solutions/.test(path)) return ['Solutions',''];
+  if(/Question_Paper/.test(path)) return ['Question paper',''];
+  if(/Revision|Quick Revision|Formula_Sheet|Vocabulary_Quick/.test(path)) return ['Revision',''];
+  if(/Tracker|\.csv/.test(path)) return ['Tracker',''];
+  if(/README/.test(path)) return ['Guide',''];
+  return ['Document',''];
+}
+function treeAt(prefix){
+  const folders=new Set(), files=[];
+  for(const p of Object.keys(DOCS).sort()){
+    if(prefix){ if(!p.startsWith(prefix+'/')) continue; }
+    const rest = prefix ? p.slice(prefix.length+1) : p;
+    const parts=rest.split('/');
+    if(parts.length===1) files.push(p); else folders.add(parts[0]);
+  }
+  return {folders:[...folders].sort(), files};
+}
+function renderMaterial(prefix){
+  prefix = prefix||'';
+  const isRoot=!prefix;
+  const {folders,files}=treeAt(prefix);
+  const parts = prefix ? prefix.split('/') : [];
+  const crumb = `<div class="crumb"><a href="#/material">Study Material</a>${parts.map((p,i)=>' / '+(i===parts.length-1?esc(p):`<a href="#/material/${encodeURIComponent(parts.slice(0,i+1).join('/'))}">${esc(p)}</a>`)).join('')}</div>`;
+  const folderCards = folders.map(name=>{
+    const full = prefix?prefix+'/'+name:name;
+    return `<a class="card folder-card" data-mat-name="${esc(name)}" href="#/material/${encodeURIComponent(full)}" style="display:block">
+      <span class="card-icon">${folderIcon(name)}</span><h3>${esc(name)}</h3>
+      <p>${esc(folderDesc(name))}</p><span class="badge">${docCount(full)} documents →</span>
+    </a>`;
+  }).join('');
+  const fileRows = files.map(p=>{
+    const name=p.split('/').pop(); const [type,cls]=docType(p);
+    return `<div class="file-row" data-mat-name="${esc(name+' '+p)}">
+      <span style="font-size:17px">📄</span>
+      <div style="flex:1;min-width:0"><div class="f-name">${esc(name)}</div><div class="f-path">${esc(p.replace(/\//g,' / '))}</div></div>
+      <span class="badge ${cls}">${type}</span>
+      <a class="btn small secondary" href="#/doc/${encodeURIComponent(p)}">Open →</a>
+    </div>`;
+  }).join('');
+  view.innerHTML=`<div class="eyebrow">Workspace library</div>
+    <h1>${isRoot?'Study Material':esc(parts[parts.length-1])}</h1>
+    <p class="subtitle">${isRoot?'Every note and document in this workspace, organised by folder. Open any file in the built-in reader.':esc(folderDesc(parts[parts.length-1]))}</p>
+    ${crumb}
+    <div class="filters"><input id="matSearch" placeholder="Filter folders and files in this view…"></div>
+    ${!isRoot?`<p style="font-size:12px;margin-top:0"><a href="#/material">← All folders</a></p>`:''}
+    ${folders.length?`<h2>Folders (${folders.length})</h2><div class="grid cols-3">${folderCards}</div>`:''}
+    ${files.length?`<h2>Documents (${files.length})</h2>${fileRows}`:''}
+    ${!folders.length&&!files.length?'<div class="empty">Nothing here yet.</div>':''}`;
+  const s=document.getElementById('matSearch');
+  s.addEventListener('input',e=>{
+    const q=e.target.value.toLowerCase();
+    view.querySelectorAll('[data-mat-name]').forEach(el=>{
+      el.style.display = el.dataset.matName.toLowerCase().includes(q)?'':'none';
+    });
+  });
 }
 
 function renderMocks(){
@@ -527,6 +608,7 @@ function renderResult(){
 }
 
 /* ---------------- boot ---------------- */
+document.getElementById('nav-material').textContent=String(Object.keys(DOCS).length);
 document.getElementById('nav-mocks').textContent=String(Object.keys(MOCKS).length);
 document.getElementById('nav-practice').textContent=BANK.length.toLocaleString();
 document.getElementById('sideCountdown').textContent=daysLeft();
