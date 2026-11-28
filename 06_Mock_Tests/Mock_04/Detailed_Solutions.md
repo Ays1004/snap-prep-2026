@@ -4,278 +4,265 @@
 
 ## General English
 
-### Q1 — Grammar `Easy` — answer (A)
+### Q1 — Vocabulary `Easy` — answer (D)
 
-Choose the correct determiner: '___ information was useful.'
+Choose the antonym of 'Consequence'.
 
-- (A) The
-- (B) No article
-- (C) An
-- (D) A
+- (A) Outcome
+- (B) Effect
+- (C) Result
+- (D) Cause
 
-**Answer: (A)** — 'The' is correct — check countability, sound and definiteness.
-
-*Shortcut / technique:* Uncountables take no a/an.
-
-### Q2 — Analogies `Easy` — answer (C)
-
-Carpenter : Saw :: Writer : ?
-
-- (A) Carpenter
-- (B) Saw
-- (C) Pen
-- (D) Water
-
-**Answer: (C)** — The relationship between 'Carpenter' and 'Saw' also links 'Writer' to 'Pen'.
-
-*Shortcut / technique:* State the relationship in a sentence.
-
-### Q3 — Vocabulary `Easy` — answer (B)
-
-Choose the antonym of 'Rapid'.
-
-- (A) Fast
-- (B) Slow
-- (C) Quick
-- (D) Swift
-
-**Answer: (B)** — 'Rapid' means the opposite of 'Slow'.
+**Answer: (D)** — 'Consequence' means the opposite of 'Cause'.
 
 *Shortcut / technique:* Think of a scale and pick the opposite end.
+
+### Q2 — Vocabulary `Easy` — answer (A)
+
+Choose the antonym of 'Generous'.
+
+- (A) Stingy
+- (B) Charitable
+- (C) Liberal
+- (D) Kind
+
+**Answer: (A)** — 'Generous' means the opposite of 'Stingy'.
+
+*Shortcut / technique:* Think of a scale and pick the opposite end.
+
+### Q3 — Vocabulary `Easy` — answer (A)
+
+Choose the word most similar in meaning to 'Abundant'.
+
+- (A) Plentiful
+- (B) Limited
+- (C) Scarce
+- (D) Meagre
+
+**Answer: (A)** — 'Abundant' means 'Plentiful'. The other options have different or opposite senses.
+
+*Shortcut / technique:* Check connotation and register.
 
 ### Q4 — Vocabulary `Easy` — answer (D)
 
-Choose the antonym of 'Bolster'.
+Choose the word most similar in meaning to 'Intensify'.
 
-- (A) Strengthen
-- (B) Aid
-- (C) Support
-- (D) Undermine
+- (A) Calm
+- (B) Reduce
+- (C) Diminish
+- (D) Escalate
 
-**Answer: (D)** — 'Bolster' means the opposite of 'Undermine'.
+**Answer: (D)** — 'Intensify' means 'Escalate'. The other options have different or opposite senses.
 
-*Shortcut / technique:* Think of a scale and pick the opposite end.
+*Shortcut / technique:* Check connotation and register.
 
-### Q5 — Para Jumbles `Moderate` — answer (B)
-
-Arrange these sentences into a coherent paragraph:
-(B) He was working on bacteria. (C) It killed the bacteria. (D) This discovery changed medicine. (A) Fleming noticed a mould.
-
-- (A) Fleming noticed a mould. This discovery changed medicine. It killed the bacteria. He was working on bacteria.
-- (B) He was working on bacteria. Fleming noticed a mould. It killed the bacteria. This discovery changed medicine.
-- (C) It killed the bacteria. Fleming noticed a mould. This discovery changed medicine. He was working on bacteria.
-- (D) This discovery changed medicine. It killed the bacteria. He was working on bacteria. Fleming noticed a mould.
-
-**Answer: (B)** — Correct order: He was working on bacteria. Fleming noticed a mould. It killed the bacteria. This discovery changed medicine.. The first sentence introduces the topic; pronouns and connectors fix the rest.
-
-*Shortcut / technique:* Find the anchor, then pronoun/connector pairs.
-
-### Q6 — Reading Comprehension `Moderate` — answer (D)
-
-Passage: A small shop owner began accepting digital payments after customers asked for it. Sales rose, but so did complaints about transaction failures. She responded by keeping a cash option and displaying a help number, which restored customer confidence.
-
-Question: How did she respond?
-
-- (A) Stopped digital payments
-- (B) Raised prices
-- (C) Closed the shop
-- (D) Kept cash and displayed a help number
-
-**Answer: (D)** — The final sentence describes the response.
-
-*Shortcut / technique:* Read the questions first, then the passage for targeted information.
-
-### Q7 — Para Jumbles `Moderate` — answer (A)
+### Q5 — Para Jumbles `Moderate` — answer (A)
 
 Arrange these sentences into a coherent paragraph:
-(C) Finally it arrived at 6 p.m. (A) We waited at the platform. (B) The train was late. (D) We boarded it quickly.
+(A) We waited at the platform. (B) The train was late. (D) We boarded it quickly. (C) Finally it arrived at 6 p.m.
 
 - (A) We waited at the platform. The train was late. Finally it arrived at 6 p.m. We boarded it quickly.
-- (B) The train was late. We waited at the platform. Finally it arrived at 6 p.m. We boarded it quickly.
-- (C) The train was late. We waited at the platform. We boarded it quickly. Finally it arrived at 6 p.m.
-- (D) Finally it arrived at 6 p.m. The train was late. We waited at the platform. We boarded it quickly.
+- (B) We waited at the platform. We boarded it quickly. Finally it arrived at 6 p.m. The train was late.
+- (C) Finally it arrived at 6 p.m. We waited at the platform. The train was late. We boarded it quickly.
+- (D) We boarded it quickly. We waited at the platform. The train was late. Finally it arrived at 6 p.m.
 
 **Answer: (A)** — Correct order: We waited at the platform. The train was late. Finally it arrived at 6 p.m. We boarded it quickly.. The first sentence introduces the topic; pronouns and connectors fix the rest.
 
 *Shortcut / technique:* Find the anchor, then pronoun/connector pairs.
 
-### Q8 — Grammar `Moderate` — answer (D)
+### Q6 — Para Jumbles `Moderate` — answer (A)
 
-Choose the correct form: 'She ___ for the exam since morning.'
+Arrange these sentences into a coherent paragraph:
+(D) This discovery changed medicine. (B) He was working on bacteria. (A) Fleming noticed a mould. (C) It killed the bacteria.
 
-- (A) is studying
-- (B) studies
-- (C) was studying
-- (D) has been studying
+- (A) He was working on bacteria. Fleming noticed a mould. It killed the bacteria. This discovery changed medicine.
+- (B) This discovery changed medicine. It killed the bacteria. Fleming noticed a mould. He was working on bacteria.
+- (C) He was working on bacteria. It killed the bacteria. This discovery changed medicine. Fleming noticed a mould.
+- (D) This discovery changed medicine. Fleming noticed a mould. He was working on bacteria. It killed the bacteria.
 
-**Answer: (D)** — The correct form is 'has been studying' — match the tense to the time marker.
+**Answer: (A)** — Correct order: He was working on bacteria. Fleming noticed a mould. It killed the bacteria. This discovery changed medicine.. The first sentence introduces the topic; pronouns and connectors fix the rest.
 
-*Shortcut / technique:* Since/for → perfect tense.
+*Shortcut / technique:* Find the anchor, then pronoun/connector pairs.
 
-### Q9 — Fill in the Blanks `Difficult` — answer (C)
+### Q7 — Para Jumbles `Moderate` — answer (A)
 
-Choose the word that best fills the blank: 'The evidence was ___ and the case was dismissed.'
+Arrange these sentences into a coherent paragraph:
+(B) The train was late. (C) Finally it arrived at 6 p.m. (A) We waited at the platform. (D) We boarded it quickly.
 
-- (A) solid
-- (B) robust
-- (C) flimsy
-- (D) sturdy
+- (A) We waited at the platform. The train was late. Finally it arrived at 6 p.m. We boarded it quickly.
+- (B) We waited at the platform. Finally it arrived at 6 p.m. We boarded it quickly. The train was late.
+- (C) The train was late. We waited at the platform. We boarded it quickly. Finally it arrived at 6 p.m.
+- (D) Finally it arrived at 6 p.m. The train was late. We boarded it quickly. We waited at the platform.
 
-**Answer: (C)** — 'flimsy' fits both grammar and meaning in the sentence.
+**Answer: (A)** — Correct order: We waited at the platform. The train was late. Finally it arrived at 6 p.m. We boarded it quickly.. The first sentence introduces the topic; pronouns and connectors fix the rest.
 
-*Shortcut / technique:* Identify the required part of speech first.
+*Shortcut / technique:* Find the anchor, then pronoun/connector pairs.
 
-### Q10 — Reading Comprehension `Difficult` — answer (B)
+### Q8 — Para Jumbles `Moderate` — answer (B)
 
-Passage: Reading for pleasure declines when screens dominate leisure time. Educators argue that sustained reading builds attention span and empathy, skills that short-form content may not nurture. Schools that protect a daily reading period report better writing among students.
+Arrange these sentences into a coherent paragraph:
+(B) It would bypass the town. (A) A new road was proposed. (C) Some residents objected. (D) The plan was eventually revised.
 
-Question: According to educators, sustained reading builds
+- (A) A new road was proposed. The plan was eventually revised. Some residents objected. It would bypass the town.
+- (B) A new road was proposed. It would bypass the town. Some residents objected. The plan was eventually revised.
+- (C) It would bypass the town. Some residents objected. A new road was proposed. The plan was eventually revised.
+- (D) The plan was eventually revised. It would bypass the town. Some residents objected. A new road was proposed.
 
-- (A) Only vocabulary
-- (B) Attention span and empathy
-- (C) Physical fitness
-- (D) Speed and memory
+**Answer: (B)** — Correct order: A new road was proposed. It would bypass the town. Some residents objected. The plan was eventually revised.. The first sentence introduces the topic; pronouns and connectors fix the rest.
 
-**Answer: (B)** — Directly stated in the second sentence.
+*Shortcut / technique:* Find the anchor, then pronoun/connector pairs.
+
+### Q9 — Reading Comprehension `Difficult` — answer (A)
+
+Passage: A local cooperative decided to sell produce directly to consumers instead of through intermediaries. Farmers received a larger share of the final price, and consumers paid less. However, the cooperative had to invest in storage and delivery, which reduced some of the gains.
+
+Question: The word 'intermediaries' most nearly means
+
+- (A) middlemen
+- (B) suppliers
+- (C) farmers
+- (D) customers
+
+**Answer: (A)** — Intermediaries sit between producer and consumer.
 
 *Shortcut / technique:* Read the questions first, then the passage for targeted information.
 
+### Q10 — Para Jumbles `Difficult` — answer (A)
+
+Arrange these sentences into a coherent paragraph:
+(D) Farmers welcomed the decision. (B) The reservoir filled quickly. (C) Authorities relaxed restrictions. (A) Rainfall was heavy in July.
+
+- (A) Rainfall was heavy in July. The reservoir filled quickly. Authorities relaxed restrictions. Farmers welcomed the decision.
+- (B) Authorities relaxed restrictions. Rainfall was heavy in July. The reservoir filled quickly. Farmers welcomed the decision.
+- (C) Authorities relaxed restrictions. The reservoir filled quickly. Farmers welcomed the decision. Rainfall was heavy in July.
+- (D) Rainfall was heavy in July. Authorities relaxed restrictions. The reservoir filled quickly. Farmers welcomed the decision.
+
+**Answer: (A)** — Correct order: Rainfall was heavy in July. The reservoir filled quickly. Authorities relaxed restrictions. Farmers welcomed the decision.. The first sentence introduces the topic; pronouns and connectors fix the rest.
+
+*Shortcut / technique:* Find the anchor, then pronoun/connector pairs.
+
 ## Analytical & Logical Reasoning
 
-### Q11 — Coding & Decoding `Easy` — answer (B)
+### Q11 — Sequences & Series `Easy` — answer (B)
 
-In a code, 'COLD' is written as 'GSPH'. Using the same rule, how is 'ROAD' written?
+Find the next pair: PN, QO, RP, SQ, ?
 
-- (A) URDG
-- (B) VSEH
-- (C) WTFI
-- (D) XUGJ
+- (A) UR
+- (B) TR
+- (C) QS
+- (D) TS
 
-**Answer: (B)** — Each letter is shifted by 4 places (wrap Z→A): ROAD → VSEH.
+**Answer: (B)** — First letters advance by 1; second letters advance by 1 (with wrap Z→A). Next = TR.
+
+*Shortcut / technique:* Convert letters to A=1…Z=26.
+
+### Q12 — Coding & Decoding `Easy` — answer (A)
+
+In a code, 'TREE' is written as 'SQDD'. Using the same rule, how is 'RED' written?
+
+- (A) QDC
+- (B) PCB
+- (C) SFE
+- (D) RED
+
+**Answer: (A)** — Each letter is shifted by -1 places (wrap Z→A): RED → QDC.
 
 *Shortcut / technique:* Find the shift from the example, then apply it to the new word.
 
-### Q12 — Clocks & Calendars `Easy` — answer (A)
+### Q13 — Coding & Decoding `Easy` — answer (D)
 
-If today is Tuesday, what day will it be after 68 days?
+In a code, 'NEWS' is written as 'LCUQ'. Using the same rule, how is 'ROSE' written?
 
-- (A) Sunday
-- (B) Saturday
-- (C) Tuesday
-- (D) Monday
+- (A) ROSE
+- (B) OLPB
+- (C) QNRD
+- (D) PMQC
 
-**Answer: (A)** — 68 mod 7 = 5; Tuesday + 5 days = Sunday.
+**Answer: (D)** — Each letter is shifted by -2 places (wrap Z→A): ROSE → PMQC.
 
-*Shortcut / technique:* Use n mod 7.
+*Shortcut / technique:* Find the shift from the example, then apply it to the new word.
 
-### Q13 — Seating Arrangements `Easy` — answer (D)
+### Q14 — Seating Arrangements `Easy` — answer (C)
 
-Five people — Meera, Ishita, Aman, Nikhil, Tara — sit in a row.
-(i) Meera is at the left end.
-(ii) Ishita sits immediately to the right of Meera.
-(iii) Aman sits in the middle.
-(iv) Nikhil sits immediately to the left of Tara.
+Five people — Arjun, Sana, Rohan, Kabir, Vikram — sit in a row.
+(i) Arjun is at the left end.
+(ii) Sana sits immediately to the right of Arjun.
+(iii) Rohan sits in the middle.
+(iv) Kabir sits immediately to the left of Vikram.
 Who sits at the right end?
 
-- (A) Aman
-- (B) Ishita
-- (C) Meera
-- (D) Tara
+- (A) Arjun
+- (B) Rohan
+- (C) Vikram
+- (D) Sana
 
-**Answer: (D)** — Fill slots 1–5: Meera at 1, Ishita at 2, Aman at 3, Nikhil at 4, Tara at 5. Right end = Tara.
+**Answer: (C)** — Fill slots 1–5: Arjun at 1, Sana at 2, Rohan at 3, Kabir at 4, Vikram at 5. Right end = Vikram.
 
 *Shortcut / technique:* Draw the five slots.
 
-### Q14 — Visual & Spatial Reasoning `Easy` — answer (C)
+### Q15 — Visual & Spatial Reasoning `Easy` — answer (A)
 
-What is the mirror image of the word 'BOOK'?
+What is the mirror image of the word 'CAT'?
 
-- (A) Completely unchanged
-- (B) Same order, vertically inverted letters
-- (C) Reversed order with left–right flipped: KOOB
-- (D) Rotated 180 degrees
+- (A) Reversed order with left–right flipped: TAC
+- (B) Completely unchanged
+- (C) Rotated 180 degrees
+- (D) Same order, vertically inverted letters
 
-**Answer: (C)** — A mirror image reverses left and right and the order of letters.
+**Answer: (A)** — A mirror image reverses left and right and the order of letters.
 
 *Shortcut / technique:* Mirror ↔ left/right; water ↔ top/bottom.
 
-### Q15 — Clocks & Calendars `Easy` — answer (A)
+### Q16 — Seating Arrangements `Easy` — answer (D)
 
-If today is Monday, what day will it be after 70 days?
+Five people — Ravi, Sana, Priya, Vikram, Kriti — sit in a row.
+(i) Ravi is at the left end.
+(ii) Sana sits immediately to the right of Ravi.
+(iii) Priya sits in the middle.
+(iv) Vikram sits immediately to the left of Kriti.
+Who sits at the right end?
 
-- (A) Monday
-- (B) Wednesday
-- (C) Sunday
-- (D) Tuesday
+- (A) Sana
+- (B) Ravi
+- (C) Priya
+- (D) Kriti
 
-**Answer: (A)** — 70 mod 7 = 0; Monday + 0 days = Monday.
+**Answer: (D)** — Fill slots 1–5: Ravi at 1, Sana at 2, Priya at 3, Vikram at 4, Kriti at 5. Right end = Kriti.
 
-*Shortcut / technique:* Use n mod 7.
+*Shortcut / technique:* Draw the five slots.
 
-### Q16 — Coding & Decoding `Easy` — answer (B)
+### Q17 — Seating Arrangements `Easy` — answer (D)
 
-If 'SUN' is coded as 'NUS', what is the code for 'SUN'?
+Five people — Vikram, Ishita, Neha, Arjun, Meera — sit in a row.
+(i) Vikram is at the left end.
+(ii) Ishita sits immediately to the right of Vikram.
+(iii) Neha sits in the middle.
+(iv) Arjun sits immediately to the left of Meera.
+Who sits at the right end?
 
-- (A) TVO
-- (B) NUS
-- (C) RTM
-- (D) UNS
+- (A) Neha
+- (B) Vikram
+- (C) Ishita
+- (D) Meera
 
-**Answer: (B)** — The coding rule reverses the order of the letters.
+**Answer: (D)** — Fill slots 1–5: Vikram at 1, Ishita at 2, Neha at 3, Arjun at 4, Meera at 5. Right end = Meera.
 
-### Q17 — Clocks & Calendars `Easy` — answer (A)
+*Shortcut / technique:* Draw the five slots.
 
-If today is Sunday, what day will it be after 60 days?
+### Q18 — Coding & Decoding `Easy` — answer (A)
 
-- (A) Thursday
-- (B) Friday
-- (C) Wednesday
-- (D) Saturday
+If 'BOOK' is coded as 'KOOB', what is the code for 'BOOK'?
 
-**Answer: (A)** — 60 mod 7 = 4; Sunday + 4 days = Thursday.
+- (A) KOOB
+- (B) CPPL
+- (C) OOKB
+- (D) ANNJ
 
-*Shortcut / technique:* Use n mod 7.
+**Answer: (A)** — The coding rule reverses the order of the letters.
 
-### Q18 — Coding & Decoding `Easy` — answer (B)
+### Q19 — Blood Relations `Moderate` — answer (B)
 
-If 'COLD' is coded as 'DLOC', what is the code for 'COLD'?
-
-- (A) DPME
-- (B) DLOC
-- (C) BNKC
-- (D) OLDC
-
-**Answer: (B)** — The coding rule reverses the order of the letters.
-
-### Q19 — Analytical Puzzles `Moderate` — answer (A)
-
-Four boxes are coloured blue, yellow, green, red. Box Kabir is not blue; box Nikhil is yellow; box Priya is not green. What colour is box Aman? Box Kabir is green. Box Priya is blue.
-
-- (A) red
-- (B) green
-- (C) yellow
-- (D) blue
-
-**Answer: (A)** — Assign the direct clues first: Nikhil=yellow, Kabir=green, Priya=blue. Remaining colour for Aman = red.
-
-*Shortcut / technique:* Use a grid with ✓ and ✗.
-
-### Q20 — Analytical Puzzles `Moderate` — answer (B)
-
-Four boxes are coloured yellow, blue, green, red. Box Ishita is not yellow; box Asha is blue; box Rohan is not green. What colour is box Aman? Box Ishita is green. Box Rohan is yellow.
-
-- (A) blue
-- (B) red
-- (C) yellow
-- (D) green
-
-**Answer: (B)** — Assign the direct clues first: Asha=blue, Ishita=green, Rohan=yellow. Remaining colour for Aman = red.
-
-*Shortcut / technique:* Use a grid with ✓ and ✗.
-
-### Q21 — Blood Relations `Moderate` — answer (B)
-
-Kabir is the sister of Vikram's father. How is Kabir related to Vikram?
+Tara is the sister of Vikram's father. How is Tara related to Vikram?
 
 - (A) Sister
 - (B) Aunt
@@ -286,292 +273,288 @@ Kabir is the sister of Vikram's father. How is Kabir related to Vikram?
 
 *Shortcut / technique:* Convert each clause into one family link.
 
-### Q22 — Blood Relations `Moderate` — answer (C)
+### Q20 — Logical Deductions `Moderate` — answer (C)
 
-Aman has a daughter Ishita and a son Tara. Vikram is Ishita's daughter. How is Tara related to Vikram?
+Statement: If the system fails, then the meeting starts. It is known that the meeting starts did not happen. What follows?
+
+- (A) Not the meeting starts
+- (B) Nothing follows
+- (C) Not the system fails
+- (D) The meeting starts is impossible
+
+**Answer: (C)** — By contrapositive: not Q ⇒ not P.
+
+*Shortcut / technique:* Use contrapositive; never the converse.
+
+### Q21 — Blood Relations `Moderate` — answer (D)
+
+Pointing to a boy, Sana said, 'He is the son of my wife's only brother.' How is the boy related to Sana?
 
 - (A) Aunt
-- (B) Mother
-- (C) Uncle
-- (D) Sister
+- (B) Sister
+- (C) Mother
+- (D) Nephew
 
-**Answer: (C)** — Draw a family tree, marking gender and the 'only' constraint at each step.
-
-*Shortcut / technique:* Convert each clause into one family link.
-
-### Q23 — Sequences & Series `Moderate` — answer (D)
-
-Find the next term: 3, 18, 6, 20, 9, 22, ?
-
-- (A) 0
-- (B) 13
-- (C) 8
-- (D) 12
-
-**Answer: (D)** — Odd positions form an AP with first 3, difference 3; even positions form an AP with first 18, difference 2. Next (odd position) = 3+3×3 = 12.
-
-*Shortcut / technique:* Split into two interleaved sequences.
-
-### Q24 — Blood Relations `Moderate` — answer (A)
-
-Ravi is the daughter of Arjun, and Arjun is the only son of Asha. How is Ravi related to Asha?
-
-- (A) Granddaughter
-- (B) Mother
-- (C) Aunt
-- (D) Sister
-
-**Answer: (A)** — Draw a family tree, marking gender and the 'only' constraint at each step.
+**Answer: (D)** — Draw a family tree, marking gender and the 'only' constraint at each step.
 
 *Shortcut / technique:* Convert each clause into one family link.
 
-### Q25 — Directions `Moderate` — answer (B)
+### Q22 — Directions `Moderate` — answer (A)
 
-A person walks 8 km north, turns to face east and walks 8 km, then turns to face south and walks 8 km. Where is he relative to the start?
+A person walks 8 km east, turns to face south and walks 4 km, then turns to face west and walks 8 km. Where is he relative to the start?
 
-- (A) 6 km east
-- (B) 8 km east
-- (C) 8 km east and 2 km north
-- (D) 10 km east
+- (A) 4 km south
+- (B) 2 km south
+- (C) 2 km west and 4 km south
+- (D) 2 km east and 4 km south
 
-**Answer: (B)** — Net east–west movement = 8 km; net north–south = 0 km. Final position: 8 km east.
+**Answer: (A)** — Net east–west movement = 0 km; net north–south = -4 km. Final position: 4 km south.
 
 *Shortcut / technique:* Track position and facing direction separately.
 
-### Q26 — Coding & Decoding `Moderate` — answer (D)
+### Q23 — Directions `Moderate` — answer (A)
 
-If 'FISH' is coded as 6-9-19-8, how is 'BIRD' coded?
+A person walks 7 km north, turns to face west and walks 5 km, then turns to face south and walks 7 km. Where is he relative to the start?
 
-- (A) 6-9-19-8
-- (B) 25-18-9-23
-- (C) 3-10-19-5
-- (D) 2-9-18-4
+- (A) 5 km west
+- (B) 5 km west and 2 km north
+- (C) 7 km west
+- (D) 3 km west
 
-**Answer: (D)** — Each letter is replaced by its alphabet position (A=1…Z=26): BIRD → 2-9-18-4.
+**Answer: (A)** — Net east–west movement = -5 km; net north–south = 0 km. Final position: 5 km west.
 
-### Q27 — Sequences & Series `Moderate` — answer (A)
+*Shortcut / technique:* Track position and facing direction separately.
 
-Find the next term: 7, 9, 14, 22, 33, 47, ?
+### Q24 — Analytical Puzzles `Moderate` — answer (D)
 
-- (A) 64
-- (B) 58
-- (C) 67
-- (D) 72
+Four friends — Ravi, Sana, Nikhil, Neha — work in four cities: Hyderabad, Mumbai, Kolkata, Pune.
+Sana works in Mumbai; Neha works in Pune.
+Nikhil does not work in Hyderabad; Ravi does not work in Kolkata.
+Where does Ravi work?
 
-**Answer: (A)** — Differences are 2, 5, 8, 11, 14 — increasing by 3. Next difference = 17; next term = 47+17 = 64.
+- (A) Pune
+- (B) Kolkata
+- (C) Mumbai
+- (D) Hyderabad
 
-*Shortcut / technique:* Compute first and second differences.
-
-### Q28 — Analytical Puzzles `Difficult` — answer (D)
-
-Four boxes are coloured red, blue, yellow, green. Box Asha is not red; box Ishita is blue; box Kabir is not yellow. What colour is box Priya? Box Asha is yellow. Box Kabir is red.
-
-- (A) red
-- (B) yellow
-- (C) blue
-- (D) green
-
-**Answer: (D)** — Assign the direct clues first: Ishita=blue, Asha=yellow, Kabir=red. Remaining colour for Priya = green.
+**Answer: (D)** — Sana=Mumbai, Neha=Pune; remaining Hyderabad,Kolkata. Nikhil not Hyderabad → Kolkata; so Ravi=Hyderabad.
 
 *Shortcut / technique:* Use a grid with ✓ and ✗.
 
-### Q29 — Sequences & Series `Difficult` — answer (B)
+### Q25 — Logical Deductions `Moderate` — answer (D)
 
-Find the next term: 6, 9, 15, 24, 36, 51, ?
+Statement: If he studies, then the match is cancelled. It is known that the match is cancelled did not happen. What follows?
 
-- (A) 79
-- (B) 69
-- (C) 66
-- (D) 73
+- (A) The match is cancelled is impossible
+- (B) Nothing follows
+- (C) Not the match is cancelled
+- (D) Not he studies
 
-**Answer: (B)** — Differences are 3, 6, 9, 12, 15 — increasing by 3. Next difference = 18; next term = 51+18 = 69.
+**Answer: (D)** — By contrapositive: not Q ⇒ not P.
 
-*Shortcut / technique:* Compute first and second differences.
+*Shortcut / technique:* Use contrapositive; never the converse.
 
-### Q30 — Directions `Difficult` — answer (D)
+### Q26 — Directions `Moderate` — answer (C)
 
-A person walks 7 km east, turns to face north and walks 4 km, then turns to face east and walks 7 km. Where is he relative to the start?
+A person walks 3 km north, turns to face west and walks 5 km, then turns to face south and walks 3 km. Where is he relative to the start?
 
-- (A) 12 km east and 4 km north
-- (B) 16 km east and 4 km north
-- (C) 14 km east and 6 km north
-- (D) 14 km east and 4 km north
+- (A) 7 km west
+- (B) 5 km west and 2 km north
+- (C) 5 km west
+- (D) 3 km west
 
-**Answer: (D)** — Net east–west movement = 14 km; net north–south = 4 km. Final position: 14 km east and 4 km north.
+**Answer: (C)** — Net east–west movement = -5 km; net north–south = 0 km. Final position: 5 km west.
 
 *Shortcut / technique:* Track position and facing direction separately.
 
+### Q27 — Sequences & Series `Moderate` — answer (B)
+
+Find the next term: 3, 10, 7, 14, 11, 18, ?
+
+- (A) 11
+- (B) 15
+- (C) 20
+- (D) 16
+
+**Answer: (B)** — Odd positions form an AP with first 3, difference 4; even positions form an AP with first 10, difference 4. Next (odd position) = 3+3×4 = 15.
+
+*Shortcut / technique:* Split into two interleaved sequences.
+
+### Q28 — Coding & Decoding `Difficult` — answer (B)
+
+If 'BLUE' is coded as 2-12-21-5, how is 'TABLE' coded?
+
+- (A) 21-2-3-13-6
+- (B) 20-1-2-12-5
+- (C) 2-12-21-5
+- (D) 7-26-25-15-22
+
+**Answer: (B)** — Each letter is replaced by its alphabet position (A=1…Z=26): TABLE → 20-1-2-12-5.
+
+### Q29 — Syllogisms `Difficult` — answer (B)
+
+Statements: All books are trees. All trees are living things.
+Conclusions: I. All books are living things. II. All living things are books.
+
+- (A) Only II follows
+- (B) Only I follows
+- (C) Both follow
+- (D) Neither follows
+
+**Answer: (B)** — Chain: books ⊂ trees ⊂ living things → I follows; II reverses the chain and is invalid.
+
+*Shortcut / technique:* Draw a minimal Venn diagram.
+
+### Q30 — Analytical Puzzles `Difficult` — answer (A)
+
+Four boxes are coloured red, green, blue, yellow. Box Rohan is not red; box Nikhil is green; box Asha is not blue. What colour is box Neha? Box Rohan is blue. Box Asha is red.
+
+- (A) yellow
+- (B) red
+- (C) blue
+- (D) green
+
+**Answer: (A)** — Assign the direct clues first: Nikhil=green, Rohan=blue, Asha=red. Remaining colour for Neha = yellow.
+
+*Shortcut / technique:* Use a grid with ✓ and ✗.
+
 ## Quantitative, DI & Data Sufficiency
 
-### Q31 — Time & Work `Easy` — answer (B)
+### Q31 — Data Interpretation `Easy` — answer (A)
 
-A can complete a work in 12 days and B in 8 days. Working together, in how many days do they finish?
+| Year | Production ('000 units) |
+|---|---|
+| 2021 | 80 |
+| 2022 | 40 |
+| 2023 | 45 |
+| 2024 | 40 |
+| 2025 | 90 |
 
-- (A) 3.8
-- (B) 4.8
-- (C) 8.8
-- (D) 1.8
+What is the total production over the five years (in '000 units)?
 
-**Answer: (B)** — Combined rate = 1/12+1/8 = 20/96. Time = 12×8/(12+8) = 4.8 days.
+- (A) 295
+- (B) 293
+- (C) 297
+- (D) 301
+
+**Answer: (A)** — Sum = 80 + 40 + 45 + 40 + 90 = 295.
+
+*Shortcut / technique:* Read the table first; reuse totals across the set.
+
+### Q32 — Time & Work `Easy` — answer (D)
+
+A can complete a work in 18 days and B in 30 days. Working together, in how many days do they finish?
+
+- (A) 4.25
+- (B) 8.25
+- (C) 17.25
+- (D) 11.25
+
+**Answer: (D)** — Combined rate = 1/18+1/30 = 48/540. Time = 18×30/(18+30) = 11.25 days.
 
 *Shortcut / technique:* Use t₁t₂/(t₁+t₂).
 
-### Q32 — Algebra `Easy` — answer (A)
+### Q33 — Time, Speed & Distance `Easy` — answer (C)
 
-Solve for x: 4x + 4 = 28.
+A vehicle covers 100 km in 2 hours. What is its speed in km/h?
 
-- (A) 6
-- (B) 16
-- (C) 1
-- (D) 0
+- (A) 43
+- (B) 38
+- (C) 50
+- (D) 42
 
-**Answer: (A)** — 4x = 28 − 4 = 24; x = 6.
+**Answer: (C)** — Speed = distance/time = 100/2 = 50 km/h.
 
-### Q33 — Set Theory `Easy` — answer (C)
+### Q34 — Data Interpretation `Easy` — answer (C)
 
-In a survey, 50% like tea, 40% like coffee and 15% like both. What percent like at least one?
+| Year | Production ('000 units) |
+|---|---|
+| 2021 | 80 |
+| 2022 | 40 |
+| 2023 | 40 |
+| 2024 | 40 |
+| 2025 | 90 |
 
-- (A) 83
-- (B) 80
+What is the total production over the five years (in '000 units)?
+
+- (A) 286
+- (B) 283
+- (C) 290
+- (D) 284
+
+**Answer: (C)** — Sum = 80 + 40 + 40 + 40 + 90 = 290.
+
+*Shortcut / technique:* Read the table first; reuse totals across the set.
+
+### Q35 — Number System `Easy` — answer (A)
+
+Find the HCF of 90, 126 and 72.
+
+- (A) 18
+- (B) 12
+- (C) 25
+- (D) 16
+
+**Answer: (A)** — Take the lowest power of each common prime: HCF = 18.
+
+### Q36 — Profit, Loss & Discount `Easy` — answer (C)
+
+An article costing ₹300 is sold at a profit of 30%. What is the selling price? ₹
+
+- (A) 380
+- (B) 400
+- (C) 390
+- (D) 396
+
+**Answer: (C)** — SP = CP × (1 + 30/100) = 300 × 1.3 = 390.
+
+### Q37 — Time, Speed & Distance `Easy` — answer (D)
+
+A vehicle covers 160 km in 2 hours. What is its speed in km/h?
+
+- (A) 78
+- (B) 92
 - (C) 75
-- (D) 73
+- (D) 80
 
-**Answer: (C)** — Inclusion–exclusion: 50+40−15 = 75%.
+**Answer: (D)** — Speed = distance/time = 160/2 = 80 km/h.
 
-### Q34 — Number System `Easy` — answer (C)
+### Q38 — Simple & Compound Interest `Easy` — answer (B)
 
-Find the HCF of 168, 72 and 72.
+Find the simple interest on ₹6000 at 5% per annum for 3 years. ₹
 
-- (A) 25
-- (B) 16
-- (C) 24
-- (D) 30
+- (A) 892
+- (B) 900
+- (C) 901
+- (D) 912
 
-**Answer: (C)** — Take the lowest power of each common prime: HCF = 24.
+**Answer: (B)** — SI = P×R×T/100 = 6000×5×3/100 = 900.
 
-### Q35 — Profit, Loss & Discount `Easy` — answer (A)
+### Q39 — Profit, Loss & Discount `Moderate` — answer (A)
 
-An article costing ₹1000 is sold at a profit of 15%. What is the selling price? ₹
+An article is sold for ₹750 at a profit of 25%. What was its cost price? ₹
 
-- (A) 1150
-- (B) 1144
-- (C) 1160
-- (D) 1162
+- (A) 600
+- (B) 603
+- (C) 608
+- (D) 605
 
-**Answer: (A)** — SP = CP × (1 + 15/100) = 1000 × 1.15 = 1150.
+**Answer: (A)** — CP = SP ÷ (1 + 25/100) = 750 ÷ 1.25 = 600.
 
-### Q36 — Time, Speed & Distance `Easy` — answer (C)
+### Q40 — Percentages `Moderate` — answer (B)
 
-A vehicle covers 540 km in 6 hours. What is its speed in km/h?
+After a 20% increase, a number becomes 480. What was the original number?
 
-- (A) 100
-- (B) 98
-- (C) 90
-- (D) 87
+- (A) 412
+- (B) 400
+- (C) 396
+- (D) 408
 
-**Answer: (C)** — Speed = distance/time = 540/6 = 90 km/h.
-
-### Q37 — Time & Work `Easy` — answer (A)
-
-A can complete a work in 20 days and B in 18 days. Working together, in how many days do they finish?
-
-- (A) 9.47
-- (B) 3.47
-- (C) 1.47
-- (D) 13.47
-
-**Answer: (A)** — Combined rate = 1/20+1/18 = 38/360. Time = 20×18/(20+18) = 9.47 days.
-
-*Shortcut / technique:* Use t₁t₂/(t₁+t₂).
-
-### Q38 — Time & Work `Easy` — answer (C)
-
-A can complete a work in 12 days and B in 15 days. Working together, in how many days do they finish?
-
-- (A) 9.67
-- (B) 13.67
-- (C) 6.67
-- (D) 10.67
-
-**Answer: (C)** — Combined rate = 1/12+1/15 = 27/180. Time = 12×15/(12+15) = 6.67 days.
-
-*Shortcut / technique:* Use t₁t₂/(t₁+t₂).
-
-### Q39 — Simple & Compound Interest `Moderate` — answer (D)
-
-The difference between compound and simple interest on ₹5000 at 10% for 2 years is ₹
-
-- (A) 45
-- (B) 44
-- (C) 40
-- (D) 50
-
-**Answer: (D)** — CI − SI (2 yr) = P r²/10000 = 5000×10²/10000 = 50.
-
-*Shortcut / technique:* Memorise Pr²/10000.
-
-### Q40 — Algebra `Moderate` — answer (B)
-
-Find the sum of the first 20 terms of the AP starting with 2 and common difference 2.
-
-- (A) 422
-- (B) 420
-- (C) 417
-- (D) 418
-
-**Answer: (B)** — Sₙ = n/2[2a+(n−1)d] = 20/2[4+19×2] = 420.
-
-### Q41 — Number System `Moderate` — answer (B)
-
-Find the smallest number which leaves remainder 3 when divided by 10, 24 and 20.
-
-- (A) 124
-- (B) 123
-- (C) 128
-- (D) 126
-
-**Answer: (B)** — LCM(10, 24, 20) = 120; add remainder 3 → 123.
-
-*Shortcut / technique:* Same remainder → LCM + r.
-
-### Q42 — Ratio & Proportion `Moderate` — answer (C)
-
-A invests ₹1000 for 12 months and B invests ₹3000 for 12 months. If the total profit is ₹400, what is A's share? ₹
-
-- (A) 90
-- (B) 104
-- (C) 100
-- (D) 92
-
-**Answer: (C)** — Effective capitals: 12000 and 36000; ratio 1:3. A's share = 400 × 12000 / (12000+36000) = 100.
-
-*Shortcut / technique:* Profit ∝ capital × time.
-
-### Q43 — Algebra `Moderate` — answer (A)
-
-Find the sum of the first 15 terms of the AP starting with 3 and common difference 3.
-
-- (A) 360
-- (B) 366
-- (C) 359
-- (D) 361
-
-**Answer: (A)** — Sₙ = n/2[2a+(n−1)d] = 15/2[6+14×3] = 360.
-
-### Q44 — Percentages `Moderate` — answer (D)
-
-After a 10% increase, a number becomes 880. What was the original number?
-
-- (A) 810
-- (B) 795
-- (C) 801
-- (D) 800
-
-**Answer: (D)** — Original = final ÷ (1 + 10/100) = 880 ÷ 1.1 = 800.
+**Answer: (B)** — Original = final ÷ (1 + 20/100) = 480 ÷ 1.2 = 400.
 
 *Shortcut / technique:* Divide by the multiplier, never subtract the percentage.
 
-### Q45 — Data Interpretation `Moderate` — answer (A)
+### Q41 — Data Interpretation `Moderate` — answer (A)
 
 | Year | Production ('000 units) |
 |---|---|
@@ -581,208 +564,268 @@ After a 10% increase, a number becomes 880. What was the original number?
 | 2024 | 30 |
 | 2025 | 50 |
 
-What is the average annual production (in '000 units)?
+What is the percentage increase from 2021 to 2025?
 
-- (A) 63
-- (B) 60
-- (C) 65
-- (D) 62
+- (A) -58.33
+- (B) 0.67
+- (C) -54.33
+- (D) -55.33
 
-**Answer: (A)** — 315/5 = 63.
+**Answer: (A)** — Increase = 50−120 = -70 on base 120 → -58.33%.
 
 *Shortcut / technique:* Read the table first; reuse totals across the set.
 
-### Q46 — Number System `Moderate` — answer (A)
+### Q42 — Ratio & Proportion `Moderate` — answer (D)
 
-How many factors does 100 have?
+If A:B = 1:2 and B:C = 2:4, what is A:B:C?
+
+- (A) 1 : 4 : 4
+- (B) 1 : 2 : 4
+- (C) 2 : 2 : 4
+- (D) 2 : 4 : 4
+
+**Answer: (D)** — Make B equal: LCM(2,4) = 4. A:B = 2:4, B:C = 4:4 → A:B:C = 2 : 4 : 4.
+
+### Q43 — Number System `Moderate` — answer (D)
+
+Find the LCM of 20, 36 and 30.
+
+- (A) 183
+- (B) 168
+- (C) 190
+- (D) 180
+
+**Answer: (D)** — Take the highest power of each prime: LCM = 180.
+
+### Q44 — Mixtures & Alligation `Moderate` — answer (D)
+
+In what ratio should two ingredients costing ₹25/kg and ₹60/kg be mixed to get a mixture worth ₹30/kg?
+
+- (A) 31 : 5
+- (B) 5 : 30
+- (C) 30 : 6
+- (D) 6 : 1
+
+**Answer: (D)** — Alligation: cheaper:dearer = (60−30):(30−25) = 30:5, simplified.
+
+*Shortcut / technique:* Cross-subtract.
+
+### Q45 — Data Interpretation `Moderate` — answer (A)
+
+| Year | Production ('000 units) |
+|---|---|
+| 2021 | 80 |
+| 2022 | 80 |
+| 2023 | 30 |
+| 2024 | 50 |
+| 2025 | 70 |
+
+What is the percentage increase from 2021 to 2025?
+
+- (A) -12.5
+- (B) 0.5
+- (C) 2.5
+- (D) 1.5
+
+**Answer: (A)** — Increase = 70−80 = -10 on base 80 → -12.5%.
+
+*Shortcut / technique:* Read the table first; reuse totals across the set.
+
+### Q46 — Algebra `Moderate` — answer (C)
+
+Find the 5th term of the GP 1, 2, 4, …
 
 - (A) 9
-- (B) 14
-- (C) 15
-- (D) 21
+- (B) 19
+- (C) 16
+- (D) 6
 
-**Answer: (A)** — Prime factorise: 100. The number of factors is the product of (exponent + 1) = 9.
+**Answer: (C)** — Tₙ = a rⁿ⁻¹ = 1×2^4 = 16.
 
-*Shortcut / technique:* Use (a+1)(b+1)…
+### Q47 — Percentages `Moderate` — answer (C)
 
-### Q47 — Ratio & Proportion `Moderate` — answer (D)
+A value is increased by 10% and then decreased by 10%. What is the net percentage change?
 
-If A:B = 1:2 and B:C = 2:7, what is A:B:C?
+- (A) 2% decrease
+- (B) 5% increase
+- (C) 1% decrease
+- (D) 9% decrease
 
-- (A) 1 : 14 : 7
-- (B) 1 : 2 : 7
-- (C) 7 : 2 : 14
-- (D) 7 : 14 : 14
+**Answer: (C)** — Net = 10 − 10 − (10×10)/100 = -1%. A positive result is an increase; a negative result a decrease.
 
-**Answer: (D)** — Make B equal: LCM(2,7) = 14. A:B = 7:14, B:C = 14:14 → A:B:C = 7 : 14 : 14.
+*Shortcut / technique:* Use a + b + ab/100 with signs.
 
-### Q48 — Time, Speed & Distance `Difficult` — answer (C)
+### Q48 — Ratio & Proportion `Difficult` — answer (A)
 
-A 100 m long train travelling at 36 km/h crosses a pole. How many seconds does it take?
+A invests ₹3000 for 6 months and B invests ₹5000 for 12 months. If the total profit is ₹650, what is A's share? ₹
 
-- (A) 15
-- (B) 9
-- (C) 10
-- (D) 7
+- (A) 150
+- (B) 144
+- (C) 153
+- (D) 140
 
-**Answer: (C)** — 36 km/h = 36×5/18 = 10 m/s. Time = 100/10 = 10 s.
+**Answer: (A)** — Effective capitals: 18000 and 60000; ratio 3:10. A's share = 650 × 18000 / (18000+60000) = 150.
 
-*Shortcut / technique:* Convert km/h to m/s by ×5/18.
+*Shortcut / technique:* Profit ∝ capital × time.
 
-### Q49 — Profit, Loss & Discount `Difficult` — answer (B)
+### Q49 — Data Sufficiency `Difficult` — answer (A)
 
-A trader marks goods 10% above cost and allows a 20% discount. What is the profit percent?
+What is the value of x?
+
+Statement I: x is a multiple of 9.
+
+Statement II: 16 < x < 26.
+
+- (A) Both statements together
+- (B) Statement I only
+- (C) Statement II only
+- (D) Either statement alone
+
+**Answer: (A)** — Alone neither is enough; together the only multiple of 9 between 17 and 25 is 18.
+
+*Shortcut / technique:* Test I, then II, then both.
+
+### Q50 — Profit, Loss & Discount `Difficult` — answer (C)
+
+A trader marks goods 20% above cost and allows a 25% discount. What is the profit percent?
 
 - (A) 2
-- (B) -12
-- (C) 1
-- (D) 0
+- (B) 3
+- (C) -10
+- (D) 1
 
-**Answer: (B)** — SP = CP × 1.1 × 0.8 = CP × 0.88. Profit % = -12%.
+**Answer: (C)** — SP = CP × 1.2 × 0.75 = CP × 0.9. Profit % = -10%.
 
 *Shortcut / technique:* Multiply the two multipliers.
 
-### Q50 — Percentages `Difficult` — answer (B)
-
-After a 20% increase, a number becomes 360. What was the original number?
-
-- (A) 292
-- (B) 300
-- (C) 288
-- (D) 312
-
-**Answer: (B)** — Original = final ÷ (1 + 20/100) = 360 ÷ 1.2 = 300.
-
-*Shortcut / technique:* Divide by the multiplier, never subtract the percentage.
-
 ## Ethics, Morality and Values
 
-### Q51 — Ethical Principles `Easy` — answer (B)
+### Q51 — Ethical Principles `Easy` — answer (C)
 
-Accepting responsibility for a decision demonstrates
+Equal pay for equal work is primarily an implication of
 
-- (A) Speed
-- (B) Accountability
-- (C) Obedience
-- (D) Secrecy
+- (A) Efficiency
+- (B) Fraternity
+- (C) Equality
+- (D) Liberty
 
-**Answer: (B)** — The correct value is Accountability.
+**Answer: (C)** — The correct value is Equality.
 
 *Shortcut / technique:* Match the scenario to the principle.
 
-### Q52 — Moral Reasoning `Moderate` — answer (B)
+### Q52 — Ethical Principles `Easy` — answer (D)
 
-You are an analyst in an organisation. A product has a minor defect that does not affect safety. What is the most ethical course of action?
+The Preamble value concerned with brotherhood and mutual respect is
 
-- (A) Wait for complaints
-- (B) Disclose it to customers and offer a remedy
-- (C) Say nothing
-- (D) Blame the supplier
+- (A) Equality
+- (B) Liberty
+- (C) Justice
+- (D) Fraternity
 
-**Answer: (B)** — Disclose it to customers and offer a remedy. This protects stakeholders, upholds duty and can be publicly defended.
+**Answer: (D)** — The correct value is Fraternity.
 
-*Shortcut / technique:* Stakeholders → duties → options → least harm.
+*Shortcut / technique:* Match the scenario to the principle.
 
-### Q53 — Moral Reasoning `Moderate` — answer (C)
+### Q53 — Moral Reasoning `Moderate` — answer (A)
 
-You are an accounts officer in an organisation. Your manager asks you to hide a mistake in a client report. What is the most ethical course of action?
+You are a purchase executive in an organisation. You witness discrimination in a promotion decision. What is the most ethical course of action?
 
-- (A) Hide it as instructed
-- (B) Blame a colleague
-- (C) Refuse and correct the report through proper channels
-- (D) Delete the evidence
-
-**Answer: (C)** — Refuse and correct the report through proper channels. This protects stakeholders, upholds duty and can be publicly defended.
-
-*Shortcut / technique:* Stakeholders → duties → options → least harm.
-
-### Q54 — Moral Reasoning `Moderate` — answer (C)
-
-You are an accounts officer in an organisation. The team will miss a deadline because of your error. What is the most ethical course of action?
-
-- (A) Blame the system
-- (B) Resign immediately
-- (C) Own the error, inform stakeholders and fix it
-- (D) Hide it until noticed
-
-**Answer: (C)** — Own the error, inform stakeholders and fix it. This protects stakeholders, upholds duty and can be publicly defended.
-
-*Shortcut / technique:* Stakeholders → duties → options → least harm.
-
-### Q55 — Moral Reasoning `Moderate` — answer (A)
-
-You are an accounts officer in an organisation. The company can cut costs by using a supplier with poor labour practices. What is the most ethical course of action?
-
-- (A) Reject the supplier on ethical grounds
-- (B) Use them with a disclaimer
-- (C) Use them and audit later
-- (D) Use them quietly
-
-**Answer: (A)** — Reject the supplier on ethical grounds. This protects stakeholders, upholds duty and can be publicly defended.
-
-*Shortcut / technique:* Stakeholders → duties → options → least harm.
-
-### Q56 — Moral Reasoning `Difficult` — answer (C)
-
-You are a branch head in an organisation. A product has a minor defect that does not affect safety. What is the most ethical course of action?
-
-- (A) Blame the supplier
-- (B) Say nothing
-- (C) Disclose it to customers and offer a remedy
-- (D) Wait for complaints
-
-**Answer: (C)** — Disclose it to customers and offer a remedy. This protects stakeholders, upholds duty and can be publicly defended.
-
-*Shortcut / technique:* Stakeholders → duties → options → least harm.
-
-### Q57 — Moral Reasoning `Difficult` — answer (C)
-
-You are a consultant in an organisation. A colleague is harassing a junior repeatedly. What is the most ethical course of action?
-
-- (A) Tell the junior to adjust
-- (B) Meddle publicly without evidence
-- (C) Report it and support the victim
+- (A) Report it through the proper channel
+- (B) Join the majority
+- (C) Warn the victim to stay quiet
 - (D) Ignore it
 
-**Answer: (C)** — Report it and support the victim. This protects stakeholders, upholds duty and can be publicly defended.
+**Answer: (A)** — Report it through the proper channel. This protects stakeholders, upholds duty and can be publicly defended.
 
 *Shortcut / technique:* Stakeholders → duties → options → least harm.
 
-### Q58 — Moral Reasoning `Moderate` — answer (B)
+### Q54 — Moral Reasoning `Moderate` — answer (D)
 
-You are an analyst in an organisation. A colleague takes credit for your work in a review meeting. What is the most ethical course of action?
+You are a storekeeper in an organisation. An advertisement exaggerates a product's benefits. What is the most ethical course of action?
 
-- (A) Take credit for someone else's work
-- (B) Clarify your contribution politely with evidence
-- (C) Publicly accuse them
-- (D) Stay silent
+- (A) Copy competitors
+- (B) Keep the exaggeration
+- (C) Add a small disclaimer only
+- (D) Insist on accurate, supportable claims
 
-**Answer: (B)** — Clarify your contribution politely with evidence. This protects stakeholders, upholds duty and can be publicly defended.
-
-*Shortcut / technique:* Stakeholders → duties → options → least harm.
-
-### Q59 — Moral Reasoning `Difficult` — answer (C)
-
-You are a storekeeper in an organisation. A product has a minor defect that does not affect safety. What is the most ethical course of action?
-
-- (A) Blame the supplier
-- (B) Wait for complaints
-- (C) Disclose it to customers and offer a remedy
-- (D) Say nothing
-
-**Answer: (C)** — Disclose it to customers and offer a remedy. This protects stakeholders, upholds duty and can be publicly defended.
+**Answer: (D)** — Insist on accurate, supportable claims. This protects stakeholders, upholds duty and can be publicly defended.
 
 *Shortcut / technique:* Stakeholders → duties → options → least harm.
 
-### Q60 — Moral Reasoning `Moderate` — answer (B)
+### Q55 — Moral Reasoning `Moderate` — answer (C)
 
-You are a manager in an organisation. A customer is overcharged due to a system error in your favour. What is the most ethical course of action?
+You are a HR executive in an organisation. A promotion is being given to a relative rather than a deserving employee. What is the most ethical course of action?
 
-- (A) Split the amount with a colleague
-- (B) Refund the customer and report the error
+- (A) Support it quietly
+- (B) Ask for a favour in return
+- (C) Oppose the favouritism through the proper process
+- (D) Stay neutral
+
+**Answer: (C)** — Oppose the favouritism through the proper process. This protects stakeholders, upholds duty and can be publicly defended.
+
+*Shortcut / technique:* Stakeholders → duties → options → least harm.
+
+### Q56 — Moral Reasoning `Moderate` — answer (A)
+
+You are a branch head in an organisation. An advertisement exaggerates a product's benefits. What is the most ethical course of action?
+
+- (A) Insist on accurate, supportable claims
+- (B) Keep the exaggeration
+- (C) Add a small disclaimer only
+- (D) Copy competitors
+
+**Answer: (A)** — Insist on accurate, supportable claims. This protects stakeholders, upholds duty and can be publicly defended.
+
+*Shortcut / technique:* Stakeholders → duties → options → least harm.
+
+### Q57 — Moral Reasoning `Difficult` — answer (A)
+
+You are a HR executive in an organisation. You witness discrimination in a promotion decision. What is the most ethical course of action?
+
+- (A) Report it through the proper channel
+- (B) Ignore it
+- (C) Join the majority
+- (D) Warn the victim to stay quiet
+
+**Answer: (A)** — Report it through the proper channel. This protects stakeholders, upholds duty and can be publicly defended.
+
+*Shortcut / technique:* Stakeholders → duties → options → least harm.
+
+### Q58 — Moral Reasoning `Difficult` — answer (A)
+
+You are a team leader in an organisation. A colleague asks you to mark attendance for a day they did not work. What is the most ethical course of action?
+
+- (A) Refuse and explain that records must be accurate
+- (B) Do it once as a favour
+- (C) Agree quietly
+- (D) Ask for money in return
+
+**Answer: (A)** — Refuse and explain that records must be accurate. This protects stakeholders, upholds duty and can be publicly defended.
+
+*Shortcut / technique:* Stakeholders → duties → options → least harm.
+
+### Q59 — Moral Reasoning `Difficult` — answer (A)
+
+You are a HR executive in an organisation. A customer is overcharged due to a system error in your favour. What is the most ethical course of action?
+
+- (A) Refund the customer and report the error
+- (B) Refund only if they complain
 - (C) Keep the extra amount
-- (D) Refund only if they complain
+- (D) Split the amount with a colleague
 
-**Answer: (B)** — Refund the customer and report the error. This protects stakeholders, upholds duty and can be publicly defended.
+**Answer: (A)** — Refund the customer and report the error. This protects stakeholders, upholds duty and can be publicly defended.
+
+*Shortcut / technique:* Stakeholders → duties → options → least harm.
+
+### Q60 — Moral Reasoning `Moderate` — answer (D)
+
+You are an accounts officer in an organisation. A new policy collects user data without clear consent. What is the most ethical course of action?
+
+- (A) Collect only a little
+- (B) Sell the data quickly
+- (C) Proceed silently
+- (D) Require informed consent and purpose limitation
+
+**Answer: (D)** — Require informed consent and purpose limitation. This protects stakeholders, upholds duty and can be publicly defended.
 
 *Shortcut / technique:* Stakeholders → duties → options → least harm.

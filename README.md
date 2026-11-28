@@ -36,9 +36,9 @@ SNAP/
 ├── 02_Analytical_and_Logical_Reasoning/
 ├── 03_English_and_Verbal_Ability/
 ├── 10_Ethics_Morality_and_Values/ ← NEW 2026 section (added to the requested structure)
-├── 04_Previous_Year_Questions/    ← provenance-labelled PYQ repository + analysis
+├── 04_Previous_Year_Questions/    ← provenance-labelled PYQ repository (2005–2025) + analysis
 ├── 05_Practice_Question_Banks/    ← ORIGINAL practice questions (never labelled as PYQs)
-├── 06_Mock_Tests/                 ← 10 full 60-question SNAP-style mocks
+├── 06_Mock_Tests/                 ← 20 full 60-question SNAP-style mocks
 ├── 07_Revision/                   ← 15–30 minute quick-revision documents
 ├── 08_Study_Planner/              ← 14-day roadmap, CSV trackers, checklists
 ├── 09_Resources/                  ← official links, books, source/citation log
@@ -89,7 +89,7 @@ Markdown is plain, uses relative internal links, tables, and `$LaTeX$`. It rende
 ## 6. Honest limitations
 
 - SIU **does not publish a topic-wise syllabus** for SNAP 2026. Topic priorities in this workspace are **inferred** from reported historical trends and standard SNAP preparation material, and are explicitly labelled as such.
-- Authentic, freely redistributable SNAP question papers could **not be verified** during the research window (web search unavailable; official site does not host downloadable papers). The PYQ area therefore contains a **provenance framework, analysis, and clearly-labelled reconstructed examples** — not fabricated "official" papers. See [04_Previous_Year_Questions/README.md](04_Previous_Year_Questions/README.md).
+- Authentic, freely redistributable SNAP question papers could **not be verified** during the research window (web search unavailable; official site does not host downloadable papers). A **commercial** compilation covering 2005–2023 was later verified bibliographically ([source record](04_Previous_Year_Questions/Third_Party_PYQ_Sources.md)), but its questions are copyrighted and were **not reproduced**. The PYQ area therefore contains a provenance framework, analysis and year-wise intake placeholders — not fabricated "official" papers. See [04_Previous_Year_Questions/README.md](04_Previous_Year_Questions/README.md).
 - Every practice question and mock question in this workspace is **original** and labelled as such.
 
 Full source list: [09_Resources/Source_and_Citation_Log.md](09_Resources/Source_and_Citation_Log.md).

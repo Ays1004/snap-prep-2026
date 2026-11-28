@@ -26,430 +26,404 @@
 
 **Q1.** *Vocabulary · Easy · ~30s*
 
-Choose the antonym of 'Consequence'.
+Choose the word most similar in meaning to 'Incentive'.
 
-- (A) Effect
-- (B) Outcome
-- (C) Result
-- (D) Cause
+- (A) Deterrent
+- (B) Penalty
+- (C) Discouragement
+- (D) Motivation
 
-**Q2.** *Vocabulary · Easy · ~30s*
+**Q2.** *Analogies · Easy · ~30s*
 
-Choose the antonym of 'Inherent'.
+Rose : Flower :: Lion : ?
 
-- (A) External
-- (B) Essential
-- (C) Built-in
-- (D) Intrinsic
+- (A) Rose
+- (B) Water
+- (C) Animal
+- (D) Flower
 
-**Q3.** *Vocabulary · Easy · ~30s*
+**Q3.** *Grammar · Easy · ~30s*
 
-Choose the word most similar in meaning to 'Credible'.
+Choose the correct preposition: 'The meeting is scheduled ___ 3 p.m.'
 
-- (A) Doubtful
-- (B) Believable
-- (C) Unreliable
-- (D) False
+- (A) in
+- (B) on
+- (C) by
+- (D) at
 
 **Q4.** *Vocabulary · Easy · ~30s*
 
-Choose the word most similar in meaning to 'Zealous'.
+Choose the word most similar in meaning to 'Candid'.
 
-- (A) Eager
-- (B) Apathetic
-- (C) Indifferent
-- (D) Lukewarm
+- (A) Vague
+- (B) Secretive
+- (C) Reserved
+- (D) Frank
 
 **Q5.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(D) Authorities soon began relief work. (C) Many homes were destroyed. (B) It caused widespread damage. (A) A cyclone hit the coast.
+(A) The soil was poor. (D) The village became self-sufficient. (C) Crop yields improved. (B) Farmers added compost.
 
-- (A) Authorities soon began relief work. Many homes were destroyed. It caused widespread damage. A cyclone hit the coast.
-- (B) Many homes were destroyed. Authorities soon began relief work. A cyclone hit the coast. It caused widespread damage.
-- (C) A cyclone hit the coast. It caused widespread damage. Many homes were destroyed. Authorities soon began relief work.
-- (D) It caused widespread damage. A cyclone hit the coast. Many homes were destroyed. Authorities soon began relief work.
+- (A) The soil was poor. Farmers added compost. Crop yields improved. The village became self-sufficient.
+- (B) The village became self-sufficient. Crop yields improved. Farmers added compost. The soil was poor.
+- (C) Farmers added compost. Crop yields improved. The soil was poor. The village became self-sufficient.
+- (D) Crop yields improved. The village became self-sufficient. Farmers added compost. The soil was poor.
 
 **Q6.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(A) Rainfall was heavy in July. (D) Farmers welcomed the decision. (C) Authorities relaxed restrictions. (B) The reservoir filled quickly.
+(A) The scheme was useful. (C) However, the cost was high. (D) Therefore it was rejected. (B) It aimed to reduce traffic.
 
-- (A) Authorities relaxed restrictions. Rainfall was heavy in July. Farmers welcomed the decision. The reservoir filled quickly.
-- (B) Rainfall was heavy in July. The reservoir filled quickly. Authorities relaxed restrictions. Farmers welcomed the decision.
-- (C) Rainfall was heavy in July. Authorities relaxed restrictions. Farmers welcomed the decision. The reservoir filled quickly.
-- (D) Rainfall was heavy in July. Authorities relaxed restrictions. The reservoir filled quickly. Farmers welcomed the decision.
+- (A) It aimed to reduce traffic. However, the cost was high. Therefore it was rejected. The scheme was useful.
+- (B) It aimed to reduce traffic. Therefore it was rejected. However, the cost was high. The scheme was useful.
+- (C) It aimed to reduce traffic. However, the cost was high. The scheme was useful. Therefore it was rejected.
+- (D) The scheme was useful. It aimed to reduce traffic. However, the cost was high. Therefore it was rejected.
 
-**Q7.** *Idioms & Phrases · Moderate · ~35s*
-
-What does the idiom 'To hit the nail on the head' most nearly mean?
-
-- (A) To identify the problem exactly
-- (B) To make a mistake
-- (C) To work carefully
-- (D) To finish quickly
-
-**Q8.** *Para Jumbles · Moderate · ~75s*
+**Q7.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(C) However, the cost was high. (B) It aimed to reduce traffic. (A) The scheme was useful. (D) Therefore it was rejected.
+(B) Riya woke up late. (A) The alarm rang at dawn. (C) She hurried to the station. (D) The train had already left.
 
-- (A) The scheme was useful. However, the cost was high. Therefore it was rejected. It aimed to reduce traffic.
-- (B) Therefore it was rejected. It aimed to reduce traffic. The scheme was useful. However, the cost was high.
-- (C) The scheme was useful. It aimed to reduce traffic. However, the cost was high. Therefore it was rejected.
-- (D) The scheme was useful. It aimed to reduce traffic. Therefore it was rejected. However, the cost was high.
+- (A) She hurried to the station. The alarm rang at dawn. The train had already left. Riya woke up late.
+- (B) The train had already left. Riya woke up late. She hurried to the station. The alarm rang at dawn.
+- (C) Riya woke up late. She hurried to the station. The train had already left. The alarm rang at dawn.
+- (D) The alarm rang at dawn. Riya woke up late. She hurried to the station. The train had already left.
 
-**Q9.** *Idioms & Phrases · Difficult · ~35s*
+**Q8.** *Reading Comprehension · Moderate · ~35s*
 
-What does the idiom 'To turn a blind eye' most nearly mean?
+Passage: Water scarcity is often described as a future crisis, but many regions already face it. Rainwater harvesting, drip irrigation and wastewater recycling can reduce dependence on distant sources. The biggest barrier is not technology but the absence of local maintenance.
 
-- (A) To deliberately ignore something
-- (B) To see clearly
-- (C) To look closely
-- (D) To help eagerly
+Question: The phrase 'distant sources' refers to
+
+- (A) Recycled water
+- (B) Water brought from far away
+- (C) Underground tanks only
+- (D) Rainwater
+
+**Q9.** *Reading Comprehension · Difficult · ~30s*
+
+Passage: City governments that invest in cycling infrastructure often report lower congestion and cleaner air. Critics point to the upfront cost, but maintenance savings and health gains usually outweigh it within a few years. The real obstacle is not money but the difficulty of reallocating road space.
+
+Question: The word 'outweigh' in the passage most nearly means
+
+- (A) equal
+- (B) are greater than
+- (C) are unknown
+- (D) are less than
 
 **Q10.** *Vocabulary · Easy · ~30s*
 
-Choose the word most similar in meaning to 'Fragile'.
+Choose the word most similar in meaning to 'Sustain'.
 
-- (A) Sturdy
-- (B) Robust
-- (C) Strong
-- (D) Delicate
+- (A) End
+- (B) Abandon
+- (C) Drop
+- (D) Maintain
 
 ---
 
 ## Analytical & Logical Reasoning — Questions 11–30
 
-**Q11.** *Seating Arrangements · Easy · ~55s*
+**Q11.** *Coding & Decoding · Easy · ~40s*
 
-Five people — Nikhil, Kabir, Meera, Ravi, Rohan — sit in a row.
-(i) Nikhil is at the left end.
-(ii) Kabir sits immediately to the right of Nikhil.
-(iii) Meera sits in the middle.
-(iv) Ravi sits immediately to the left of Rohan.
-Who sits at the right end?
+In a code, 'FISH' is written as 'GJTI'. Using the same rule, how is 'CAT' written?
 
-- (A) Kabir
-- (B) Rohan
-- (C) Meera
-- (D) Nikhil
+- (A) DBU
+- (B) CAT
+- (C) FDW
+- (D) ECV
 
 **Q12.** *Sequences & Series · Easy · ~40s*
 
-Find the next pair: NH, QJ, TL, WN, ?
+Find the next pair: FS, HT, JU, LV, ?
 
-- (A) ZQ
-- (B) ZP
-- (C) AP
-- (D) NW
+- (A) NW
+- (B) VL
+- (C) OW
+- (D) NX
 
-**Q13.** *Coding & Decoding · Easy · ~40s*
+**Q13.** *Logical Deductions · Easy · ~35s*
 
-In a code, 'BLUE' is written as 'AKTD'. Using the same rule, how is 'FISH' written?
+Triangle : Three sides :: Square : ?
 
-- (A) EHRG
-- (B) FISH
-- (C) DGQF
-- (D) GJTI
+- (A) Four sides
+- (B) Triangle
+- (C) Book
+- (D) Three sides
 
-**Q14.** *Seating Arrangements · Easy · ~55s*
+**Q14.** *Sequences & Series · Easy · ~40s*
 
-Five people — Asha, Sana, Kabir, Kriti, Tara — sit in a row.
-(i) Asha is at the left end.
-(ii) Sana sits immediately to the right of Asha.
-(iii) Kabir sits in the middle.
-(iv) Kriti sits immediately to the left of Tara.
-Who sits at the right end?
+Find the next pair: RO, SP, TQ, UR, ?
 
-- (A) Tara
-- (B) Kabir
-- (C) Sana
-- (D) Asha
+- (A) VS
+- (B) WS
+- (C) RU
+- (D) VT
 
-**Q15.** *Seating Arrangements · Easy · ~55s*
+**Q15.** *Sequences & Series · Easy · ~40s*
 
-Five people — Rohan, Neha, Ravi, Kabir, Kriti — sit in a row.
-(i) Rohan is at the left end.
-(ii) Neha sits immediately to the right of Rohan.
-(iii) Ravi sits in the middle.
-(iv) Kabir sits immediately to the left of Kriti.
-Who sits at the right end?
+Find the next pair: OR, RT, UV, XX, ?
 
-- (A) Neha
-- (B) Kriti
-- (C) Ravi
-- (D) Rohan
+- (A) XX
+- (B) AA
+- (C) AZ
+- (D) BZ
 
 **Q16.** *Coding & Decoding · Easy · ~40s*
 
-In a code, 'PEN' is written as 'TIR'. Using the same rule, how is 'DOG' written?
+In a code, 'FISH' is written as 'JMWL'. Using the same rule, how is 'STAR' written?
 
-- (A) HSK
-- (B) GRJ
-- (C) ITL
-- (D) JUM
+- (A) WXEV
+- (B) VWDU
+- (C) YZGX
+- (D) XYFW
 
-**Q17.** *Coding & Decoding · Easy · ~40s*
+**Q17.** *Coding & Decoding · Easy · ~30s*
 
-In a code, 'BIRD' is written as 'DKTF'. Using the same rule, how is 'GATE' written?
+If 'SUN' is coded as 'NUS', what is the code for 'SUN'?
 
-- (A) KEXI
-- (B) ICVG
-- (C) JDWH
-- (D) HBUF
+- (A) UNS
+- (B) NUS
+- (C) RTM
+- (D) TVO
 
 **Q18.** *Seating Arrangements · Easy · ~55s*
 
-Five people — Arjun, Nikhil, Ishita, Asha, Kabir — sit in a row.
-(i) Arjun is at the left end.
-(ii) Nikhil sits immediately to the right of Arjun.
-(iii) Ishita sits in the middle.
-(iv) Asha sits immediately to the left of Kabir.
+Five people — Rohan, Nikhil, Sana, Aman, Meera — sit in a row.
+(i) Rohan is at the left end.
+(ii) Nikhil sits immediately to the right of Rohan.
+(iii) Sana sits in the middle.
+(iv) Aman sits immediately to the left of Meera.
 Who sits at the right end?
 
-- (A) Kabir
-- (B) Nikhil
-- (C) Ishita
-- (D) Arjun
+- (A) Sana
+- (B) Meera
+- (C) Rohan
+- (D) Nikhil
 
-**Q19.** *Sequences & Series · Easy · ~40s*
+**Q19.** *Visual & Spatial Reasoning · Easy · ~35s*
 
-Find the next pair: PH, SJ, VL, YN, ?
+What is the water image of the word 'FISH'?
 
-- (A) CP
-- (B) BQ
-- (C) NY
-- (D) BP
+- (A) Completely unchanged
+- (B) Rotated 180 degrees
+- (C) Same order, vertically inverted letters
+- (D) Reversed order with left–right flipped: HSIF
 
-**Q20.** *Syllogisms · Moderate · ~70s*
+**Q20.** *Logical Deductions · Moderate · ~60s*
 
-Statements: All roses are flowers. All flowers are living things.
-Conclusions: I. All roses are living things. II. All living things are roses.
+Statement: If the train is late, then we wait. the train is late happened. What follows?
 
-- (A) Only II follows
-- (B) Neither follows
-- (C) Both follow
-- (D) Only I follows
+- (A) Not we wait
+- (B) Not the train is late
+- (C) We wait
+- (D) We wait is impossible
 
-**Q21.** *Coding & Decoding · Moderate · ~45s*
+**Q21.** *Logical Deductions · Moderate · ~60s*
 
-If 'ROSE' is coded as 18-15-19-5, how is 'BLUE' coded?
+Statement: He studies only if he passes. He studies happened. What follows?
 
-- (A) 3-13-22-6
-- (B) 25-15-6-22
-- (C) 18-15-19-5
-- (D) 2-12-21-5
+- (A) He passes
+- (B) Not he passes
+- (C) Not he studies
+- (D) He passes is impossible
 
-**Q22.** *Sequences & Series · Moderate · ~65s*
+**Q22.** *Directions · Moderate · ~75s*
 
-Find the next term: 6, 20, 9, 23, 12, 26, ?
+A person walks 11 km east, turns to face north and walks 3 km, then turns to face east and walks 11 km. Where is he relative to the start?
 
-- (A) 8
-- (B) 7
-- (C) 3
-- (D) 15
+- (A) 20 km east and 3 km north
+- (B) 22 km east and 5 km north
+- (C) 24 km east and 3 km north
+- (D) 22 km east and 3 km north
 
 **Q23.** *Sequences & Series · Moderate · ~50s*
 
-Find the next term: 6, 9, 14, 21, 30, 41, ?
+Find the next term: 6, 11, 19, 30, 44, 61, ?
 
-- (A) 54
-- (B) 60
-- (C) 48
-- (D) 49
+- (A) 82
+- (B) 81
+- (C) 69
+- (D) 83
 
 **Q24.** *Sequences & Series · Moderate · ~50s*
 
-Find the next term: 5, 10, 18, 29, 43, 60, ?
+Find the next term: 4, 7, 12, 19, 28, 39, ?
 
-- (A) 76
-- (B) 78
+- (A) 52
+- (B) 49
+- (C) 58
+- (D) 62
+
+**Q25.** *Logical Deductions · Moderate · ~60s*
+
+Statement: The train is late only if data is lost. The train is late happened. What follows?
+
+- (A) Data is lost is impossible
+- (B) Not data is lost
+- (C) Data is lost
+- (D) Not the train is late
+
+**Q26.** *Sequences & Series · Moderate · ~50s*
+
+Find the next term: 8, 10, 16, 26, 40, 58, ?
+
+- (A) 74
+- (B) 80
 - (C) 87
-- (D) 80
+- (D) 92
 
-**Q25.** *Coding & Decoding · Moderate · ~45s*
+**Q27.** *Syllogisms · Moderate · ~70s*
 
-If 'FISH' is coded as 6-9-19-8, how is 'TABLE' coded?
+Statements: All birds are dogs. All dogs are living things.
+Conclusions: I. All birds are living things. II. All living things are birds.
 
-- (A) 20-1-2-12-5
-- (B) 21-2-3-13-6
-- (C) 7-26-25-15-22
-- (D) 6-9-19-8
+- (A) Both follow
+- (B) Only II follows
+- (C) Only I follows
+- (D) Neither follows
 
-**Q26.** *Sequences & Series · Moderate · ~65s*
+**Q28.** *Coding & Decoding · Difficult · ~45s*
 
-Find the next term: 5, 18, 7, 22, 9, 26, ?
+If 'SUN' is coded as 19-21-14, how is 'TREE' coded?
 
-- (A) 3
-- (B) 21
-- (C) 11
-- (D) 15
+- (A) 21-19-6-6
+- (B) 7-9-22-22
+- (C) 19-21-14
+- (D) 20-18-5-5
 
-**Q27.** *Coding & Decoding · Moderate · ~45s*
+**Q29.** *Blood Relations · Difficult · ~70s*
 
-If 'FAST' is coded as 6-1-19-20, how is 'FISH' coded?
+Pointing to a boy, Aman said, 'He is the son of my wife's only brother.' How is the boy related to Aman?
 
-- (A) 6-9-19-8
-- (B) 6-1-19-20
-- (C) 7-10-20-9
-- (D) 21-18-8-19
+- (A) Aunt
+- (B) Nephew
+- (C) Mother
+- (D) Sister
 
-**Q28.** *Logical Deductions · Difficult · ~60s*
+**Q30.** *Syllogisms · Difficult · ~70s*
 
-Statement: If the shop is open, then he passes. the shop is open happened. What follows?
+Statements: All cats are books. All books are living things.
+Conclusions: I. All cats are living things. II. All living things are cats.
 
-- (A) Not the shop is open
-- (B) Not he passes
-- (C) He passes is impossible
-- (D) He passes
-
-**Q29.** *Analytical Puzzles · Difficult · ~75s*
-
-Four friends — Kriti, Meera, Vikram, Ishita — work in four cities: Delhi, Chennai, Hyderabad, Kolkata.
-Meera works in Chennai; Ishita works in Kolkata.
-Vikram does not work in Delhi; Kriti does not work in Hyderabad.
-Where does Kriti work?
-
-- (A) Kolkata
-- (B) Hyderabad
-- (C) Delhi
-- (D) Chennai
-
-**Q30.** *Analytical Puzzles · Difficult · ~75s*
-
-Four friends — Tara, Vikram, Dev, Ishita — work in four cities: Chennai, Pune, Mumbai, Hyderabad.
-Vikram works in Pune; Ishita works in Hyderabad.
-Dev does not work in Chennai; Tara does not work in Mumbai.
-Where does Tara work?
-
-- (A) Chennai
-- (B) Hyderabad
-- (C) Mumbai
-- (D) Pune
+- (A) Only I follows
+- (B) Only II follows
+- (C) Both follow
+- (D) Neither follows
 
 ---
 
 ## Quantitative, DI & Data Sufficiency — Questions 31–50
 
-**Q31.** *Algebra · Easy · ~45s*
+**Q31.** *Set Theory · Easy · ~45s*
 
-Find the 12th term of the AP 4, 10, 16, …
+In a survey, 50% like tea, 40% like coffee and 18% like both. What percent like at least one?
 
-- (A) 70
-- (B) 58
-- (C) 60
-- (D) 82
+- (A) 69
+- (B) 72
+- (C) 73
+- (D) 80
 
-**Q32.** *Ratio & Proportion · Easy · ~40s*
+**Q32.** *Percentages · Easy · ~35s*
 
-₹1400 is divided in the ratio 3:4. What is the first share? ₹
+What is 75% of 600?
 
-- (A) 603
-- (B) 588
-- (C) 601
-- (D) 600
+- (A) 458
+- (B) 448
+- (C) 455
+- (D) 450
 
 **Q33.** *Simple & Compound Interest · Easy · ~40s*
 
-Find the simple interest on ₹6000 at 5% per annum for 5 years. ₹
+Find the simple interest on ₹3000 at 6% per annum for 5 years. ₹
 
-- (A) 1493
-- (B) 1492
-- (C) 1512
-- (D) 1500
+- (A) 897
+- (B) 900
+- (C) 907
+- (D) 902
 
-**Q34.** *Time & Work · Easy · ~50s*
+**Q34.** *Time, Speed & Distance · Easy · ~35s*
 
-A can complete a work in 18 days and B in 30 days. Working together, in how many days do they finish?
-
-- (A) 4.25
-- (B) 8.25
-- (C) 17.25
-- (D) 11.25
-
-**Q35.** *Time, Speed & Distance · Easy · ~35s*
-
-A vehicle covers 480 km in 6 hours. What is its speed in km/h?
-
-- (A) 78
-- (B) 80
-- (C) 86
-- (D) 70
-
-**Q36.** *Percentages · Easy · ~35s*
-
-What is 24% of 200?
-
-- (A) 38
-- (B) 50
-- (C) 48
-- (D) 36
-
-**Q37.** *Ratio & Proportion · Easy · ~40s*
-
-₹1200 is divided in the ratio 2:2. What is the first share? ₹
-
-- (A) 593
-- (B) 601
-- (C) 600
-- (D) 610
-
-**Q38.** *Algebra · Easy · ~35s*
-
-Solve for x: 5x + 4 = 39.
-
-- (A) 9
-- (B) 6
-- (C) 7
-- (D) 5
-
-**Q39.** *Ratio & Proportion · Easy · ~40s*
-
-₹2700 is divided in the ratio 2:7. What is the first share? ₹
-
-- (A) 607
-- (B) 592
-- (C) 600
-- (D) 601
-
-**Q40.** *Ratio & Proportion · Moderate · ~75s*
-
-A invests ₹2000 for 6 months and B invests ₹1000 for 12 months. If the total profit is ₹200, what is A's share? ₹
+A vehicle covers 270 km in 3 hours. What is its speed in km/h?
 
 - (A) 90
-- (B) 99
-- (C) 107
-- (D) 100
+- (B) 98
+- (C) 95
+- (D) 83
 
-**Q41.** *Number System · Moderate · ~50s*
+**Q35.** *Time & Work · Easy · ~50s*
 
-Find the LCM of 8, 36 and 9.
+A can complete a work in 18 days and B in 20 days. Working together, in how many days do they finish?
 
-- (A) 72
-- (B) 65
-- (C) 62
-- (D) 84
+- (A) 14.47
+- (B) 3.47
+- (C) 9.47
+- (D) 10.47
 
-**Q42.** *Simple & Compound Interest · Moderate · ~55s*
+**Q36.** *Permutations & Combinations · Easy · ~35s*
 
-Find the amount after 2 years on ₹8000 at 20% compound interest, compounded annually. ₹
+Evaluate ^6C_4.
 
-- (A) 11521
-- (B) 11520
-- (C) 11522
-- (D) 11510
+- (A) 20
+- (B) 12
+- (C) 11
+- (D) 15
 
-**Q43.** *Time, Speed & Distance · Moderate · ~55s*
+**Q37.** *Averages · Easy · ~40s*
 
-A 240 m long train travelling at 72 km/h crosses a pole. How many seconds does it take?
+Find the average of: 24, 18, 23, 18, 17.
 
-- (A) 19
-- (B) 4
-- (C) 12
-- (D) 14
+- (A) 24
+- (B) 8
+- (C) 20
+- (D) 28
 
-**Q44.** *Data Interpretation · Moderate · ~40s*
+**Q38.** *Time & Work · Easy · ~50s*
+
+A can complete a work in 24 days and B in 12 days. Working together, in how many days do they finish?
+
+- (A) 11
+- (B) 8
+- (C) 6
+- (D) 2
+
+**Q39.** *Averages · Easy · ~40s*
+
+Find the average of: 20, 29, 24, 23, 29.
+
+- (A) 29
+- (B) 15
+- (C) 25
+- (D) 17
+
+**Q40.** *Number System · Moderate · ~60s*
+
+Find the smallest number which leaves remainder 2 when divided by 24, 15 and 20.
+
+- (A) 132
+- (B) 128
+- (C) 122
+- (D) 134
+
+**Q41.** *Data Interpretation · Moderate · ~50s*
+
+| Year | Production ('000 units) |
+|---|---|
+| 2021 | 45 |
+| 2022 | 50 |
+| 2023 | 50 |
+| 2024 | 70 |
+| 2025 | 90 |
+
+Production in 2025 is what percent of production in 2021?
+
+- (A) 193
+- (B) 196
+- (C) 206
+- (D) 200
+
+**Q42.** *Data Interpretation · Moderate · ~45s*
 
 | Year | Production ('000 units) |
 |---|---|
@@ -459,70 +433,84 @@ A 240 m long train travelling at 72 km/h crosses a pole. How many seconds does i
 | 2024 | 70 |
 | 2025 | 45 |
 
-What is the difference between the maximum and minimum production (in '000 units)?
+What is the average annual production (in '000 units)?
 
-- (A) 61
-- (B) 60
-- (C) 47
-- (D) 55
+- (A) 73
+- (B) 75
+- (C) 65
+- (D) 71
 
-**Q45.** *Geometry & Mensuration · Moderate · ~60s*
+**Q43.** *Percentages · Moderate · ~50s*
 
-A cuboid measures 25 cm × 10 cm × 6 cm. Find its total surface area in cm².
+After a 100% increase, a number becomes 600. What was the original number?
 
-- (A) 917
-- (B) 927
-- (C) 920
-- (D) 908
+- (A) 290
+- (B) 301
+- (C) 295
+- (D) 300
 
-**Q46.** *Algebra · Moderate · ~60s*
+**Q44.** *Number System · Moderate · ~50s*
 
-Find the sum of the first 15 terms of the AP starting with 1 and common difference 4.
+Find the LCM of 30, 25 and 10.
 
-- (A) 437
-- (B) 447
-- (C) 441
-- (D) 435
+- (A) 142
+- (B) 143
+- (C) 146
+- (D) 150
 
-**Q47.** *Time & Work · Moderate · ~50s*
+**Q45.** *Mixtures & Alligation · Moderate · ~60s*
 
-A pipe fills a tank in 12 hours and a leak empties it in 24 hours. With both open, how long to fill the tank (hours)?
+A vessel has 20 L of milk. 10 L is drawn and replaced with water. How much milk remains (in L)?
 
-- (A) 25
-- (B) 18
-- (C) 24
-- (D) 30
-
-**Q48.** *Data Sufficiency · Difficult · ~70s*
-
-What is the value of x?
-
-Statement I: x is a multiple of 15.
-
-Statement II: 36 < x < 46.
-
-- (A) Both statements together
-- (B) Statement II only
-- (C) Statement I only
-- (D) Either statement alone
-
-**Q49.** *Number System · Difficult · ~45s*
-
-What is the unit digit of 9^83?
-
-- (A) 12
-- (B) 9
-- (C) 3
+- (A) 10
+- (B) 4
+- (C) 12
 - (D) 11
 
-**Q50.** *Simple & Compound Interest · Difficult · ~55s*
+**Q46.** *Percentages · Moderate · ~50s*
 
-Find the amount after 2 years on ₹4000 at 20% compound interest, compounded annually. ₹
+After a 100% increase, a number becomes 800. What was the original number?
 
-- (A) 5761
-- (B) 5760
-- (C) 5754
-- (D) 5753
+- (A) 410
+- (B) 395
+- (C) 397
+- (D) 400
+
+**Q47.** *Number System · Moderate · ~50s*
+
+Find the LCM of 8, 36 and 9.
+
+- (A) 72
+- (B) 65
+- (C) 62
+- (D) 84
+
+**Q48.** *Ratio & Proportion · Difficult · ~60s*
+
+If A:B = 2:5 and B:C = 5:5, what is A:B:C?
+
+- (A) 2 : 5 : 5
+- (B) None of the above 2
+- (C) 5 : 5 : 2
+- (D) None of the above 3
+
+**Q49.** *Percentages · Difficult · ~50s*
+
+A value is increased by 40% and then decreased by 30%. What is the net percentage change?
+
+- (A) 2% decrease
+- (B) 3% decrease
+- (C) 8% increase
+- (D) 4% decrease
+
+**Q50.** *Number System · Difficult · ~50s*
+
+Find the LCM of 36, 10 and 6.
+
+- (A) 168
+- (B) 175
+- (C) 180
+- (D) 188
 
 ---
 
@@ -530,93 +518,93 @@ Find the amount after 2 years on ₹4000 at 20% compound interest, compounded an
 
 **Q51.** *Ethical Principles · Easy · ~30s*
 
-A decision that cannot be publicly defended probably lacks
+Treating every person as worthy of respect reflects
 
-- (A) Speed
+- (A) Dignity
 - (B) Efficiency
-- (C) Integrity
-- (D) Popularity
+- (C) Authority
+- (D) Rank
 
 **Q52.** *Ethical Principles · Easy · ~30s*
 
-In a dilemma, the first step is to identify
+Public shaming of a defaulter most directly violates
 
-- (A) The fastest option
-- (B) The cheapest option
-- (C) The stakeholders affected
-- (D) What others usually do
+- (A) Liberty alone
+- (B) Fraternity alone
+- (C) Dignity
+- (D) Thrift
 
 **Q53.** *Ethical Principles · Easy · ~30s*
 
 Freedom to express a lawful, respectful opinion relates to
 
-- (A) Equality
-- (B) Justice
-- (C) Liberty
-- (D) Secrecy
+- (A) Secrecy
+- (B) Equality
+- (C) Justice
+- (D) Liberty
 
 **Q54.** *Ethical Principles · Easy · ~30s*
 
-Choosing the option that causes the least avoidable harm reflects
+Disclosing relevant information to those affected demonstrates
 
-- (A) Moral responsibility
-- (B) Convenience
-- (C) Popularity
-- (D) Self-interest
+- (A) Secrecy
+- (B) Ambiguity
+- (C) Transparency
+- (D) Delay
 
 **Q55.** *Moral Reasoning · Moderate · ~40s*
 
-You are a storekeeper in an organisation. A colleague takes credit for your work in a review meeting. What is the most ethical course of action?
+You are a team leader in an organisation. A friend asks you to share a confidential client list. What is the most ethical course of action?
 
-- (A) Stay silent
-- (B) Publicly accuse them
-- (C) Take credit for someone else's work
-- (D) Clarify your contribution politely with evidence
+- (A) Share it quietly
+- (B) Share only names
+- (C) Refuse and explain the confidentiality duty
+- (D) Share after office hours
 
 **Q56.** *Moral Reasoning · Moderate · ~40s*
 
-You are a manager in an organisation. A colleague is harassing a junior repeatedly. What is the most ethical course of action?
+You are a HR executive in an organisation. You are asked to keep a dangerous practice secret 'for the company's reputation'. What is the most ethical course of action?
 
-- (A) Ignore it
-- (B) Meddle publicly without evidence
-- (C) Tell the junior to adjust
-- (D) Report it and support the victim
+- (A) Leave without reporting
+- (B) Tell only friends
+- (C) Keep the secret
+- (D) Refuse and escalate through proper channels
 
 **Q57.** *Moral Reasoning · Moderate · ~40s*
 
-You are a team leader in an organisation. Your boss asks you to falsify an expense claim. What is the most ethical course of action?
+You are a storekeeper in an organisation. A product has a minor defect that does not affect safety. What is the most ethical course of action?
 
-- (A) Falsify a smaller amount
-- (B) Ask someone else to do it
-- (C) Refuse and explain the integrity concern
-- (D) Do as told
+- (A) Blame the supplier
+- (B) Wait for complaints
+- (C) Disclose it to customers and offer a remedy
+- (D) Say nothing
 
 **Q58.** *Moral Reasoning · Moderate · ~40s*
 
-You are a team leader in an organisation. A customer is overcharged due to a system error in your favour. What is the most ethical course of action?
+You are a storekeeper in an organisation. You are asked to keep a dangerous practice secret 'for the company's reputation'. What is the most ethical course of action?
 
-- (A) Split the amount with a colleague
-- (B) Keep the extra amount
-- (C) Refund only if they complain
-- (D) Refund the customer and report the error
+- (A) Keep the secret
+- (B) Refuse and escalate through proper channels
+- (C) Leave without reporting
+- (D) Tell only friends
 
 **Q59.** *Moral Reasoning · Difficult · ~40s*
 
-You are an intern in an organisation. A new policy collects user data without clear consent. What is the most ethical course of action?
+You are a branch head in an organisation. You witness discrimination in a promotion decision. What is the most ethical course of action?
 
-- (A) Require informed consent and purpose limitation
-- (B) Collect only a little
-- (C) Sell the data quickly
-- (D) Proceed silently
+- (A) Ignore it
+- (B) Join the majority
+- (C) Warn the victim to stay quiet
+- (D) Report it through the proper channel
 
 **Q60.** *Moral Reasoning · Moderate · ~40s*
 
-You are a HR executive in an organisation. A product has a minor defect that does not affect safety. What is the most ethical course of action?
+You are a purchase executive in an organisation. You are asked to keep a dangerous practice secret 'for the company's reputation'. What is the most ethical course of action?
 
-- (A) Wait for complaints
-- (B) Say nothing
-- (C) Blame the supplier
-- (D) Disclose it to customers and offer a remedy
+- (A) Tell only friends
+- (B) Leave without reporting
+- (C) Refuse and escalate through proper channels
+- (D) Keep the secret
 
 ---
 

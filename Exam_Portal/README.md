@@ -15,7 +15,7 @@ An **offline, self-contained website** that turns the study workspace into a cli
 | Area | What you can do |
 |---|---|
 | **Dashboard** | Quick stats, countdown to Test 1, jump cards, your progress |
-| **Mock Tests** | All 10 mocks: question paper, answer key, detailed solutions, analysis sheet, **plus a 60-minute timed quiz** with −0.25 marking |
+| **Mock Tests** | All 20 mocks: question paper, answer key, detailed solutions, analysis sheet, **plus a 60-minute timed quiz** with −0.25 marking |
 | **Practice Bank** | Filter 1,250 original questions by section, topic and difficulty; show/hide answers; start a 20-question timed set |
 | **Previous Year Qs** | Honest PYQ status, year-wise table, provenance rules and all repository documents |
 | **Revision** | All 6 revision documents + section revision maps + full formula sheet |
@@ -40,8 +40,8 @@ Exam_Portal/
 │   ├── styles.css
 │   └── app.js
 └── data/
-    ├── questions.js        ← 1,250 original questions + 10 mock sets
-    └── docs.js             ← all 135 Markdown documents
+    ├── questions.js        ← 1,846 original questions + 20 mock sets
+    └── docs.js             ← all 193 Markdown documents
 ```
 
 `data/*.js` are **generated exports** of the workspace, not hand-edited content. If you change the study files, re-run the export script (kept in the build tooling) to refresh the portal.

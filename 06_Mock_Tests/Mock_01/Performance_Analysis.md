@@ -39,8 +39,6 @@
 
 Q ______ (____ min) · Q ______ (____ min) · Q ______ (____ min)
 
-**Why:** __________________________________________________________
-
 ## 6. Silly mistakes checklist
 
 - [ ] Misread the question / option

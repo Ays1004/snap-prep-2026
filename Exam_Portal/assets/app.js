@@ -184,20 +184,20 @@ function renderDashboard(){
     <div class="hero">
       <div class="eyebrow">Your offline command centre</div>
       <h1>SNAP 2026 Exam Portal</h1>
-      <p>Everything you built in this workspace, in one place: 10 full mocks, 1,250 original practice questions, provenance-aware PYQs, revision notes and a realistic 14-day plan.</p>
+      <p>Everything you built in this workspace, in one place: 20 full mocks, 650 original practice questions, provenance-aware PYQs, revision notes and a realistic 14-day plan.</p>
       <div class="chips"><span class="chip">📅 ${daysLeft()}</span><span class="chip">60 Q · 60 marks · 60 min</span><span class="chip">4 sections incl. Ethics</span></div>
     </div>
     <div class="alert"><b>Heads up:</b> SNAP 2026 officially includes a fourth section — <b>Ethics, Morality and Values (10 questions)</b>. Older three-section material is out of date. <a href="#/doc/00_Exam_Overview/SNAP_Exam_Pattern.md">Read the official pattern →</a></div>
     <div class="grid cols-4" style="margin-bottom:22px">
-      <div class="stat"><b>10</b><span>Full-length mocks</span></div>
-      <div class="stat"><b>1,250</b><span>Original questions</span></div>
+      <div class="stat"><b>20</b><span>Full-length mocks</span></div>
+      <div class="stat"><b>${BANK.length.toLocaleString()}</b><span>Original questions</span></div>
       <div class="stat"><b>59</b><span>Detailed topic notes</span></div>
       <div class="stat"><b>${attempts.length}</b><span>Quizzes taken by you</span></div>
     </div>
     <h2>Jump in</h2>
     <div class="grid cols-3">
-      ${card('📝','Mock Tests','10 full 60-question papers with keys, solutions and analysis.','#/mocks','Open mocks')}
-      ${card('🧠','Practice Bank','Browse 1,250 questions by section, topic and difficulty, or start a timed set.','#/practice','Browse questions')}
+      ${card('📝','Mock Tests','20 full 60-question papers with keys, solutions and analysis.','#/mocks','Open mocks')}
+      ${card('🧠','Practice Bank','Browse 650 practice questions by section, topic and difficulty, or start a timed set.','#/practice','Browse questions')}
       ${card('🗂️','Previous Year Qs','Provenance-first PYQ framework. No fabricated papers — see the honest status.','#/pyq','Inspect PYQs')}
       ${card('⚡','Revision','Formula sheets, vocabulary and 15-minute daily revision plans.','#/revision','Revise now')}
       ${card('📅','Study Planner','14-day roadmap to Test 1, three-attempt calendar and trackers.','#/planner','Open planner')}
@@ -223,7 +223,7 @@ function bindGo(){
 
 function renderMocks(){
   const cards=[];
-  for(let i=1;i<=10;i++){
+  for(let i=1;i<=20;i++){
     const n=String(i).padStart(2,'0');
     const base=`06_Mock_Tests/Mock_${n}/`;
     const done=(prog.attempts||[]).some(a=>a.label===`Mock ${n}`);

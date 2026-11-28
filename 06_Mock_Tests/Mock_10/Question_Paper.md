@@ -26,101 +26,101 @@
 
 **Q1.** *Vocabulary · Easy · ~30s*
 
-Choose the antonym of 'Catalyst'.
+Choose the antonym of 'Incentive'.
 
-- (A) SPARK
-- (B) Hindrance
-- (C) Trigger
-- (D) Impulse
+- (A) Deterrent
+- (B) Motivation
+- (C) Encouragement
+- (D) Reward
 
-**Q2.** *Analogies · Easy · ~30s*
+**Q2.** *Vocabulary · Easy · ~30s*
 
-Bird : Nest :: Bee : ?
+Choose the word most similar in meaning to 'Coerce'.
 
-- (A) Hive
-- (B) Bird
-- (C) Nest
-- (D) Water
+- (A) Force
+- (B) Request
+- (C) Invite
+- (D) Persuade
 
 **Q3.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(D) This discovery changed medicine. (B) He was working on bacteria. (A) Fleming noticed a mould. (C) It killed the bacteria.
+(D) The train had already left. (B) Riya woke up late. (C) She hurried to the station. (A) The alarm rang at dawn.
 
-- (A) This discovery changed medicine. He was working on bacteria. It killed the bacteria. Fleming noticed a mould.
-- (B) Fleming noticed a mould. This discovery changed medicine. He was working on bacteria. It killed the bacteria.
-- (C) He was working on bacteria. Fleming noticed a mould. It killed the bacteria. This discovery changed medicine.
-- (D) He was working on bacteria. It killed the bacteria. This discovery changed medicine. Fleming noticed a mould.
+- (A) She hurried to the station. The train had already left. The alarm rang at dawn. Riya woke up late.
+- (B) The alarm rang at dawn. The train had already left. She hurried to the station. Riya woke up late.
+- (C) She hurried to the station. The alarm rang at dawn. Riya woke up late. The train had already left.
+- (D) The alarm rang at dawn. Riya woke up late. She hurried to the station. The train had already left.
 
 **Q4.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(B) Riya woke up late. (C) She hurried to the station. (D) The train had already left. (A) The alarm rang at dawn.
+(B) The reservoir filled quickly. (D) Farmers welcomed the decision. (C) Authorities relaxed restrictions. (A) Rainfall was heavy in July.
 
-- (A) The alarm rang at dawn. Riya woke up late. The train had already left. She hurried to the station.
-- (B) Riya woke up late. The train had already left. The alarm rang at dawn. She hurried to the station.
-- (C) The alarm rang at dawn. Riya woke up late. She hurried to the station. The train had already left.
-- (D) The train had already left. She hurried to the station. Riya woke up late. The alarm rang at dawn.
+- (A) Farmers welcomed the decision. Rainfall was heavy in July. Authorities relaxed restrictions. The reservoir filled quickly.
+- (B) Rainfall was heavy in July. The reservoir filled quickly. Authorities relaxed restrictions. Farmers welcomed the decision.
+- (C) Authorities relaxed restrictions. The reservoir filled quickly. Rainfall was heavy in July. Farmers welcomed the decision.
+- (D) Authorities relaxed restrictions. Rainfall was heavy in July. Farmers welcomed the decision. The reservoir filled quickly.
 
 **Q5.** *Idioms & Phrases · Moderate · ~35s*
 
-What does the idiom 'To face the music' most nearly mean?
+What does the idiom 'To be on the same page' most nearly mean?
 
-- (A) To enjoy a concert
-- (B) To accept the consequences of one's actions
-- (C) To avoid a duty
-- (D) To complain loudly
+- (A) To disagree
+- (B) To sit together
+- (C) To read together
+- (D) To share the same understanding
 
 **Q6.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(D) The plan was eventually revised. (C) Some residents objected. (B) It would bypass the town. (A) A new road was proposed.
+(B) Riya woke up late. (D) The train had already left. (A) The alarm rang at dawn. (C) She hurried to the station.
 
-- (A) The plan was eventually revised. Some residents objected. It would bypass the town. A new road was proposed.
-- (B) Some residents objected. A new road was proposed. It would bypass the town. The plan was eventually revised.
-- (C) A new road was proposed. It would bypass the town. Some residents objected. The plan was eventually revised.
-- (D) The plan was eventually revised. A new road was proposed. It would bypass the town. Some residents objected.
+- (A) Riya woke up late. She hurried to the station. The alarm rang at dawn. The train had already left.
+- (B) The alarm rang at dawn. Riya woke up late. She hurried to the station. The train had already left.
+- (C) The train had already left. The alarm rang at dawn. Riya woke up late. She hurried to the station.
+- (D) Riya woke up late. She hurried to the station. The train had already left. The alarm rang at dawn.
 
-**Q7.** *Para Jumbles · Moderate · ~75s*
+**Q7.** *Idioms & Phrases · Moderate · ~35s*
 
-Arrange these sentences into a coherent paragraph:
-(D) Farmers welcomed the decision. (C) Authorities relaxed restrictions. (B) The reservoir filled quickly. (A) Rainfall was heavy in July.
+What does the idiom 'To miss the bus' most nearly mean?
 
-- (A) The reservoir filled quickly. Farmers welcomed the decision. Authorities relaxed restrictions. Rainfall was heavy in July.
-- (B) Farmers welcomed the decision. Authorities relaxed restrictions. Rainfall was heavy in July. The reservoir filled quickly.
-- (C) Rainfall was heavy in July. The reservoir filled quickly. Authorities relaxed restrictions. Farmers welcomed the decision.
-- (D) The reservoir filled quickly. Authorities relaxed restrictions. Farmers welcomed the decision. Rainfall was heavy in July.
+- (A) To arrive early
+- (B) To win a prize
+- (C) To travel by car
+- (D) To lose an opportunity
 
 **Q8.** *Para Jumbles · Difficult · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(C) A loose wire was found. (A) The machine stopped suddenly. (B) An engineer inspected it. (D) Production resumed by evening.
+(A) A new road was proposed. (C) Some residents objected. (B) It would bypass the town. (D) The plan was eventually revised.
 
-- (A) A loose wire was found. An engineer inspected it. Production resumed by evening. The machine stopped suddenly.
-- (B) The machine stopped suddenly. An engineer inspected it. A loose wire was found. Production resumed by evening.
-- (C) A loose wire was found. The machine stopped suddenly. Production resumed by evening. An engineer inspected it.
-- (D) Production resumed by evening. An engineer inspected it. The machine stopped suddenly. A loose wire was found.
+- (A) The plan was eventually revised. It would bypass the town. A new road was proposed. Some residents objected.
+- (B) It would bypass the town. Some residents objected. A new road was proposed. The plan was eventually revised.
+- (C) A new road was proposed. It would bypass the town. Some residents objected. The plan was eventually revised.
+- (D) Some residents objected. The plan was eventually revised. It would bypass the town. A new road was proposed.
 
 **Q9.** *Reading Comprehension · Difficult · ~30s*
 
+Passage: Reading for pleasure declines when screens dominate leisure time. Educators argue that sustained reading builds attention span and empathy, skills that short-form content may not nurture. Schools that protect a daily reading period report better writing among students.
+
+Question: According to educators, sustained reading builds
+
+- (A) Speed and memory
+- (B) Attention span and empathy
+- (C) Only vocabulary
+- (D) Physical fitness
+
+**Q10.** *Reading Comprehension · Difficult · ~35s*
+
 Passage: Sleep is not a passive state. During deep sleep the brain consolidates memories and clears metabolic waste. Studies show that students who sleep well after learning retain more than those who stay awake cramming. Yet many students treat sleep as expendable.
 
-Question: What happens during deep sleep according to the passage?
+Question: Why does the author mention students who cram?
 
-- (A) The brain stops working
-- (B) Memories are consolidated
-- (C) Learning is forgotten
-- (D) Metabolic waste increases
-
-**Q10.** *Para Jumbles · Difficult · ~75s*
-
-Arrange these sentences into a coherent paragraph:
-(A) A cyclone hit the coast. (B) It caused widespread damage. (D) Authorities soon began relief work. (C) Many homes were destroyed.
-
-- (A) Many homes were destroyed. Authorities soon began relief work. It caused widespread damage. A cyclone hit the coast.
-- (B) Authorities soon began relief work. A cyclone hit the coast. Many homes were destroyed. It caused widespread damage.
-- (C) It caused widespread damage. A cyclone hit the coast. Many homes were destroyed. Authorities soon began relief work.
-- (D) A cyclone hit the coast. It caused widespread damage. Many homes were destroyed. Authorities soon began relief work.
+- (A) To compare diets
+- (B) To praise hard work
+- (C) To criticise teachers
+- (D) To show that staying awake is less effective
 
 ---
 
@@ -128,391 +128,387 @@ Arrange these sentences into a coherent paragraph:
 
 **Q11.** *Sequences & Series · Easy · ~40s*
 
-Find the next pair: NG, QI, TK, WM, ?
+Find the next pair: FM, GP, HS, IV, ?
 
-- (A) AO
-- (B) MW
-- (C) ZO
-- (D) ZP
+- (A) KY
+- (B) VI
+- (C) JY
+- (D) JZ
 
 **Q12.** *Clocks & Calendars · Easy · ~35s*
 
-If today is Saturday, what day will it be after 11 days?
+If today is Tuesday, what day will it be after 46 days?
 
-- (A) Wednesday
+- (A) Sunday
 - (B) Friday
-- (C) Tuesday
-- (D) Thursday
+- (C) Monday
+- (D) Saturday
 
-**Q13.** *Coding & Decoding · Easy · ~40s*
+**Q13.** *Visual & Spatial Reasoning · Easy · ~35s*
 
-In a code, 'WAVE' is written as 'ZDYH'. Using the same rule, how is 'SUN' written?
+What is the water image of the word 'ROAD'?
 
-- (A) UWP
-- (B) WYR
-- (C) XZS
-- (D) VXQ
+- (A) Same order, vertically inverted letters
+- (B) Rotated 180 degrees
+- (C) Reversed order with left–right flipped: DAOR
+- (D) Completely unchanged
 
 **Q14.** *Coding & Decoding · Easy · ~40s*
 
-In a code, 'SUN' is written as 'TVO'. Using the same rule, how is 'NEWS' written?
+In a code, 'NEWS' is written as 'MDVR'. Using the same rule, how is 'MOON' written?
 
-- (A) OFXT
-- (B) QHZV
-- (C) PGYU
-- (D) NEWS
+- (A) KMML
+- (B) LNNM
+- (C) NPPO
+- (D) MOON
 
 **Q15.** *Syllogisms · Moderate · ~70s*
 
-Statements: All trees are pens. All pens are living things.
-Conclusions: I. All trees are living things. II. All living things are trees.
+Statements: All books are trees. Some trees are round.
+Conclusions: I. Some trees are books. II. Some books are round.
 
-- (A) Only II follows
-- (B) Both follow
+- (A) Neither follows
+- (B) Only I follows
+- (C) Only II follows
+- (D) Both follow
+
+**Q16.** *Logical Deductions · Moderate · ~60s*
+
+Statement: If the shop is open, then we wait. the shop is open happened. What follows?
+
+- (A) Not we wait
+- (B) We wait is impossible
+- (C) Not the shop is open
+- (D) We wait
+
+**Q17.** *Syllogisms · Moderate · ~70s*
+
+Statements: All cats are tables. All tables are living things.
+Conclusions: I. All cats are living things. II. All living things are cats.
+
+- (A) Neither follows
+- (B) Only II follows
 - (C) Only I follows
-- (D) Neither follows
+- (D) Both follow
 
-**Q16.** *Directions · Moderate · ~75s*
+**Q18.** *Blood Relations · Moderate · ~70s*
 
-A person walks 3 km west, turns to face south and walks 9 km, then turns to face west and walks 3 km. Where is he relative to the start?
+Meera is the brother of Rohan. Aman is the mother of Rohan. Nikhil is the father of Aman. How is Meera related to Nikhil?
 
-- (A) 6 km west and 7 km south
-- (B) 6 km west and 9 km south
-- (C) 4 km west and 9 km south
-- (D) 8 km west and 9 km south
-
-**Q17.** *Clocks & Calendars · Moderate · ~50s*
-
-What is the smaller angle between the hour and minute hands at 9:10?
-
-- (A) 150
-- (B) 140
-- (C) 137
-- (D) 145
-
-**Q18.** *Clocks & Calendars · Moderate · ~50s*
-
-What is the smaller angle between the hour and minute hands at 4:15?
-
-- (A) 30.5
-- (B) 36.5
-- (C) 29.5
-- (D) 37.5
-
-**Q19.** *Blood Relations · Moderate · ~70s*
-
-Pointing to a man, Dev said, 'His mother is the only daughter of my mother.' How is Dev related to the man?
-
-- (A) Grandson
-- (B) Aunt
+- (A) Aunt
+- (B) Grandson
 - (C) Mother
 - (D) Sister
 
-**Q20.** *Coding & Decoding · Moderate · ~45s*
+**Q19.** *Analytical Puzzles · Moderate · ~75s*
 
-If 'FISH' is coded as 6-9-19-8, how is 'SUN' coded?
+Four boxes are coloured red, green, blue, yellow. Box Tara is not red; box Asha is green; box Arjun is not blue. What colour is box Priya? Box Tara is blue. Box Arjun is red.
 
-- (A) 20-22-15
-- (B) 6-9-19-8
-- (C) 19-21-14
-- (D) 8-6-13
+- (A) green
+- (B) yellow
+- (C) red
+- (D) blue
 
-**Q21.** *Logical Deductions · Moderate · ~60s*
+**Q20.** *Sequences & Series · Moderate · ~50s*
 
-Statement: If it rains, then data is lost. it rains happened. What follows?
+Find the next term: 5, 7, 13, 23, 37, 55, ?
 
-- (A) Data is lost
-- (B) Data is lost is impossible
-- (C) Not it rains
-- (D) Not data is lost
+- (A) 69
+- (B) 74
+- (C) 79
+- (D) 77
 
-**Q22.** *Logical Deductions · Moderate · ~60s*
+**Q21.** *Blood Relations · Moderate · ~70s*
 
-Statement: If the train is late, then we can buy it. the train is late happened. What follows?
+Kabir is the daughter of Priya, and Priya is the only son of Vikram. How is Kabir related to Vikram?
 
-- (A) Not the train is late
-- (B) We can buy it is impossible
-- (C) We can buy it
-- (D) Not we can buy it
+- (A) Granddaughter
+- (B) Aunt
+- (C) Sister
+- (D) Mother
 
-**Q23.** *Analytical Puzzles · Moderate · ~75s*
+**Q22.** *Directions · Moderate · ~75s*
 
-Four friends — Neha, Rohan, Vikram, Priya — work in four cities: Chennai, Mumbai, Kolkata, Hyderabad.
-Rohan works in Mumbai; Priya works in Hyderabad.
-Vikram does not work in Chennai; Neha does not work in Kolkata.
-Where does Neha work?
+A person walks 8 km south, turns to face east and walks 8 km, then turns to face north and walks 8 km. Where is he relative to the start?
 
-- (A) Chennai
-- (B) Mumbai
-- (C) Hyderabad
-- (D) Kolkata
+- (A) 6 km east
+- (B) 8 km east
+- (C) 10 km east
+- (D) 8 km east and 2 km north
 
-**Q24.** *Logical Deductions · Moderate · ~60s*
+**Q23.** *Blood Relations · Moderate · ~70s*
 
-Statement: If the system fails, then the meeting starts. the system fails happened. What follows?
+Aman is the sister of Kabir's father. How is Aman related to Kabir?
 
-- (A) Not the meeting starts
-- (B) The meeting starts
-- (C) The meeting starts is impossible
-- (D) Not the system fails
+- (A) Aunt
+- (B) Grandson
+- (C) Sister
+- (D) Mother
 
-**Q25.** *Sequences & Series · Difficult · ~65s*
+**Q24.** *Directions · Moderate · ~75s*
 
-Find the next term: 6, 20, 11, 22, 16, 24, ?
+A person walks 5 km north, turns to face west and walks 8 km, then turns to face north and walks 5 km. Where is he relative to the start?
 
-- (A) 20
-- (B) 33
-- (C) 21
-- (D) 23
+- (A) 10 km west and 10 km north
+- (B) 8 km west and 10 km north
+- (C) 6 km west and 10 km north
+- (D) 8 km west and 12 km north
 
-**Q26.** *Sequences & Series · Difficult · ~65s*
+**Q25.** *Directions · Difficult · ~75s*
 
-Find the next term: 4, 10, 8, 13, 12, 16, ?
+A person walks 7 km north, turns to face east and walks 5 km, then turns to face south and walks 7 km. Where is he relative to the start?
 
-- (A) 22
-- (B) 14
-- (C) 16
-- (D) 17
+- (A) 5 km east
+- (B) 7 km east
+- (C) 5 km east and 2 km north
+- (D) 3 km east
 
-**Q27.** *Directions · Difficult · ~75s*
+**Q26.** *Logical Deductions · Difficult · ~65s*
 
-A person walks 8 km east, turns to face south and walks 5 km, then turns to face east and walks 8 km. Where is he relative to the start?
+Argument: The new bus service is free, so it will reduce traffic congestion.
 
-- (A) 16 km east and 5 km south
-- (B) 14 km east and 5 km south
-- (C) 16 km east and 3 km south
-- (D) 18 km east and 5 km south
+Which option most weakens the argument?
+
+- (A) Many commuters will switch from private vehicles to the bus.
+- (B) The plan is cheap
+- (C) Everyone agrees with the policy
+- (D) A competing cause explains the result
+
+**Q27.** *Analytical Puzzles · Difficult · ~75s*
+
+Four friends — Nikhil, Ravi, Rohan, Ishita — work in four cities: Mumbai, Chennai, Pune, Hyderabad.
+Ravi works in Chennai; Ishita works in Hyderabad.
+Rohan does not work in Mumbai; Nikhil does not work in Pune.
+Where does Nikhil work?
+
+- (A) Hyderabad
+- (B) Chennai
+- (C) Pune
+- (D) Mumbai
 
 **Q28.** *Syllogisms · Difficult · ~70s*
 
-Statements: No trees are flowers. Some flowers are white.
-Conclusions: I. No trees is white. II. Some white things are flowers.
+Statements: All roses are dogs. Some dogs are round.
+Conclusions: I. Some dogs are roses. II. Some roses are round.
 
-- (A) Both follow
-- (B) Only I follows
-- (C) Neither follows
-- (D) Only II follows
+- (A) Only I follows
+- (B) Both follow
+- (C) Only II follows
+- (D) Neither follows
 
 **Q29.** *Analytical Puzzles · Difficult · ~75s*
 
-Four friends — Kriti, Arjun, Neha, Meera — work in four cities: Mumbai, Delhi, Hyderabad, Kolkata.
-Arjun works in Delhi; Meera works in Kolkata.
-Neha does not work in Mumbai; Kriti does not work in Hyderabad.
-Where does Kriti work?
+Four boxes are coloured blue, yellow, green, red. Box Tara is not blue; box Dev is yellow; box Vikram is not green. What colour is box Arjun? Box Tara is green. Box Vikram is blue.
 
-- (A) Hyderabad
-- (B) Mumbai
-- (C) Delhi
-- (D) Kolkata
+- (A) blue
+- (B) green
+- (C) yellow
+- (D) red
 
-**Q30.** *Directions · Difficult · ~75s*
+**Q30.** *Blood Relations · Difficult · ~70s*
 
-A person walks 7 km west, turns to face south and walks 5 km, then turns to face east and walks 7 km. Where is he relative to the start?
+Rohan is the brother of Meera. Priya is the mother of Meera. Aman is the father of Priya. How is Rohan related to Aman?
 
-- (A) 2 km west and 5 km south
-- (B) 3 km south
-- (C) 2 km east and 5 km south
-- (D) 5 km south
+- (A) Sister
+- (B) Grandson
+- (C) Mother
+- (D) Aunt
 
 ---
 
 ## Quantitative, DI & Data Sufficiency — Questions 31–50
 
-**Q31.** *Simple & Compound Interest · Easy · ~40s*
+**Q31.** *Number System · Easy · ~45s*
 
-Find the simple interest on ₹10000 at 5% per annum for 3 years. ₹
+Find the HCF of 84, 60 and 60.
 
-- (A) 1500
-- (B) 1503
-- (C) 1495
-- (D) 1501
+- (A) 13
+- (B) 12
+- (C) 17
+- (D) 6
 
-**Q32.** *Number System · Easy · ~45s*
+**Q32.** *Ratio & Proportion · Easy · ~40s*
 
-Find the HCF of 30, 12 and 30.
+₹1500 is divided in the ratio 3:7. What is the first share? ₹
 
-- (A) 8
-- (B) 4
-- (C) 6
-- (D) 14
+- (A) 450
+- (B) 453
+- (C) 440
+- (D) 452
 
-**Q33.** *Time, Speed & Distance · Easy · ~35s*
+**Q33.** *Data Interpretation · Easy · ~40s*
 
-A vehicle covers 180 km in 3 hours. What is its speed in km/h?
+| Year | Production ('000 units) |
+|---|---|
+| 2021 | 30 |
+| 2022 | 45 |
+| 2023 | 80 |
+| 2024 | 90 |
+| 2025 | 70 |
 
-- (A) 60
-- (B) 50
-- (C) 55
-- (D) 61
+What is the total production over the five years (in '000 units)?
 
-**Q34.** *Profit, Loss & Discount · Easy · ~40s*
+- (A) 321
+- (B) 320
+- (C) 316
+- (D) 315
 
-An article costing ₹300 is sold at a profit of 25%. What is the selling price? ₹
+**Q34.** *Permutations & Combinations · Easy · ~35s*
 
-- (A) 383
-- (B) 375
-- (C) 369
-- (D) 377
+Evaluate ^12C_4.
 
-**Q35.** *Number System · Moderate · ~60s*
+- (A) 485
+- (B) 495
+- (C) 492
+- (D) 498
 
-Find the smallest number which leaves remainder 2 when divided by 20, 6 and 18.
+**Q35.** *Algebra · Moderate · ~60s*
 
-- (A) 175
-- (B) 172
-- (C) 194
-- (D) 182
+Find the sum of the first 20 terms of the AP starting with 3 and common difference 3.
 
-**Q36.** *Probability · Moderate · ~70s*
+- (A) 624
+- (B) 622
+- (C) 630
+- (D) 626
 
-A bag has 4 red and 4 blue balls. Two balls are drawn together. What is the probability both are red?
+**Q36.** *Profit, Loss & Discount · Moderate · ~50s*
 
-- (A) 16/64
-- (B) 4/8
-- (C) 8/8
-- (D) 6/28
+An article is sold for ₹750 at a profit of 50%. What was its cost price? ₹
+
+- (A) 500
+- (B) 507
+- (C) 490
+- (D) 512
 
 **Q37.** *Number System · Moderate · ~50s*
 
-Find the LCM of 30, 20 and 9.
+Find the LCM of 15, 9 and 36.
 
-- (A) 180
-- (B) 185
-- (C) 186
-- (D) 175
+- (A) 172
+- (B) 186
+- (C) 168
+- (D) 180
 
-**Q38.** *Algebra · Moderate · ~50s*
+**Q38.** *Number System · Moderate · ~60s*
 
-Find the 6th term of the GP 1, 3, 9, …
+Find the smallest number which leaves remainder 5 when divided by 8, 10 and 6.
 
-- (A) 247
-- (B) 243
-- (C) 249
-- (D) 250
-
-**Q39.** *Data Interpretation · Moderate · ~45s*
-
-| Year | Production ('000 units) |
-|---|---|
-| 2021 | 40 |
-| 2022 | 90 |
-| 2023 | 40 |
-| 2024 | 100 |
-| 2025 | 50 |
-
-What is the average annual production (in '000 units)?
-
-- (A) 66
-- (B) 64
-- (C) 63
-- (D) 59
-
-**Q40.** *Algebra · Moderate · ~50s*
-
-Find the 7th term of the GP 4, 8, 16, …
-
-- (A) 263
-- (B) 236
-- (C) 259
-- (D) 256
-
-**Q41.** *Profit, Loss & Discount · Moderate · ~50s*
-
-An article is sold for ₹550 at a profit of 10%. What was its cost price? ₹
-
-- (A) 494
-- (B) 493
-- (C) 500
-- (D) 510
-
-**Q42.** *Probability · Moderate · ~60s*
-
-Two fair dice are thrown. What is the probability that the sum is 10?
-
-- (A) 1/6
-- (B) 3/36
-- (C) 1/12
-- (D) 5/36
-
-**Q43.** *Algebra · Moderate · ~50s*
-
-Find the 5th term of the GP 1, 2, 4, …
-
-- (A) 9
-- (B) 19
-- (C) 16
-- (D) 6
-
-**Q44.** *Number System · Moderate · ~60s*
-
-Find the smallest number which leaves remainder 2 when divided by 6, 15 and 8.
-
-- (A) 122
-- (B) 117
-- (C) 115
-- (D) 124
-
-**Q45.** *Number System · Difficult · ~45s*
-
-What is the unit digit of 3^56?
-
-- (A) 4
-- (B) 2
-- (C) 1
-- (D) 3
-
-**Q46.** *Number System · Difficult · ~60s*
-
-Find the smallest number which leaves remainder 3 when divided by 6, 8 and 10.
-
-- (A) 128
-- (B) 113
-- (C) 123
+- (A) 125
+- (B) 130
+- (C) 122
 - (D) 129
 
-**Q47.** *Number System · Difficult · ~55s*
+**Q39.** *Algebra · Moderate · ~60s*
 
-How many factors does 36 have?
+Find the sum of the first 20 terms of the AP starting with 3 and common difference 2.
 
-- (A) 9
-- (B) 2
-- (C) 5
-- (D) 19
+- (A) 440
+- (B) 445
+- (C) 428
+- (D) 430
 
-**Q48.** *Ratio & Proportion · Difficult · ~60s*
+**Q40.** *Percentages · Moderate · ~50s*
 
-If A:B = 1:5 and B:C = 5:4, what is A:B:C?
+A value is increased by 30% and then decreased by 20%. What is the net percentage change?
 
-- (A) 1 : 20 : 4
-- (B) 4 : 20 : 20
-- (C) 4 : 5 : 20
-- (D) 1 : 5 : 4
+- (A) 6% decrease
+- (B) 4% decrease
+- (C) 3% increase
+- (D) 4% increase
 
-**Q49.** *Number System · Difficult · ~45s*
+**Q41.** *Number System · Moderate · ~60s*
 
-What is the unit digit of 4^64?
+Find the smallest number which leaves remainder 2 when divided by 6, 24 and 18.
 
-- (A) 11
-- (B) 3
-- (C) 7
+- (A) 74
+- (B) 69
+- (C) 66
+- (D) 70
+
+**Q42.** *Number System · Moderate · ~50s*
+
+Find the LCM of 30, 15 and 25.
+
+- (A) 143
+- (B) 146
+- (C) 157
+- (D) 150
+
+**Q43.** *Probability · Moderate · ~70s*
+
+A bag has 5 red and 4 blue balls. Two balls are drawn together. What is the probability both are red?
+
+- (A) 25/81
+- (B) 6/36
+- (C) 10/36
+- (D) 5/9
+
+**Q44.** *Ratio & Proportion · Moderate · ~75s*
+
+A invests ₹4000 for 12 months and B invests ₹5000 for 4 months. If the total profit is ₹850, what is A's share? ₹
+
+- (A) 603
+- (B) 604
+- (C) 608
+- (D) 600
+
+**Q45.** *Mixtures & Alligation · Difficult · ~60s*
+
+In what ratio should two ingredients costing ₹25/kg and ₹60/kg be mixed to get a mixture worth ₹35/kg?
+
+- (A) 10 : 25
+- (B) 26 : 10
+- (C) 25 : 11
+- (D) 5 : 2
+
+**Q46.** *Data Sufficiency · Difficult · ~70s*
+
+What is the value of x?
+
+Statement I: x is a multiple of 7.
+
+Statement II: 9 < x < 19.
+
+- (A) Both statements together
+- (B) Statement II only
+- (C) Either statement alone
+- (D) Statement I only
+
+**Q47.** *Profit, Loss & Discount · Difficult · ~70s*
+
+A trader marks goods 10% above cost and allows a 10% discount. What is the profit percent?
+
+- (A) -1
+- (B) 4
+- (C) 9
 - (D) 6
 
-**Q50.** *Data Interpretation · Difficult · ~60s*
+**Q48.** *Simple & Compound Interest · Difficult · ~55s*
 
-| Year | Production ('000 units) |
-|---|---|
-| 2021 | 40 |
-| 2022 | 90 |
-| 2023 | 40 |
-| 2024 | 100 |
-| 2025 | 50 |
+Find the amount after 2 years on ₹8000 at 5% compound interest, compounded annually. ₹
 
-What is the percentage increase from 2021 to 2025?
+- (A) 8820
+- (B) 8817
+- (C) 8816
+- (D) 8814
 
-- (A) 25
-- (B) 18
-- (C) 17
-- (D) 33
+**Q49.** *Percentages · Difficult · ~50s*
+
+A value is increased by 10% and then decreased by 25%. What is the net percentage change?
+
+- (A) 21.5% decrease
+- (B) 17.5% decrease
+- (C) 18.5% decrease
+- (D) 7.5% decrease
+
+**Q50.** *Profit, Loss & Discount · Difficult · ~70s*
+
+A trader marks goods 20% above cost and allows a 10% discount. What is the profit percent?
+
+- (A) 10
+- (B) 3
+- (C) 6
+- (D) 8
 
 ---
 
@@ -520,93 +516,93 @@ What is the percentage increase from 2021 to 2025?
 
 **Q51.** *Moral Reasoning · Moderate · ~40s*
 
-You are a project head in an organisation. Your manager asks you to hide a mistake in a client report. What is the most ethical course of action?
+You are an intern in an organisation. A product has a minor defect that does not affect safety. What is the most ethical course of action?
 
-- (A) Hide it as instructed
-- (B) Blame a colleague
-- (C) Refuse and correct the report through proper channels
-- (D) Delete the evidence
+- (A) Say nothing
+- (B) Blame the supplier
+- (C) Wait for complaints
+- (D) Disclose it to customers and offer a remedy
 
 **Q52.** *Moral Reasoning · Moderate · ~40s*
 
-You are a branch head in an organisation. You witness discrimination in a promotion decision. What is the most ethical course of action?
+You are a HR executive in an organisation. A junior asks you to sign off on work you have not verified. What is the most ethical course of action?
 
-- (A) Warn the victim to stay quiet
-- (B) Join the majority
-- (C) Report it through the proper channel
-- (D) Ignore it
+- (A) Sign to save time
+- (B) Decline and offer to help verify the work
+- (C) Tell them to ask someone else
+- (D) Sign and review later
 
 **Q53.** *Moral Reasoning · Moderate · ~40s*
 
-You are an accounts officer in an organisation. A customer is overcharged due to a system error in your favour. What is the most ethical course of action?
+You are a manager in an organisation. You witness discrimination in a promotion decision. What is the most ethical course of action?
 
-- (A) Split the amount with a colleague
-- (B) Refund only if they complain
-- (C) Refund the customer and report the error
-- (D) Keep the extra amount
+- (A) Ignore it
+- (B) Report it through the proper channel
+- (C) Warn the victim to stay quiet
+- (D) Join the majority
 
 **Q54.** *Moral Reasoning · Moderate · ~40s*
 
-You are an accounts officer in an organisation. A colleague is harassing a junior repeatedly. What is the most ethical course of action?
+You are a team leader in an organisation. The company can cut costs by using a supplier with poor labour practices. What is the most ethical course of action?
 
-- (A) Tell the junior to adjust
-- (B) Report it and support the victim
-- (C) Meddle publicly without evidence
-- (D) Ignore it
+- (A) Use them quietly
+- (B) Use them with a disclaimer
+- (C) Use them and audit later
+- (D) Reject the supplier on ethical grounds
 
 **Q55.** *Moral Reasoning · Moderate · ~40s*
 
-You are a storekeeper in an organisation. You witness discrimination in a promotion decision. What is the most ethical course of action?
+You are an intern in an organisation. The company can cut costs by using a supplier with poor labour practices. What is the most ethical course of action?
 
-- (A) Report it through the proper channel
-- (B) Warn the victim to stay quiet
-- (C) Join the majority
-- (D) Ignore it
+- (A) Reject the supplier on ethical grounds
+- (B) Use them and audit later
+- (C) Use them quietly
+- (D) Use them with a disclaimer
 
 **Q56.** *Moral Reasoning · Difficult · ~40s*
 
-You are an intern in an organisation. A colleague asks you to mark attendance for a day they did not work. What is the most ethical course of action?
+You are a team leader in an organisation. You can use unpublished information to make a personal profit. What is the most ethical course of action?
 
-- (A) Do it once as a favour
-- (B) Refuse and explain that records must be accurate
-- (C) Agree quietly
-- (D) Ask for money in return
+- (A) Tell a friend to use it
+- (B) Do not use it; maintain fairness and confidentiality
+- (C) Use a small portion
+- (D) Use it if detection is unlikely
 
 **Q57.** *Moral Reasoning · Difficult · ~40s*
 
-You are an analyst in an organisation. A promotion is being given to a relative rather than a deserving employee. What is the most ethical course of action?
+You are a supervisor in an organisation. A friend asks you to share a confidential client list. What is the most ethical course of action?
 
-- (A) Stay neutral
-- (B) Oppose the favouritism through the proper process
-- (C) Ask for a favour in return
-- (D) Support it quietly
+- (A) Share it quietly
+- (B) Share only names
+- (C) Share after office hours
+- (D) Refuse and explain the confidentiality duty
 
 **Q58.** *Moral Reasoning · Difficult · ~40s*
 
-You are a storekeeper in an organisation. Your boss asks you to falsify an expense claim. What is the most ethical course of action?
+You are a storekeeper in an organisation. A new policy collects user data without clear consent. What is the most ethical course of action?
 
-- (A) Ask someone else to do it
-- (B) Do as told
-- (C) Refuse and explain the integrity concern
-- (D) Falsify a smaller amount
+- (A) Proceed silently
+- (B) Require informed consent and purpose limitation
+- (C) Sell the data quickly
+- (D) Collect only a little
 
-**Q59.** *Moral Reasoning · Difficult · ~40s*
+**Q59.** *Moral Reasoning · Moderate · ~40s*
 
-You are a consultant in an organisation. Your manager asks you to hide a mistake in a client report. What is the most ethical course of action?
+You are a purchase executive in an organisation. The team will miss a deadline because of your error. What is the most ethical course of action?
 
-- (A) Refuse and correct the report through proper channels
-- (B) Delete the evidence
-- (C) Blame a colleague
-- (D) Hide it as instructed
+- (A) Own the error, inform stakeholders and fix it
+- (B) Blame the system
+- (C) Resign immediately
+- (D) Hide it until noticed
 
 **Q60.** *Moral Reasoning · Moderate · ~40s*
 
-You are a project head in an organisation. A junior asks you to sign off on work you have not verified. What is the most ethical course of action?
+You are a HR executive in an organisation. A colleague takes credit for your work in a review meeting. What is the most ethical course of action?
 
-- (A) Sign to save time
-- (B) Sign and review later
-- (C) Decline and offer to help verify the work
-- (D) Tell them to ask someone else
+- (A) Clarify your contribution politely with evidence
+- (B) Stay silent
+- (C) Take credit for someone else's work
+- (D) Publicly accuse them
 
 ---
 

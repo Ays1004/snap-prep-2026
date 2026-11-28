@@ -22,6 +22,9 @@ During the 29 Nov 2026 research window:
 
 This is a limitation, not a failure of the study system: the workspace substitutes **a large original practice bank and 10 full mocks**, and gives you a ready-to-use intake process for adding genuine PYQs later.
 
+### New source pointer (second research pass, 29 Nov 2026)
+A commercial compilation covering **SNAP 2005–2023** (Disha Experts, 2024) was verified **bibliographically** — see [Third_Party_PYQ_Sources.md](Third_Party_PYQ_Sources.md). Year folders for 2005–2020 were added as **intake placeholders** with source pointers. **No questions were copied**; the verified count stays 0 because the book is copyrighted and only metadata was accessible.
+
 ### Folder guide
 
 | Path | Contents |

@@ -26,101 +26,102 @@
 
 **Q1.** *Vocabulary · Easy · ~30s*
 
-Choose the word most similar in meaning to 'Alleviate'.
+Choose the antonym of 'Integrate'.
 
-- (A) Relieve
-- (B) Intensify
-- (C) Aggravate
-- (D) Worsen
+- (A) Combine
+- (B) Separate
+- (C) Merge
+- (D) Unify
 
 **Q2.** *Vocabulary · Easy · ~30s*
 
-Choose the word most similar in meaning to 'Fortify'.
+Choose the word most similar in meaning to 'Eloquent'.
 
-- (A) Strengthen
-- (B) Erode
-- (C) Weaken
-- (D) Undermine
+- (A) Mute
+- (B) Articulate
+- (C) Hesitant
+- (D) Dull
 
-**Q3.** *Reading Comprehension · Moderate · ~30s*
+**Q3.** *Reading Comprehension · Moderate · ~40s*
 
-Passage: A small shop owner began accepting digital payments after customers asked for it. Sales rose, but so did complaints about transaction failures. She responded by keeping a cash option and displaying a help number, which restored customer confidence.
+Passage: Water scarcity is often described as a future crisis, but many regions already face it. Rainwater harvesting, drip irrigation and wastewater recycling can reduce dependence on distant sources. The biggest barrier is not technology but the absence of local maintenance.
 
-Question: Why did the owner adopt digital payments?
+Question: What is the main point?
 
-- (A) Cash was banned
-- (B) Competitors closed
-- (C) The government ordered it
-- (D) Customers requested them
+- (A) Technology is unavailable everywhere
+- (B) Practical measures can ease water scarcity, but maintenance is key
+- (C) Water scarcity is imaginary
+- (D) Distant sources are always reliable
 
 **Q4.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(D) Therefore it was rejected. (B) It aimed to reduce traffic. (C) However, the cost was high. (A) The scheme was useful.
+(C) Some residents objected. (D) The plan was eventually revised. (A) A new road was proposed. (B) It would bypass the town.
 
-- (A) Therefore it was rejected. It aimed to reduce traffic. However, the cost was high. The scheme was useful.
-- (B) The scheme was useful. It aimed to reduce traffic. However, the cost was high. Therefore it was rejected.
-- (C) However, the cost was high. The scheme was useful. It aimed to reduce traffic. Therefore it was rejected.
-- (D) It aimed to reduce traffic. Therefore it was rejected. However, the cost was high. The scheme was useful.
+- (A) The plan was eventually revised. It would bypass the town. Some residents objected. A new road was proposed.
+- (B) A new road was proposed. It would bypass the town. Some residents objected. The plan was eventually revised.
+- (C) The plan was eventually revised. Some residents objected. A new road was proposed. It would bypass the town.
+- (D) The plan was eventually revised. Some residents objected. It would bypass the town. A new road was proposed.
 
 **Q5.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(D) The plan was eventually revised. (A) A new road was proposed. (B) It would bypass the town. (C) Some residents objected.
+(D) Soon it had thirty members. (A) A book club started in the office. (B) At first, few members joined. (C) Word spread slowly.
 
-- (A) It would bypass the town. Some residents objected. The plan was eventually revised. A new road was proposed.
-- (B) A new road was proposed. It would bypass the town. Some residents objected. The plan was eventually revised.
-- (C) A new road was proposed. The plan was eventually revised. It would bypass the town. Some residents objected.
-- (D) The plan was eventually revised. Some residents objected. It would bypass the town. A new road was proposed.
+- (A) Soon it had thirty members. At first, few members joined. A book club started in the office. Word spread slowly.
+- (B) A book club started in the office. At first, few members joined. Word spread slowly. Soon it had thirty members.
+- (C) Word spread slowly. At first, few members joined. A book club started in the office. Soon it had thirty members.
+- (D) Soon it had thirty members. A book club started in the office. Word spread slowly. At first, few members joined.
 
 **Q6.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(D) We boarded it quickly. (B) The train was late. (A) We waited at the platform. (C) Finally it arrived at 6 p.m.
+(C) However, the cost was high. (B) It aimed to reduce traffic. (D) Therefore it was rejected. (A) The scheme was useful.
 
-- (A) We boarded it quickly. The train was late. Finally it arrived at 6 p.m. We waited at the platform.
-- (B) We waited at the platform. The train was late. Finally it arrived at 6 p.m. We boarded it quickly.
-- (C) We boarded it quickly. Finally it arrived at 6 p.m. We waited at the platform. The train was late.
-- (D) The train was late. Finally it arrived at 6 p.m. We boarded it quickly. We waited at the platform.
+- (A) However, the cost was high. It aimed to reduce traffic. The scheme was useful. Therefore it was rejected.
+- (B) Therefore it was rejected. However, the cost was high. It aimed to reduce traffic. The scheme was useful.
+- (C) The scheme was useful. It aimed to reduce traffic. However, the cost was high. Therefore it was rejected.
+- (D) The scheme was useful. Therefore it was rejected. It aimed to reduce traffic. However, the cost was high.
 
 **Q7.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(A) Rainfall was heavy in July. (C) Authorities relaxed restrictions. (D) Farmers welcomed the decision. (B) The reservoir filled quickly.
+(C) It killed the bacteria. (A) Fleming noticed a mould. (B) He was working on bacteria. (D) This discovery changed medicine.
 
-- (A) Rainfall was heavy in July. The reservoir filled quickly. Authorities relaxed restrictions. Farmers welcomed the decision.
-- (B) Authorities relaxed restrictions. The reservoir filled quickly. Farmers welcomed the decision. Rainfall was heavy in July.
-- (C) Authorities relaxed restrictions. Farmers welcomed the decision. Rainfall was heavy in July. The reservoir filled quickly.
-- (D) The reservoir filled quickly. Rainfall was heavy in July. Farmers welcomed the decision. Authorities relaxed restrictions.
+- (A) He was working on bacteria. Fleming noticed a mould. This discovery changed medicine. It killed the bacteria.
+- (B) He was working on bacteria. It killed the bacteria. Fleming noticed a mould. This discovery changed medicine.
+- (C) He was working on bacteria. Fleming noticed a mould. It killed the bacteria. This discovery changed medicine.
+- (D) Fleming noticed a mould. He was working on bacteria. This discovery changed medicine. It killed the bacteria.
 
 **Q8.** *Para Jumbles · Difficult · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(B) It would bypass the town. (D) The plan was eventually revised. (A) A new road was proposed. (C) Some residents objected.
+(B) The train was late. (A) We waited at the platform. (D) We boarded it quickly. (C) Finally it arrived at 6 p.m.
 
-- (A) It would bypass the town. The plan was eventually revised. Some residents objected. A new road was proposed.
-- (B) Some residents objected. The plan was eventually revised. It would bypass the town. A new road was proposed.
-- (C) It would bypass the town. Some residents objected. A new road was proposed. The plan was eventually revised.
-- (D) A new road was proposed. It would bypass the town. Some residents objected. The plan was eventually revised.
+- (A) Finally it arrived at 6 p.m. The train was late. We waited at the platform. We boarded it quickly.
+- (B) We waited at the platform. The train was late. Finally it arrived at 6 p.m. We boarded it quickly.
+- (C) The train was late. Finally it arrived at 6 p.m. We waited at the platform. We boarded it quickly.
+- (D) We boarded it quickly. Finally it arrived at 6 p.m. The train was late. We waited at the platform.
 
 **Q9.** *Para Jumbles · Difficult · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(A) A cyclone hit the coast. (D) Authorities soon began relief work. (B) It caused widespread damage. (C) Many homes were destroyed.
+(C) Crop yields improved. (D) The village became self-sufficient. (A) The soil was poor. (B) Farmers added compost.
 
-- (A) It caused widespread damage. Authorities soon began relief work. A cyclone hit the coast. Many homes were destroyed.
-- (B) Many homes were destroyed. A cyclone hit the coast. It caused widespread damage. Authorities soon began relief work.
-- (C) A cyclone hit the coast. It caused widespread damage. Many homes were destroyed. Authorities soon began relief work.
-- (D) Many homes were destroyed. It caused widespread damage. Authorities soon began relief work. A cyclone hit the coast.
+- (A) Crop yields improved. Farmers added compost. The village became self-sufficient. The soil was poor.
+- (B) Farmers added compost. The soil was poor. Crop yields improved. The village became self-sufficient.
+- (C) The soil was poor. Farmers added compost. Crop yields improved. The village became self-sufficient.
+- (D) Farmers added compost. Crop yields improved. The village became self-sufficient. The soil was poor.
 
-**Q10.** *Grammar · Difficult · ~40s*
+**Q10.** *Para Jumbles · Difficult · ~75s*
 
-Choose the correct form: 'They ___ when the power failed.'
+Arrange these sentences into a coherent paragraph:
+(D) The village became self-sufficient. (A) The soil was poor. (C) Crop yields improved. (B) Farmers added compost.
 
-- (A) have slept
-- (B) were sleeping
-- (C) slept
-- (D) sleep
+- (A) Crop yields improved. The village became self-sufficient. Farmers added compost. The soil was poor.
+- (B) The soil was poor. Farmers added compost. Crop yields improved. The village became self-sufficient.
+- (C) Crop yields improved. The soil was poor. The village became self-sufficient. Farmers added compost.
+- (D) Farmers added compost. Crop yields improved. The village became self-sufficient. The soil was poor.
 
 ---
 
@@ -128,411 +129,409 @@ Choose the correct form: 'They ___ when the power failed.'
 
 **Q11.** *Coding & Decoding · Easy · ~40s*
 
-In a code, 'FAST' is written as 'DYQR'. Using the same rule, how is 'FISH' written?
+In a code, 'SAND' is written as 'TBOE'. Using the same rule, how is 'LAMP' written?
 
-- (A) EHRG
-- (B) CFPE
-- (C) FISH
-- (D) DGQF
+- (A) ODPS
+- (B) MBNQ
+- (C) LAMP
+- (D) NCOR
 
-**Q12.** *Coding & Decoding · Easy · ~40s*
+**Q12.** *Visual & Spatial Reasoning · Easy · ~35s*
 
-In a code, 'GATE' is written as 'HBUF'. Using the same rule, how is 'SUN' written?
+What is the mirror image of the word 'TABLE'?
 
-- (A) UWP
-- (B) VXQ
-- (C) SUN
-- (D) TVO
+- (A) Same order, vertically inverted letters
+- (B) Reversed order with left–right flipped: ELBAT
+- (C) Completely unchanged
+- (D) Rotated 180 degrees
 
-**Q13.** *Clocks & Calendars · Easy · ~35s*
+**Q13.** *Seating Arrangements · Easy · ~55s*
 
-If today is Tuesday, what day will it be after 19 days?
+Five people — Asha, Ravi, Kriti, Dev, Nikhil — sit in a row.
+(i) Asha is at the left end.
+(ii) Ravi sits immediately to the right of Asha.
+(iii) Kriti sits in the middle.
+(iv) Dev sits immediately to the left of Nikhil.
+Who sits at the right end?
 
-- (A) Sunday
-- (B) Monday
-- (C) Tuesday
-- (D) Saturday
+- (A) Asha
+- (B) Kriti
+- (C) Nikhil
+- (D) Ravi
 
-**Q14.** *Clocks & Calendars · Easy · ~35s*
+**Q14.** *Coding & Decoding · Easy · ~30s*
 
-If today is Wednesday, what day will it be after 14 days?
+If 'WAVE' is coded as 'EVAW', what is the code for 'WAVE'?
 
-- (A) Friday
-- (B) Tuesday
-- (C) Thursday
-- (D) Wednesday
+- (A) EVAW
+- (B) XBWF
+- (C) AVEW
+- (D) VZUD
 
 **Q15.** *Coding & Decoding · Easy · ~40s*
 
-In a code, 'DOG' is written as 'GRJ'. Using the same rule, how is 'FISH' written?
+In a code, 'COLD' is written as 'AMJB'. Using the same rule, how is 'PEN' written?
 
-- (A) KNXM
-- (B) JMWL
-- (C) ILVK
-- (D) HKUJ
+- (A) ODM
+- (B) PEN
+- (C) MBK
+- (D) NCL
 
-**Q16.** *Analytical Puzzles · Moderate · ~75s*
+**Q16.** *Syllogisms · Moderate · ~70s*
 
-Four friends — Asha, Tara, Kriti, Neha — work in four cities: Hyderabad, Kolkata, Mumbai, Delhi.
-Tara works in Kolkata; Neha works in Delhi.
-Kriti does not work in Hyderabad; Asha does not work in Mumbai.
-Where does Asha work?
+Statements: No dogs are birds. Some birds are white.
+Conclusions: I. No dogs is white. II. Some white things are birds.
 
-- (A) Kolkata
-- (B) Mumbai
-- (C) Delhi
-- (D) Hyderabad
+- (A) Only I follows
+- (B) Both follow
+- (C) Neither follows
+- (D) Only II follows
 
-**Q17.** *Analytical Puzzles · Moderate · ~75s*
+**Q17.** *Blood Relations · Moderate · ~70s*
 
-Four friends — Aman, Tara, Asha, Sana — work in four cities: Pune, Hyderabad, Chennai, Mumbai.
-Tara works in Hyderabad; Sana works in Mumbai.
-Asha does not work in Pune; Aman does not work in Chennai.
-Where does Aman work?
+Tara is the sister of Priya's father. How is Tara related to Priya?
 
-- (A) Pune
-- (B) Hyderabad
-- (C) Chennai
-- (D) Mumbai
+- (A) Sister
+- (B) Mother
+- (C) Aunt
+- (D) Grandson
 
-**Q18.** *Clocks & Calendars · Moderate · ~50s*
+**Q18.** *Logical Deductions · Moderate · ~60s*
 
-What is the smaller angle between the hour and minute hands at 6:15?
+Statement: If the system fails, then the meeting starts. the system fails happened. What follows?
 
-- (A) 105.5
-- (B) 93.5
-- (C) 97.5
-- (D) 99.5
+- (A) The meeting starts
+- (B) Not the meeting starts
+- (C) The meeting starts is impossible
+- (D) Not the system fails
 
-**Q19.** *Clocks & Calendars · Moderate · ~50s*
+**Q19.** *Logical Deductions · Moderate · ~60s*
 
-What is the smaller angle between the hour and minute hands at 11:45?
+Statement: If the shop is open, then we can buy it. the shop is open happened. What follows?
 
-- (A) 82.5
-- (B) 77.5
-- (C) 72.5
-- (D) 74.5
+- (A) Not the shop is open
+- (B) We can buy it
+- (C) We can buy it is impossible
+- (D) Not we can buy it
 
-**Q20.** *Clocks & Calendars · Moderate · ~50s*
+**Q20.** *Sequences & Series · Moderate · ~65s*
 
-What is the smaller angle between the hour and minute hands at 2:40?
+Find the next term: 4, 20, 8, 25, 12, 30, ?
 
-- (A) 157
-- (B) 150
-- (C) 165
-- (D) 160
+- (A) 12
+- (B) 10
+- (C) 11
+- (D) 16
 
 **Q21.** *Directions · Moderate · ~75s*
 
-A person walks 7 km south, turns to face east and walks 7 km, then turns to face south and walks 7 km. Where is he relative to the start?
+A person walks 9 km south, turns to face west and walks 7 km, then turns to face south and walks 9 km. Where is he relative to the start?
 
-- (A) 7 km east and 12 km south
-- (B) 7 km east and 14 km south
-- (C) 9 km east and 14 km south
-- (D) 5 km east and 14 km south
+- (A) 9 km west and 18 km south
+- (B) 7 km west and 16 km south
+- (C) 7 km west and 18 km south
+- (D) 5 km west and 18 km south
 
 **Q22.** *Logical Deductions · Moderate · ~60s*
 
-Statement: If it rains, then we can buy it. it rains happened. What follows?
+Statement: If he studies, then the meeting starts. It is known that the meeting starts did not happen. What follows?
 
-- (A) We can buy it
-- (B) We can buy it is impossible
-- (C) Not we can buy it
-- (D) Not it rains
+- (A) Not the meeting starts
+- (B) Not he studies
+- (C) The meeting starts is impossible
+- (D) Nothing follows
 
-**Q23.** *Blood Relations · Moderate · ~70s*
+**Q23.** *Sequences & Series · Moderate · ~50s*
 
-Arjun has a daughter Rohan and a son Ravi. Kriti is Rohan's daughter. How is Ravi related to Kriti?
+Find the next term: 2, 5, 12, 23, 38, 57, ?
 
-- (A) Aunt
-- (B) Sister
-- (C) Uncle
-- (D) Mother
+- (A) 70
+- (B) 72
+- (C) 81
+- (D) 80
 
-**Q24.** *Blood Relations · Moderate · ~70s*
+**Q24.** *Syllogisms · Moderate · ~70s*
 
-Pointing to a boy, Arjun said, 'He is the son of my wife's only brother.' How is the boy related to Arjun?
+Statements: No trees are roses. Some roses are white.
+Conclusions: I. No trees is white. II. Some white things are roses.
 
-- (A) Sister
-- (B) Nephew
-- (C) Aunt
-- (D) Mother
+- (A) Neither follows
+- (B) Only II follows
+- (C) Both follow
+- (D) Only I follows
 
-**Q25.** *Logical Deductions · Moderate · ~65s*
+**Q25.** *Sequences & Series · Moderate · ~50s*
 
-Argument: Since the skim ended, sales fell; therefore the scheme was effective.
+Find the next term: 2, 6, 14, 26, 42, 62, ?
+
+- (A) 87
+- (B) 89
+- (C) 86
+- (D) 84
+
+**Q26.** *Logical Deductions · Difficult · ~65s*
+
+Argument: A company's sales rose after it launched a new advertisement. Therefore the advertisement caused the rise.
 
 Which option most weakens the argument?
 
-- (A) A competing cause explains the result
+- (A) The plan is cheap
 - (B) Everyone agrees with the policy
-- (C) A seasonal dip occurs every January.
-- (D) The plan is cheap
-
-**Q26.** *Coding & Decoding · Difficult · ~45s*
-
-If 'DOG' is coded as 4-15-7, how is 'RED' coded?
-
-- (A) 9-22-23
-- (B) 19-6-5
-- (C) 4-15-7
-- (D) 18-5-4
+- (C) A major competitor closed down during the same period.
+- (D) A competing cause explains the result
 
 **Q27.** *Directions · Difficult · ~75s*
 
-A person walks 10 km west, turns to face south and walks 9 km, then turns to face east and walks 10 km. Where is he relative to the start?
+A person walks 9 km west, turns to face north and walks 2 km, then turns to face east and walks 9 km. Where is he relative to the start?
 
-- (A) 9 km south
-- (B) 7 km south
-- (C) 2 km west and 9 km south
-- (D) 2 km east and 9 km south
+- (A) 4 km north
+- (B) 2 km east and 2 km north
+- (C) 2 km north
+- (D) 2 km west and 2 km north
 
-**Q28.** *Analytical Puzzles · Difficult · ~75s*
+**Q28.** *Coding & Decoding · Difficult · ~45s*
 
-Four boxes are coloured red, yellow, green, blue. Box Ishita is not red; box Ravi is yellow; box Arjun is not green. What colour is box Kriti? Box Ishita is green. Box Arjun is red.
+If 'SUN' is coded as 19-21-14, how is 'GATE' coded?
 
-- (A) blue
-- (B) green
-- (C) red
-- (D) yellow
+- (A) 20-26-7-22
+- (B) 7-1-20-5
+- (C) 8-2-21-6
+- (D) 19-21-14
 
-**Q29.** *Directions · Difficult · ~75s*
+**Q29.** *Syllogisms · Difficult · ~70s*
 
-A person walks 12 km west, turns to face north and walks 7 km, then turns to face east and walks 12 km. Where is he relative to the start?
+Statements: All flowers are trees. Some trees are round.
+Conclusions: I. Some trees are flowers. II. Some flowers are round.
 
-- (A) 7 km north
-- (B) 2 km east and 7 km north
-- (C) 2 km west and 7 km north
-- (D) 9 km north
+- (A) Neither follows
+- (B) Both follow
+- (C) Only II follows
+- (D) Only I follows
 
-**Q30.** *Blood Relations · Difficult · ~70s*
+**Q30.** *Directions · Difficult · ~75s*
 
-Pointing to a man, Asha said, 'His mother is the only daughter of my mother.' How is Asha related to the man?
+A person walks 11 km west, turns to face north and walks 7 km, then turns to face east and walks 11 km. Where is he relative to the start?
 
-- (A) Aunt
-- (B) Mother
-- (C) Grandson
-- (D) Sister
+- (A) 9 km north
+- (B) 2 km west and 7 km north
+- (C) 2 km east and 7 km north
+- (D) 7 km north
 
 ---
 
 ## Quantitative, DI & Data Sufficiency — Questions 31–50
 
-**Q31.** *Data Interpretation · Easy · ~40s*
+**Q31.** *Time & Work · Easy · ~50s*
+
+A can complete a work in 8 days and B in 6 days. Working together, in how many days do they finish?
+
+- (A) 11.43
+- (B) 7.43
+- (C) 0.43
+- (D) 3.43
+
+**Q32.** *Averages · Easy · ~40s*
+
+Find the average of: 37, 42, 42, 39.
+
+- (A) 40
+- (B) 36
+- (C) 30
+- (D) 45
+
+**Q33.** *Number System · Easy · ~45s*
+
+Find the HCF of 54, 72 and 36.
+
+- (A) 15
+- (B) 18
+- (C) 23
+- (D) 16
+
+**Q34.** *Data Interpretation · Easy · ~40s*
+
+| Year | Production ('000 units) |
+|---|---|
+| 2021 | 80 |
+| 2022 | 45 |
+| 2023 | 60 |
+| 2024 | 80 |
+| 2025 | 45 |
+
+What is the total production over the five years (in '000 units)?
+
+- (A) 311
+- (B) 310
+- (C) 305
+- (D) 314
+
+**Q35.** *Profit, Loss & Discount · Easy · ~40s*
+
+An article costing ₹1000 is sold at a profit of 25%. What is the selling price? ₹
+
+- (A) 1245
+- (B) 1250
+- (C) 1248
+- (D) 1243
+
+**Q36.** *Data Interpretation · Moderate · ~50s*
+
+| Year | Production ('000 units) |
+|---|---|
+| 2021 | 60 |
+| 2022 | 30 |
+| 2023 | 40 |
+| 2024 | 120 |
+| 2025 | 100 |
+
+Production in 2025 is what percent of production in 2021?
+
+- (A) 158.67
+- (B) 161.67
+- (C) 170.67
+- (D) 166.67
+
+**Q37.** *Ratio & Proportion · Moderate · ~75s*
+
+A invests ₹2000 for 6 months and B invests ₹2000 for 4 months. If the total profit is ₹750, what is A's share? ₹
+
+- (A) 442
+- (B) 456
+- (C) 455
+- (D) 450
+
+**Q38.** *Number System · Moderate · ~45s*
+
+What is the unit digit of 4^99?
+
+- (A) 4
+- (B) 7
+- (C) 1
+- (D) 3
+
+**Q39.** *Data Interpretation · Moderate · ~60s*
 
 | Year | Production ('000 units) |
 |---|---|
 | 2021 | 80 |
 | 2022 | 80 |
 | 2023 | 30 |
-| 2024 | 50 |
-| 2025 | 70 |
-
-What is the total production over the five years (in '000 units)?
-
-- (A) 300
-- (B) 313
-- (C) 316
-- (D) 310
-
-**Q32.** *Time, Speed & Distance · Easy · ~35s*
-
-A vehicle covers 240 km in 4 hours. What is its speed in km/h?
-
-- (A) 60
-- (B) 59
-- (C) 56
-- (D) 70
-
-**Q33.** *Simple & Compound Interest · Easy · ~40s*
-
-Find the simple interest on ₹3000 at 8% per annum for 2 years. ₹
-
-- (A) 480
-- (B) 479
-- (C) 481
-- (D) 476
-
-**Q34.** *Set Theory · Easy · ~45s*
-
-In a survey, 30% like tea, 25% like coffee and 10% like both. What percent like at least one?
-
-- (A) 45
-- (B) 49
-- (C) 52
-- (D) 37
-
-**Q35.** *Time & Work · Easy · ~50s*
-
-A can complete a work in 15 days and B in 12 days. Working together, in how many days do they finish?
-
-- (A) 6.67
-- (B) 8.67
-- (C) 5.67
-- (D) 11.67
-
-**Q36.** *Percentages · Moderate · ~50s*
-
-After a 20% increase, a number becomes 480. What was the original number?
-
-- (A) 412
-- (B) 400
-- (C) 396
-- (D) 408
-
-**Q37.** *Data Interpretation · Moderate · ~40s*
-
-| Year | Production ('000 units) |
-|---|---|
-| 2021 | 50 |
-| 2022 | 70 |
-| 2023 | 50 |
-| 2024 | 60 |
-| 2025 | 50 |
-
-What is the difference between the maximum and minimum production (in '000 units)?
-
-- (A) 25
-- (B) 20
-- (C) 18
-- (D) 12
-
-**Q38.** *Algebra · Moderate · ~50s*
-
-Find the 5th term of the GP 4, 16, 64, …
-
-- (A) 1016
-- (B) 1024
-- (C) 1031
-- (D) 1027
-
-**Q39.** *Data Interpretation · Moderate · ~60s*
-
-| Year | Production ('000 units) |
-|---|---|
-| 2021 | 50 |
-| 2022 | 70 |
-| 2023 | 50 |
-| 2024 | 60 |
-| 2025 | 50 |
+| 2024 | 80 |
+| 2025 | 30 |
 
 What is the percentage increase from 2021 to 2025?
 
-- (A) 5
-- (B) 4
-- (C) 8
-- (D) 0
+- (A) -60.5
+- (B) -59.5
+- (C) -58.5
+- (D) -62.5
 
-**Q40.** *Mixtures & Alligation · Moderate · ~60s*
+**Q40.** *Probability · Moderate · ~70s*
 
-A vessel has 40 L of milk. 10 L is drawn and replaced with water. How much milk remains (in L)?
+A bag has 4 red and 4 blue balls. Two balls are drawn together. What is the probability both are red?
 
-- (A) 23
-- (B) 30
-- (C) 22
-- (D) 26
+- (A) 16/64
+- (B) 4/8
+- (C) 8/8
+- (D) 6/28
 
-**Q41.** *Mixtures & Alligation · Moderate · ~60s*
+**Q41.** *Simple & Compound Interest · Moderate · ~55s*
 
-In what ratio should two ingredients costing ₹10/kg and ₹60/kg be mixed to get a mixture worth ₹25/kg?
+Find the amount after 2 years on ₹10000 at 5% compound interest, compounded annually. ₹
 
-- (A) 15 : 35
-- (B) 7 : 3
-- (C) 35 : 16
-- (D) 36 : 15
+- (A) 11026
+- (B) 11017
+- (C) 11019
+- (D) 11025
 
-**Q42.** *Percentages · Moderate · ~50s*
+**Q42.** *Number System · Moderate · ~60s*
 
-After a 20% increase, a number becomes 600. What was the original number?
+Find the smallest number which leaves remainder 3 when divided by 6, 24 and 12.
 
-- (A) 505
-- (B) 500
-- (C) 488
-- (D) 507
+- (A) 25
+- (B) 27
+- (C) 21
+- (D) 33
 
-**Q43.** *Data Interpretation · Moderate · ~45s*
+**Q43.** *Time, Speed & Distance · Moderate · ~50s*
+
+A car travels equal distances at 30 km/h and 60 km/h. What is its average speed for the whole journey (km/h)?
+
+- (A) 28
+- (B) 52
+- (C) 40
+- (D) 35
+
+**Q44.** *Data Interpretation · Moderate · ~60s*
 
 | Year | Production ('000 units) |
 |---|---|
-| 2021 | 60 |
-| 2022 | 30 |
-| 2023 | 120 |
-| 2024 | 60 |
-| 2025 | 45 |
+| 2021 | 80 |
+| 2022 | 40 |
+| 2023 | 45 |
+| 2024 | 40 |
+| 2025 | 90 |
 
-What is the average annual production (in '000 units)?
+What is the percentage increase from 2021 to 2025?
 
-- (A) 55
-- (B) 68
-- (C) 63
-- (D) 65
+- (A) 20.5
+- (B) 12.5
+- (C) 7.5
+- (D) 13.5
 
-**Q44.** *Mixtures & Alligation · Moderate · ~60s*
+**Q45.** *Number System · Moderate · ~50s*
 
-In what ratio should two ingredients costing ₹10/kg and ₹45/kg be mixed to get a mixture worth ₹40/kg?
+Find the LCM of 30, 9 and 10.
 
-- (A) 1 : 6
-- (B) 5 : 31
-- (C) 6 : 30
-- (D) 30 : 5
+- (A) 90
+- (B) 100
+- (C) 95
+- (D) 83
 
-**Q45.** *Number System · Moderate · ~60s*
+**Q46.** *Number System · Difficult · ~55s*
 
-Find the smallest number which leaves remainder 5 when divided by 10, 8 and 15.
+How many factors does 24 have?
 
-- (A) 123
-- (B) 137
-- (C) 125
-- (D) 127
-
-**Q46.** *Number System · Difficult · ~50s*
-
-Find the LCM of 30, 6 and 15.
-
-- (A) 30
-- (B) 23
-- (C) 31
-- (D) 20
+- (A) 8
+- (B) 15
+- (C) 4
+- (D) 5
 
 **Q47.** *Time, Speed & Distance · Difficult · ~55s*
 
-A 200 m long train travelling at 90 km/h crosses a pole. How many seconds does it take?
+A 100 m long train travelling at 36 km/h crosses a pole. How many seconds does it take?
 
-- (A) 5
-- (B) 8
+- (A) 15
+- (B) 9
 - (C) 10
-- (D) 3
+- (D) 7
 
-**Q48.** *Percentages · Difficult · ~50s*
+**Q48.** *Time, Speed & Distance · Difficult · ~55s*
 
-A value is increased by 20% and then decreased by 20%. What is the net percentage change?
+A 180 m long train travelling at 54 km/h crosses a pole. How many seconds does it take?
 
-- (A) 1% increase
-- (B) 4% decrease
-- (C) 2% increase
-- (D) 12% decrease
+- (A) 14
+- (B) 8
+- (C) 7
+- (D) 12
 
-**Q49.** *Number System · Difficult · ~50s*
+**Q49.** *Number System · Difficult · ~45s*
 
-Find the LCM of 10, 18 and 9.
+What is the unit digit of 17^117?
 
-- (A) 90
-- (B) 95
-- (C) 88
-- (D) 78
+- (A) 15
+- (B) 7
+- (C) 1
+- (D) 12
 
-**Q50.** *Data Sufficiency · Difficult · ~70s*
+**Q50.** *Number System · Difficult · ~55s*
 
-What is the value of x?
+How many factors does 90 have?
 
-Statement I: x is a multiple of 9.
-
-Statement II: 9 < x < 19.
-
-- (A) Statement II only
-- (B) Both statements together
-- (C) Statement I only
-- (D) Either statement alone
+- (A) 18
+- (B) 24
+- (C) 12
+- (D) 17
 
 ---
 
@@ -540,93 +539,93 @@ Statement II: 9 < x < 19.
 
 **Q51.** *Moral Reasoning · Moderate · ~40s*
 
-You are a HR executive in an organisation. The team will miss a deadline because of your error. What is the most ethical course of action?
+You are a storekeeper in an organisation. The team will miss a deadline because of your error. What is the most ethical course of action?
 
-- (A) Own the error, inform stakeholders and fix it
-- (B) Hide it until noticed
-- (C) Blame the system
-- (D) Resign immediately
+- (A) Resign immediately
+- (B) Blame the system
+- (C) Hide it until noticed
+- (D) Own the error, inform stakeholders and fix it
 
 **Q52.** *Moral Reasoning · Moderate · ~40s*
 
-You are a consultant in an organisation. A supplier offers you a personal gift to secure a contract. What is the most ethical course of action?
+You are an intern in an organisation. The team will miss a deadline because of your error. What is the most ethical course of action?
 
-- (A) Accept and recommend them
-- (B) Accept if small
-- (C) Decline and disclose the offer
-- (D) Negotiate for more
+- (A) Resign immediately
+- (B) Own the error, inform stakeholders and fix it
+- (C) Hide it until noticed
+- (D) Blame the system
 
 **Q53.** *Moral Reasoning · Moderate · ~40s*
 
-You are a project head in an organisation. You are asked to keep a dangerous practice secret 'for the company's reputation'. What is the most ethical course of action?
+You are a consultant in an organisation. A junior asks you to sign off on work you have not verified. What is the most ethical course of action?
 
-- (A) Leave without reporting
-- (B) Refuse and escalate through proper channels
-- (C) Tell only friends
-- (D) Keep the secret
+- (A) Decline and offer to help verify the work
+- (B) Sign to save time
+- (C) Tell them to ask someone else
+- (D) Sign and review later
 
 **Q54.** *Moral Reasoning · Moderate · ~40s*
 
-You are a HR executive in an organisation. You witness discrimination in a promotion decision. What is the most ethical course of action?
+You are a manager in an organisation. A junior asks you to sign off on work you have not verified. What is the most ethical course of action?
 
-- (A) Warn the victim to stay quiet
-- (B) Report it through the proper channel
-- (C) Join the majority
-- (D) Ignore it
+- (A) Tell them to ask someone else
+- (B) Decline and offer to help verify the work
+- (C) Sign and review later
+- (D) Sign to save time
 
 **Q55.** *Moral Reasoning · Moderate · ~40s*
 
-You are a supervisor in an organisation. A new policy collects user data without clear consent. What is the most ethical course of action?
+You are a supervisor in an organisation. You can use unpublished information to make a personal profit. What is the most ethical course of action?
 
-- (A) Require informed consent and purpose limitation
-- (B) Collect only a little
-- (C) Proceed silently
-- (D) Sell the data quickly
+- (A) Do not use it; maintain fairness and confidentiality
+- (B) Tell a friend to use it
+- (C) Use it if detection is unlikely
+- (D) Use a small portion
 
 **Q56.** *Moral Reasoning · Difficult · ~40s*
 
-You are a branch head in an organisation. A supplier offers you a personal gift to secure a contract. What is the most ethical course of action?
+You are a supervisor in an organisation. A promotion is being given to a relative rather than a deserving employee. What is the most ethical course of action?
 
-- (A) Negotiate for more
-- (B) Decline and disclose the offer
-- (C) Accept if small
-- (D) Accept and recommend them
+- (A) Oppose the favouritism through the proper process
+- (B) Ask for a favour in return
+- (C) Support it quietly
+- (D) Stay neutral
 
 **Q57.** *Moral Reasoning · Difficult · ~40s*
 
-You are a purchase executive in an organisation. A customer is overcharged due to a system error in your favour. What is the most ethical course of action?
+You are a HR executive in an organisation. A colleague is harassing a junior repeatedly. What is the most ethical course of action?
 
-- (A) Keep the extra amount
-- (B) Split the amount with a colleague
-- (C) Refund only if they complain
-- (D) Refund the customer and report the error
+- (A) Ignore it
+- (B) Tell the junior to adjust
+- (C) Report it and support the victim
+- (D) Meddle publicly without evidence
 
 **Q58.** *Moral Reasoning · Difficult · ~40s*
 
-You are a purchase executive in an organisation. Your boss asks you to falsify an expense claim. What is the most ethical course of action?
+You are a consultant in an organisation. A colleague takes credit for your work in a review meeting. What is the most ethical course of action?
 
-- (A) Refuse and explain the integrity concern
-- (B) Do as told
-- (C) Ask someone else to do it
-- (D) Falsify a smaller amount
+- (A) Clarify your contribution politely with evidence
+- (B) Stay silent
+- (C) Publicly accuse them
+- (D) Take credit for someone else's work
 
 **Q59.** *Moral Reasoning · Difficult · ~40s*
 
-You are a manager in an organisation. You see a colleague being mocked for a mistake in a meeting. What is the most ethical course of action?
+You are an accounts officer in an organisation. An advertisement exaggerates a product's benefits. What is the most ethical course of action?
 
-- (A) Join in
-- (B) Intervene respectfully and redirect the discussion
-- (C) Stay silent
-- (D) Laugh it off
+- (A) Insist on accurate, supportable claims
+- (B) Copy competitors
+- (C) Add a small disclaimer only
+- (D) Keep the exaggeration
 
 **Q60.** *Moral Reasoning · Difficult · ~40s*
 
-You are a consultant in an organisation. An advertisement exaggerates a product's benefits. What is the most ethical course of action?
+You are a supervisor in an organisation. A new policy collects user data without clear consent. What is the most ethical course of action?
 
-- (A) Insist on accurate, supportable claims
-- (B) Add a small disclaimer only
-- (C) Keep the exaggeration
-- (D) Copy competitors
+- (A) Proceed silently
+- (B) Collect only a little
+- (C) Require informed consent and purpose limitation
+- (D) Sell the data quickly
 
 ---
 

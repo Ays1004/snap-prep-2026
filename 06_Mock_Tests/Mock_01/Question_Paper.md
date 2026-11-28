@@ -26,522 +26,484 @@
 
 **Q1.** *Vocabulary · Easy · ~30s*
 
-Choose the word most similar in meaning to 'Eloquent'.
+Choose the word most similar in meaning to 'Fatigue'.
 
-- (A) Hesitant
-- (B) Mute
-- (C) Dull
-- (D) Articulate
+- (A) Vigour
+- (B) Energy
+- (C) Strength
+- (D) Tiredness
 
-**Q2.** *Vocabulary · Easy · ~30s*
+**Q2.** *Grammar · Easy · ~35s*
 
-Choose the antonym of 'Pervasive'.
+Choose the correct determiner: 'This is ___ best solution.'
 
-- (A) Extensive
-- (B) Common
-- (C) Limited
-- (D) Widespread
+- (A) a
+- (B) no article
+- (C) an
+- (D) the
 
-**Q3.** *Grammar · Easy · ~30s*
+**Q3.** *Analogies · Easy · ~30s*
 
-Choose the correct preposition: 'The meeting is scheduled ___ 3 p.m.'
+Wheel : Car :: Page : ?
 
-- (A) on
-- (B) in
-- (C) by
-- (D) at
+- (A) Car
+- (B) Water
+- (C) Wheel
+- (D) Book
 
 **Q4.** *Vocabulary · Easy · ~30s*
 
-Choose the antonym of 'Preclude'.
+Choose the word most similar in meaning to 'Catalyst'.
 
-- (A) Prevent
-- (B) Rule out
-- (C) Exclude
-- (D) Allow
+- (A) Obstacle
+- (B) Block
+- (C) Hindrance
+- (D) Trigger
 
 **Q5.** *Vocabulary · Easy · ~30s*
 
-Choose the antonym of 'Legible'.
+Choose the word most similar in meaning to 'Obsolete'.
 
-- (A) Illegible
-- (B) Readable
-- (C) Plain
-- (D) Clear
+- (A) Modern
+- (B) Outdated
+- (C) Novel
+- (D) Current
 
 **Q6.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(A) A book club started in the office. (B) At first, few members joined. (C) Word spread slowly. (D) Soon it had thirty members.
+(A) We waited at the platform. (D) We boarded it quickly. (C) Finally it arrived at 6 p.m. (B) The train was late.
 
-- (A) A book club started in the office. Soon it had thirty members. Word spread slowly. At first, few members joined.
-- (B) Word spread slowly. At first, few members joined. Soon it had thirty members. A book club started in the office.
-- (C) A book club started in the office. At first, few members joined. Word spread slowly. Soon it had thirty members.
-- (D) At first, few members joined. Word spread slowly. Soon it had thirty members. A book club started in the office.
+- (A) We boarded it quickly. Finally it arrived at 6 p.m. We waited at the platform. The train was late.
+- (B) We waited at the platform. The train was late. Finally it arrived at 6 p.m. We boarded it quickly.
+- (C) Finally it arrived at 6 p.m. The train was late. We boarded it quickly. We waited at the platform.
+- (D) We boarded it quickly. We waited at the platform. Finally it arrived at 6 p.m. The train was late.
 
 **Q7.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(C) It killed the bacteria. (D) This discovery changed medicine. (A) Fleming noticed a mould. (B) He was working on bacteria.
+(C) Crop yields improved. (B) Farmers added compost. (D) The village became self-sufficient. (A) The soil was poor.
 
-- (A) He was working on bacteria. Fleming noticed a mould. This discovery changed medicine. It killed the bacteria.
-- (B) Fleming noticed a mould. It killed the bacteria. He was working on bacteria. This discovery changed medicine.
-- (C) He was working on bacteria. Fleming noticed a mould. It killed the bacteria. This discovery changed medicine.
-- (D) It killed the bacteria. He was working on bacteria. This discovery changed medicine. Fleming noticed a mould.
+- (A) Crop yields improved. The soil was poor. The village became self-sufficient. Farmers added compost.
+- (B) The soil was poor. Farmers added compost. Crop yields improved. The village became self-sufficient.
+- (C) The soil was poor. The village became self-sufficient. Crop yields improved. Farmers added compost.
+- (D) Farmers added compost. The village became self-sufficient. The soil was poor. Crop yields improved.
 
-**Q8.** *Para Jumbles · Moderate · ~75s*
+**Q8.** *Sentence Correction · Moderate · ~45s*
 
-Arrange these sentences into a coherent paragraph:
-(A) A cyclone hit the coast. (C) Many homes were destroyed. (D) Authorities soon began relief work. (B) It caused widespread damage.
+Select the grammatically correct version of: 'This box has less books.'
 
-- (A) A cyclone hit the coast. It caused widespread damage. Many homes were destroyed. Authorities soon began relief work.
-- (B) Authorities soon began relief work. It caused widespread damage. A cyclone hit the coast. Many homes were destroyed.
-- (C) It caused widespread damage. Many homes were destroyed. A cyclone hit the coast. Authorities soon began relief work.
-- (D) It caused widespread damage. Authorities soon began relief work. A cyclone hit the coast. Many homes were destroyed.
+- (A) This box has lesser books.
+- (B) This box has few books than that.
+- (C) This box has less book.
+- (D) This box has fewer books.
 
 **Q9.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(B) It would bypass the town. (C) Some residents objected. (D) The plan was eventually revised. (A) A new road was proposed.
+(D) Soon it had thirty members. (A) A book club started in the office. (C) Word spread slowly. (B) At first, few members joined.
 
-- (A) The plan was eventually revised. Some residents objected. It would bypass the town. A new road was proposed.
-- (B) A new road was proposed. It would bypass the town. Some residents objected. The plan was eventually revised.
-- (C) It would bypass the town. Some residents objected. A new road was proposed. The plan was eventually revised.
-- (D) A new road was proposed. It would bypass the town. The plan was eventually revised. Some residents objected.
+- (A) A book club started in the office. At first, few members joined. Word spread slowly. Soon it had thirty members.
+- (B) At first, few members joined. Word spread slowly. Soon it had thirty members. A book club started in the office.
+- (C) Word spread slowly. A book club started in the office. At first, few members joined. Soon it had thirty members.
+- (D) At first, few members joined. Word spread slowly. A book club started in the office. Soon it had thirty members.
 
-**Q10.** *Fill in the Blanks · Difficult · ~40s*
+**Q10.** *Idioms & Phrases · Difficult · ~35s*
 
-Choose the word that best fills the blank: 'She is ___ her work.'
+What does the idiom 'To pull someone's leg' most nearly mean?
 
-- (A) committed to
-- (B) commit to
-- (C) committed for
-- (D) committing to
+- (A) To defeat someone
+- (B) To tease someone playfully
+- (C) To warn someone
+- (D) To help someone walk
 
 ---
 
 ## Analytical & Logical Reasoning — Questions 11–30
 
-**Q11.** *Seating Arrangements · Easy · ~55s*
+**Q11.** *Coding & Decoding · Easy · ~40s*
 
-Five people — Ravi, Arjun, Rohan, Priya, Meera — sit in a row.
-(i) Ravi is at the left end.
-(ii) Arjun sits immediately to the right of Ravi.
-(iii) Rohan sits in the middle.
-(iv) Priya sits immediately to the left of Meera.
-Who sits at the right end?
+In a code, 'FAST' is written as 'EZRS'. Using the same rule, how is 'BOOK' written?
 
-- (A) Arjun
-- (B) Rohan
-- (C) Ravi
-- (D) Meera
+- (A) ZMMI
+- (B) ANNJ
+- (C) CPPL
+- (D) BOOK
 
 **Q12.** *Seating Arrangements · Easy · ~55s*
 
-Five people — Sana, Priya, Neha, Tara, Aman — sit in a row.
-(i) Sana is at the left end.
-(ii) Priya sits immediately to the right of Sana.
-(iii) Neha sits in the middle.
-(iv) Tara sits immediately to the left of Aman.
+Five people — Aman, Meera, Vikram, Ravi, Priya — sit in a row.
+(i) Aman is at the left end.
+(ii) Meera sits immediately to the right of Aman.
+(iii) Vikram sits in the middle.
+(iv) Ravi sits immediately to the left of Priya.
 Who sits at the right end?
 
-- (A) Priya
-- (B) Aman
-- (C) Neha
-- (D) Sana
+- (A) Aman
+- (B) Priya
+- (C) Vikram
+- (D) Meera
 
 **Q13.** *Seating Arrangements · Easy · ~55s*
 
-Five people — Priya, Arjun, Tara, Kriti, Ravi — sit in a row.
-(i) Priya is at the left end.
-(ii) Arjun sits immediately to the right of Priya.
-(iii) Tara sits in the middle.
-(iv) Kriti sits immediately to the left of Ravi.
-Who sits at the right end?
-
-- (A) Ravi
-- (B) Arjun
-- (C) Priya
-- (D) Tara
-
-**Q14.** *Visual & Spatial Reasoning · Easy · ~35s*
-
-What is the water image of the word 'LAMP'?
-
-- (A) Reversed order with left–right flipped: PMAL
-- (B) Completely unchanged
-- (C) Same order, vertically inverted letters
-- (D) Rotated 180 degrees
-
-**Q15.** *Seating Arrangements · Easy · ~55s*
-
-Five people — Dev, Meera, Tara, Nikhil, Kabir — sit in a row.
-(i) Dev is at the left end.
-(ii) Meera sits immediately to the right of Dev.
-(iii) Tara sits in the middle.
-(iv) Nikhil sits immediately to the left of Kabir.
+Five people — Aman, Kabir, Priya, Kriti, Sana — sit in a row.
+(i) Aman is at the left end.
+(ii) Kabir sits immediately to the right of Aman.
+(iii) Priya sits in the middle.
+(iv) Kriti sits immediately to the left of Sana.
 Who sits at the right end?
 
 - (A) Kabir
-- (B) Meera
-- (C) Dev
-- (D) Tara
+- (B) Priya
+- (C) Aman
+- (D) Sana
 
-**Q16.** *Coding & Decoding · Easy · ~30s*
+**Q14.** *Logical Deductions · Easy · ~35s*
 
-If 'NEWS' is coded as 'SWEN', what is the code for 'NEWS'?
+Crowd : Many people :: Forest : ?
 
-- (A) SWEN
-- (B) OFXT
-- (C) MDVR
-- (D) EWSN
+- (A) Many trees
+- (B) Crowd
+- (C) Many people
+- (D) Book
 
-**Q17.** *Clocks & Calendars · Easy · ~35s*
+**Q15.** *Coding & Decoding · Easy · ~30s*
 
-If today is Tuesday, what day will it be after 15 days?
+If 'TABLE' is coded as 'ELBAT', what is the code for 'TABLE'?
 
-- (A) Friday
-- (B) Thursday
-- (C) Wednesday
-- (D) Tuesday
+- (A) UBCMF
+- (B) SZAKD
+- (C) ELBAT
+- (D) ABLET
 
-**Q18.** *Coding & Decoding · Easy · ~40s*
+**Q16.** *Seating Arrangements · Easy · ~55s*
 
-In a code, 'BOOK' is written as 'ANNJ'. Using the same rule, how is 'TREE' written?
+Five people — Sana, Vikram, Kriti, Dev, Kabir — sit in a row.
+(i) Sana is at the left end.
+(ii) Vikram sits immediately to the right of Sana.
+(iii) Kriti sits in the middle.
+(iv) Dev sits immediately to the left of Kabir.
+Who sits at the right end?
 
-- (A) TREE
-- (B) SQDD
-- (C) USFF
-- (D) RPCC
+- (A) Kabir
+- (B) Vikram
+- (C) Sana
+- (D) Kriti
 
-**Q19.** *Coding & Decoding · Easy · ~40s*
+**Q17.** *Coding & Decoding · Easy · ~40s*
 
-In a code, 'MOON' is written as 'OQQP'. Using the same rule, how is 'WAVE' written?
+In a code, 'BLUE' is written as 'FPYI'. Using the same rule, how is 'ROAD' written?
 
-- (A) AEZI
-- (B) XBWF
-- (C) ZDYH
-- (D) YCXG
+- (A) WTFI
+- (B) URDG
+- (C) XUGJ
+- (D) VSEH
 
-**Q20.** *Sequences & Series · Easy · ~40s*
+**Q18.** *Sequences & Series · Easy · ~40s*
 
-Find the next pair: BT, DV, FX, HZ, ?
+Find the next pair: IJ, KL, MN, OP, ?
 
-- (A) JB
-- (B) KB
-- (C) ZH
-- (D) JC
+- (A) QS
+- (B) PO
+- (C) RR
+- (D) QR
 
-**Q21.** *Blood Relations · Moderate · ~70s*
+**Q19.** *Sequences & Series · Easy · ~40s*
 
-Aman is the daughter of Kriti, and Kriti is the only son of Dev. How is Aman related to Dev?
+Find the next pair: NU, OX, PA, QD, ?
 
-- (A) Aunt
+- (A) DQ
+- (B) SG
+- (C) RG
+- (D) RH
+
+**Q20.** *Coding & Decoding · Easy · ~40s*
+
+In a code, 'SAND' is written as 'QYLB'. Using the same rule, how is 'DOG' written?
+
+- (A) BME
+- (B) ALD
+- (C) CNF
+- (D) DOG
+
+**Q21.** *Directions · Moderate · ~75s*
+
+A person walks 5 km south, turns to face west and walks 5 km, then turns to face north and walks 5 km. Where is he relative to the start?
+
+- (A) 5 km west and 2 km north
+- (B) 7 km west
+- (C) 5 km west
+- (D) 3 km west
+
+**Q22.** *Clocks & Calendars · Moderate · ~50s*
+
+What is the smaller angle between the hour and minute hands at 4:50?
+
+- (A) 155
+- (B) 148
+- (C) 151
+- (D) 143
+
+**Q23.** *Logical Deductions · Moderate · ~65s*
+
+Argument: Students who study more get higher marks; therefore more study causes higher marks.
+
+Which option most weakens the argument?
+
+- (A) Everyone agrees with the policy
+- (B) A competing cause explains the result
+- (C) The plan is cheap
+- (D) Aptitude may influence both study time and marks.
+
+**Q24.** *Blood Relations · Moderate · ~70s*
+
+Kriti is the daughter of Ravi, and Ravi is the only son of Sana. How is Kriti related to Sana?
+
+- (A) Granddaughter
+- (B) Mother
+- (C) Aunt
+- (D) Sister
+
+**Q25.** *Blood Relations · Moderate · ~70s*
+
+Asha has a daughter Rohan and a son Ravi. Dev is Rohan's daughter. How is Ravi related to Dev?
+
+- (A) Mother
 - (B) Sister
-- (C) Mother
-- (D) Granddaughter
+- (C) Uncle
+- (D) Aunt
 
-**Q22.** *Analytical Puzzles · Moderate · ~75s*
+**Q26.** *Logical Deductions · Moderate · ~60s*
 
-Four friends — Tara, Meera, Aman, Nikhil — work in four cities: Kolkata, Pune, Hyderabad, Delhi.
-Meera works in Pune; Nikhil works in Delhi.
-Aman does not work in Kolkata; Tara does not work in Hyderabad.
-Where does Tara work?
+Statement: If the train is late, then data is lost. It is known that data is lost did not happen. What follows?
+
+- (A) Not data is lost
+- (B) Nothing follows
+- (C) Data is lost is impossible
+- (D) Not the train is late
+
+**Q27.** *Sequences & Series · Moderate · ~50s*
+
+Find the next term: 5, 10, 18, 29, 43, 60, ?
+
+- (A) 80
+- (B) 88
+- (C) 77
+- (D) 84
+
+**Q28.** *Clocks & Calendars · Moderate · ~50s*
+
+What is the smaller angle between the hour and minute hands at 6:15?
+
+- (A) 97.5
+- (B) 109.5
+- (C) 98.5
+- (D) 104.5
+
+**Q29.** *Directions · Difficult · ~75s*
+
+A person walks 6 km east, turns to face north and walks 5 km, then turns to face west and walks 6 km. Where is he relative to the start?
+
+- (A) 7 km north
+- (B) 2 km east and 5 km north
+- (C) 2 km west and 5 km north
+- (D) 5 km north
+
+**Q30.** *Analytical Puzzles · Difficult · ~75s*
+
+Four friends — Priya, Neha, Vikram, Kriti — work in four cities: Delhi, Mumbai, Hyderabad, Kolkata.
+Neha works in Mumbai; Kriti works in Kolkata.
+Vikram does not work in Delhi; Priya does not work in Hyderabad.
+Where does Priya work?
 
 - (A) Delhi
-- (B) Hyderabad
-- (C) Pune
-- (D) Kolkata
-
-**Q23.** *Syllogisms · Moderate · ~70s*
-
-Statements: No tables are cats. Some cats are white.
-Conclusions: I. No tables is white. II. Some white things are cats.
-
-- (A) Only II follows
-- (B) Only I follows
-- (C) Neither follows
-- (D) Both follow
-
-**Q24.** *Clocks & Calendars · Moderate · ~50s*
-
-What is the smaller angle between the hour and minute hands at 2:15?
-
-- (A) 30.5
-- (B) 25.5
-- (C) 22.5
-- (D) 19.5
-
-**Q25.** *Sequences & Series · Moderate · ~65s*
-
-Find the next term: 3, 20, 5, 24, 7, 28, ?
-
-- (A) 21
-- (B) 9
-- (C) 6
-- (D) 8
-
-**Q26.** *Sequences & Series · Moderate · ~50s*
-
-Find the next term: 3, 8, 16, 27, 41, 58, ?
-
-- (A) 88
-- (B) 75
-- (C) 84
-- (D) 78
-
-**Q27.** *Sequences & Series · Moderate · ~65s*
-
-Find the next term: 4, 15, 8, 18, 12, 21, ?
-
-- (A) 16
-- (B) 8
-- (C) 20
-- (D) 17
-
-**Q28.** *Blood Relations · Moderate · ~70s*
-
-Pointing to a man, Tara said, 'His mother is the only daughter of my mother.' How is Tara related to the man?
-
-- (A) Aunt
-- (B) Mother
-- (C) Sister
-- (D) Grandson
-
-**Q29.** *Coding & Decoding · Difficult · ~45s*
-
-If 'GATE' is coded as 7-1-20-5, how is 'NEWS' coded?
-
-- (A) 15-6-24-20
-- (B) 7-1-20-5
-- (C) 14-5-23-19
-- (D) 13-22-4-8
-
-**Q30.** *Syllogisms · Difficult · ~70s*
-
-Statements: All trees are books. All books are living things.
-Conclusions: I. All trees are living things. II. All living things are trees.
-
-- (A) Only II follows
-- (B) Neither follows
-- (C) Both follow
-- (D) Only I follows
+- (B) Mumbai
+- (C) Kolkata
+- (D) Hyderabad
 
 ---
 
 ## Quantitative, DI & Data Sufficiency — Questions 31–50
 
-**Q31.** *Profit, Loss & Discount · Easy · ~40s*
+**Q31.** *Ratio & Proportion · Easy · ~40s*
 
-An article marked ₹300 is sold at a discount of 10%. What is the selling price? ₹
+₹400 is divided in the ratio 4:4. What is the first share? ₹
 
-- (A) 274
-- (B) 266
-- (C) 273
-- (D) 270
+- (A) 206
+- (B) 193
+- (C) 202
+- (D) 200
 
-**Q32.** *Algebra · Easy · ~45s*
+**Q32.** *Profit, Loss & Discount · Easy · ~40s*
 
-Find the roots of x² − 14x + 48 = 0.
+An article marked ₹200 is sold at a discount of 20%. What is the selling price? ₹
 
-- (A) 14 and 48
-- (B) −6 and 8
-- (C) −6 and −8
-- (D) 6 and −8
+- (A) 168
+- (B) 160
+- (C) 166
+- (D) 170
 
-**Q33.** *Profit, Loss & Discount · Easy · ~40s*
+**Q33.** *Algebra · Easy · ~45s*
 
-An article marked ₹100 is sold at a discount of 25%. What is the selling price? ₹
+Find the 12th term of the AP 3, 7, 11, …
 
-- (A) 78
-- (B) 75
-- (C) 69
-- (D) 79
+- (A) 57
+- (B) 53
+- (C) 47
+- (D) 37
 
-**Q34.** *Number System · Easy · ~45s*
+**Q34.** *Averages · Easy · ~40s*
 
-Find the HCF of 84, 60 and 60.
+Find the average of: 10, 22, 24, 24.
 
-- (A) 13
-- (B) 12
-- (C) 17
-- (D) 6
+- (A) 23
+- (B) 20
+- (C) 27
+- (D) 14
 
-**Q35.** *Data Interpretation · Easy · ~40s*
+**Q35.** *Simple & Compound Interest · Easy · ~40s*
 
-| Year | Production ('000 units) |
-|---|---|
-| 2021 | 50 |
-| 2022 | 30 |
-| 2023 | 90 |
-| 2024 | 80 |
-| 2025 | 120 |
+Find the simple interest on ₹4000 at 5% per annum for 5 years. ₹
 
-What is the total production over the five years (in '000 units)?
+- (A) 999
+- (B) 998
+- (C) 1000
+- (D) 996
 
-- (A) 362
-- (B) 373
-- (C) 380
-- (D) 370
+**Q36.** *Number System · Easy · ~45s*
 
-**Q36.** *Set Theory · Easy · ~45s*
+Find the HCF of 12, 12 and 24.
 
-In a survey, 40% like tea, 40% like coffee and 10% like both. What percent like at least one?
+- (A) 10
+- (B) 11
+- (C) 12
+- (D) 17
 
-- (A) 70
-- (B) 65
-- (C) 75
-- (D) 78
+**Q37.** *Algebra · Easy · ~45s*
 
-**Q37.** *Averages · Easy · ~40s*
+Find the roots of x² − 4x + 3 = 0.
 
-Find the average of: 11, 12, 10, 10, 7.
+- (A) −1 and 3
+- (B) 1 and −3
+- (C) 4 and 3
+- (D) −1 and −3
 
-- (A) 4
-- (B) 13
-- (C) 15
-- (D) 10
+**Q38.** *Profit, Loss & Discount · Easy · ~40s*
 
-**Q38.** *Time, Speed & Distance · Easy · ~35s*
+An article marked ₹200 is sold at a discount of 25%. What is the selling price? ₹
 
-A vehicle covers 300 km in 5 hours. What is its speed in km/h?
+- (A) 146
+- (B) 140
+- (C) 150
+- (D) 153
 
-- (A) 60
-- (B) 63
-- (C) 68
-- (D) 65
+**Q39.** *Permutations & Combinations · Easy · ~35s*
 
-**Q39.** *Geometry & Mensuration · Easy · ~35s*
+Evaluate ^8C_2.
 
-A right triangle has legs 3 cm and 4 cm. What is its hypotenuse (cm)?
+- (A) 34
+- (B) 28
+- (C) 25
+- (D) 29
 
-- (A) 7
-- (B) 3
-- (C) 8
-- (D) 5
+**Q40.** *Profit, Loss & Discount · Easy · ~40s*
 
-**Q40.** *Time, Speed & Distance · Easy · ~35s*
+An article costing ₹800 is sold at a profit of 15%. What is the selling price? ₹
 
-A vehicle covers 280 km in 4 hours. What is its speed in km/h?
+- (A) 918
+- (B) 913
+- (C) 925
+- (D) 920
 
-- (A) 82
-- (B) 74
-- (C) 78
-- (D) 70
+**Q41.** *Ratio & Proportion · Moderate · ~60s*
 
-**Q41.** *Data Interpretation · Moderate · ~50s*
+If A:B = 4:5 and B:C = 5:3, what is A:B:C?
 
-| Year | Production ('000 units) |
-|---|---|
-| 2021 | 80 |
-| 2022 | 80 |
-| 2023 | 30 |
-| 2024 | 50 |
-| 2025 | 70 |
+- (A) 4 : 5 : 3
+- (B) 4 : 15 : 3
+- (C) 12 : 5 : 15
+- (D) 12 : 15 : 15
 
-Production in 2025 is what percent of production in 2021?
+**Q42.** *Time, Speed & Distance · Moderate · ~55s*
 
-- (A) 82.5
-- (B) 95.5
-- (C) 81.5
-- (D) 87.5
+A 180 m long train travelling at 36 km/h crosses a pole. How many seconds does it take?
 
-**Q42.** *Profit, Loss & Discount · Moderate · ~50s*
+- (A) 12
+- (B) 21
+- (C) 18
+- (D) 22
 
-An article is sold for ₹750 at a profit of 25%. What was its cost price? ₹
+**Q43.** *Algebra · Moderate · ~60s*
 
-- (A) 600
-- (B) 603
-- (C) 608
-- (D) 605
+Find the sum of the first 10 terms of the AP starting with 2 and common difference 4.
 
-**Q43.** *Ratio & Proportion · Moderate · ~60s*
+- (A) 196
+- (B) 194
+- (C) 195
+- (D) 200
 
-If A:B = 4:5 and B:C = 5:5, what is A:B:C?
+**Q44.** *Mixtures & Alligation · Moderate · ~60s*
 
-- (A) 4 : 5 : 5
-- (B) None of the above 3
-- (C) 5 : 5 : 4
-- (D) None of the above 2
+A vessel has 40 L of milk. 10 L is drawn and replaced with water. How much milk remains (in L)?
 
-**Q44.** *Data Interpretation · Moderate · ~60s*
+- (A) 23
+- (B) 30
+- (C) 22
+- (D) 26
 
-| Year | Production ('000 units) |
-|---|---|
-| 2021 | 60 |
-| 2022 | 30 |
-| 2023 | 120 |
-| 2024 | 60 |
-| 2025 | 45 |
+**Q45.** *Averages · Moderate · ~55s*
 
-What is the percentage increase from 2021 to 2025?
+A group of 30 students has average 80; another group of 20 has average 70. What is the combined average?
 
-- (A) -25
-- (B) 2
-- (C) 0
-- (D) 1
-
-**Q45.** *Number System · Moderate · ~50s*
-
-Find the LCM of 20, 36 and 30.
-
-- (A) 183
-- (B) 168
-- (C) 190
-- (D) 180
+- (A) 76
+- (B) 82
+- (C) 70
+- (D) 75
 
 **Q46.** *Number System · Moderate · ~60s*
 
-Find the smallest number which leaves remainder 4 when divided by 10, 12 and 18.
+Find the smallest number which leaves remainder 3 when divided by 10, 24 and 20.
 
-- (A) 180
-- (B) 184
-- (C) 189
-- (D) 185
+- (A) 124
+- (B) 123
+- (C) 128
+- (D) 126
 
-**Q47.** *Data Interpretation · Moderate · ~40s*
+**Q47.** *Number System · Moderate · ~55s*
 
-| Year | Production ('000 units) |
-|---|---|
-| 2021 | 80 |
-| 2022 | 100 |
-| 2023 | 90 |
-| 2024 | 90 |
-| 2025 | 80 |
+How many factors does 48 have?
 
-What is the difference between the maximum and minimum production (in '000 units)?
+- (A) 10
+- (B) 7
+- (C) 6
+- (D) 8
 
-- (A) 20
-- (B) 21
-- (C) 16
-- (D) 28
+**Q48.** *Percentages · Moderate · ~50s*
 
-**Q48.** *Time, Speed & Distance · Moderate · ~50s*
+After a 20% increase, a number becomes 960. What was the original number?
 
-A car travels equal distances at 60 km/h and 40 km/h. What is its average speed for the whole journey (km/h)?
+- (A) 800
+- (B) 788
+- (C) 812
+- (D) 807
 
-- (A) 48
-- (B) 52
-- (C) 42
-- (D) 38
+**Q49.** *Simple & Compound Interest · Difficult · ~45s*
 
-**Q49.** *Percentages · Difficult · ~50s*
+The difference between compound and simple interest on ₹8000 at 5% for 2 years is ₹
 
-A value is increased by 15% and then decreased by 30%. What is the net percentage change?
+- (A) 26
+- (B) 10
+- (C) 24
+- (D) 20
 
-- (A) 29.5% decrease
-- (B) 19.5% decrease
-- (C) 25.5% decrease
-- (D) 24.5% decrease
+**Q50.** *Time & Work · Difficult · ~50s*
 
-**Q50.** *Mixtures & Alligation · Difficult · ~60s*
+A pipe fills a tank in 6 hours and a leak empties it in 18 hours. With both open, how long to fill the tank (hours)?
 
-A vessel has 40 L of milk. 5 L is drawn and replaced with water. How much milk remains (in L)?
-
-- (A) 35
-- (B) 39
-- (C) 36
-- (D) 32
+- (A) 14
+- (B) 9
+- (C) 11
+- (D) 16
 
 ---
 
@@ -549,93 +511,93 @@ A vessel has 40 L of milk. 5 L is drawn and replaced with water. How much milk r
 
 **Q51.** *Ethical Principles · Easy · ~30s*
 
-Equal pay for equal work is primarily an implication of
+Nepotism in appointments violates
 
-- (A) Fraternity
-- (B) Liberty
-- (C) Equality
-- (D) Efficiency
+- (A) Creativity
+- (B) Thrift
+- (C) Punctuality
+- (D) Fairness
 
 **Q52.** *Ethical Principles · Easy · ~30s*
 
-The Preamble value concerned with brotherhood and mutual respect is
+A decision that cannot be publicly defended probably lacks
 
-- (A) Justice
-- (B) Liberty
-- (C) Fraternity
-- (D) Equality
+- (A) Efficiency
+- (B) Popularity
+- (C) Integrity
+- (D) Speed
 
 **Q53.** *Ethical Principles · Easy · ~30s*
 
-Nepotism in appointments violates
+Acting rightly even when unobserved demonstrates
 
-- (A) Punctuality
-- (B) Fairness
-- (C) Creativity
-- (D) Thrift
+- (A) Integrity
+- (B) Convenience
+- (C) Popularity
+- (D) Efficiency
 
 **Q54.** *Ethical Principles · Easy · ~30s*
 
-Treating every person as worthy of respect reflects
+A grievance redressal mechanism primarily promotes
 
-- (A) Authority
-- (B) Efficiency
-- (C) Dignity
-- (D) Rank
+- (A) Justice
+- (B) Speed
+- (C) Hierarchy
+- (D) Tradition
 
 **Q55.** *Ethical Principles · Easy · ~30s*
 
-A grievance redressal mechanism primarily promotes
+Choosing the option that causes the least avoidable harm reflects
 
-- (A) Hierarchy
-- (B) Tradition
-- (C) Justice
-- (D) Speed
+- (A) Moral responsibility
+- (B) Convenience
+- (C) Popularity
+- (D) Self-interest
 
 **Q56.** *Moral Reasoning · Moderate · ~40s*
 
-You are a storekeeper in an organisation. A junior asks you to sign off on work you have not verified. What is the most ethical course of action?
+You are a purchase executive in an organisation. Your manager asks you to hide a mistake in a client report. What is the most ethical course of action?
 
-- (A) Sign and review later
-- (B) Sign to save time
-- (C) Decline and offer to help verify the work
-- (D) Tell them to ask someone else
+- (A) Hide it as instructed
+- (B) Refuse and correct the report through proper channels
+- (C) Blame a colleague
+- (D) Delete the evidence
 
 **Q57.** *Moral Reasoning · Moderate · ~40s*
 
-You are a team leader in an organisation. A supplier offers you a personal gift to secure a contract. What is the most ethical course of action?
+You are a project head in an organisation. A promotion is being given to a relative rather than a deserving employee. What is the most ethical course of action?
 
-- (A) Negotiate for more
-- (B) Accept if small
-- (C) Accept and recommend them
-- (D) Decline and disclose the offer
+- (A) Oppose the favouritism through the proper process
+- (B) Support it quietly
+- (C) Ask for a favour in return
+- (D) Stay neutral
 
 **Q58.** *Moral Reasoning · Moderate · ~40s*
 
-You are an intern in an organisation. A product has a minor defect that does not affect safety. What is the most ethical course of action?
+You are an analyst in an organisation. A junior asks you to sign off on work you have not verified. What is the most ethical course of action?
 
-- (A) Disclose it to customers and offer a remedy
-- (B) Blame the supplier
-- (C) Say nothing
-- (D) Wait for complaints
+- (A) Tell them to ask someone else
+- (B) Sign and review later
+- (C) Sign to save time
+- (D) Decline and offer to help verify the work
 
 **Q59.** *Moral Reasoning · Moderate · ~40s*
 
-You are a consultant in an organisation. Your boss asks you to falsify an expense claim. What is the most ethical course of action?
+You are a HR executive in an organisation. A friend asks you to share a confidential client list. What is the most ethical course of action?
 
-- (A) Do as told
-- (B) Refuse and explain the integrity concern
-- (C) Falsify a smaller amount
-- (D) Ask someone else to do it
+- (A) Refuse and explain the confidentiality duty
+- (B) Share after office hours
+- (C) Share it quietly
+- (D) Share only names
 
 **Q60.** *Moral Reasoning · Difficult · ~40s*
 
-You are an analyst in an organisation. A colleague is harassing a junior repeatedly. What is the most ethical course of action?
+You are a supervisor in an organisation. Your manager asks you to hide a mistake in a client report. What is the most ethical course of action?
 
-- (A) Tell the junior to adjust
-- (B) Ignore it
-- (C) Report it and support the victim
-- (D) Meddle publicly without evidence
+- (A) Refuse and correct the report through proper channels
+- (B) Blame a colleague
+- (C) Delete the evidence
+- (D) Hide it as instructed
 
 ---
 

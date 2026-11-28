@@ -33,5 +33,9 @@ No widely established SNAP-specific book exists for this new section. Use:
 ## How to decide
 If you already own a book, **stick with it**. If you own none, you do not need to buy any — the topic notes and question banks here are sufficient for the sprint.
 
+## SNAP PYQ compilations (third-party, copyrighted)
+
+See the [Appendix — SNAP PYQ Compilations](Recommended_Books_Appendix.md) for a verified bibliographic record of the Disha Experts book covering **SNAP 2005–2023 + 5 mock tests** (ISBN 9789355645128), with its Google Books link and the exact limitations of what could be verified.
+
 ---
 **Next:** [Free_Online_Resources.md](Free_Online_Resources.md)

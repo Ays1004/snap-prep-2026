@@ -14,6 +14,9 @@
 | 8 | Official registration portal | https://snap2026.ishinfosys.com/SN026ADY27/Apply/Index.aspx | Application link | **High** | ✅ Yes |
 | 9 | Official WhatsApp channel | https://whatsapp.com/channel/0029Vb8pnJv9hXF9ZO1Ttp35 | Announcements channel | **High** | ✅ Yes |
 
+| 10 | Google Books — Disha SNAP PYQ compilation | https://books.google.co.in/books/about/19_Year_wise_SNAP_Previous_Year_Solved_P.html?id=ZoQKEQAAQBAJ | Bibliographic metadata, table of contents (SNAP 2005–2023), publisher description of 5 mocks | **Medium** | ❌ No (commercial third party) |
+| 11 | IndiaBIX aptitude/reasoning/verbal practice | https://www.indiabix.com/aptitude/questions-and-answers/ | Topic-wise free practice categories and topic list | **Medium** | ❌ No |
+
 ## Third-party / unverified
 | Source type | Used for | Reliability | Treatment |
 |---|---|---|---|

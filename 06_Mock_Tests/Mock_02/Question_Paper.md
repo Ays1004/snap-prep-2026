@@ -26,465 +26,483 @@
 
 **Q1.** *Vocabulary · Easy · ~30s*
 
-Choose the antonym of 'Diligent'.
+Choose the word most similar in meaning to 'Eliminate'.
 
-- (A) Lazy
-- (B) Hardworking
-- (C) Busy
-- (D) Active
+- (A) Remove
+- (B) Add
+- (C) Introduce
+- (D) Include
 
 **Q2.** *Vocabulary · Easy · ~30s*
 
-Choose the word most similar in meaning to 'Transparent'.
+Choose the word most similar in meaning to 'Consequence'.
 
-- (A) Open
-- (B) Concealed
-- (C) Secretive
-- (D) Hidden
+- (A) Reason
+- (B) Result
+- (C) Cause
+- (D) Origin
 
-**Q3.** *Vocabulary · Easy · ~30s*
+**Q3.** *Grammar · Easy · ~35s*
 
-Choose the word most similar in meaning to 'Intensify'.
+Choose the correct word: 'One of my friends ___ in Delhi.'
 
-- (A) Calm
-- (B) Reduce
-- (C) Diminish
-- (D) Escalate
+- (A) are living
+- (B) have lived
+- (C) lives
+- (D) live
 
 **Q4.** *Vocabulary · Easy · ~30s*
 
-Choose the antonym of 'Devise'.
+Choose the word most similar in meaning to 'Devise'.
 
-- (A) Create
+- (A) Imitate
 - (B) Copy
 - (C) Invent
-- (D) Design
+- (D) Repeat
 
 **Q5.** *Vocabulary · Easy · ~30s*
 
-Choose the word most similar in meaning to 'Feasible'.
+Choose the word most similar in meaning to 'Lenient'.
 
-- (A) Workable
-- (B) Unworkable
-- (C) Impossible
-- (D) Unrealistic
+- (A) Permissive
+- (B) Strict
+- (C) Harsh
+- (D) Severe
 
 **Q6.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(B) The reservoir filled quickly. (A) Rainfall was heavy in July. (C) Authorities relaxed restrictions. (D) Farmers welcomed the decision.
+(B) It aimed to reduce traffic. (D) Therefore it was rejected. (C) However, the cost was high. (A) The scheme was useful.
 
-- (A) Rainfall was heavy in July. Farmers welcomed the decision. The reservoir filled quickly. Authorities relaxed restrictions.
-- (B) Rainfall was heavy in July. The reservoir filled quickly. Authorities relaxed restrictions. Farmers welcomed the decision.
-- (C) The reservoir filled quickly. Farmers welcomed the decision. Authorities relaxed restrictions. Rainfall was heavy in July.
-- (D) The reservoir filled quickly. Authorities relaxed restrictions. Farmers welcomed the decision. Rainfall was heavy in July.
+- (A) Therefore it was rejected. However, the cost was high. The scheme was useful. It aimed to reduce traffic.
+- (B) It aimed to reduce traffic. The scheme was useful. Therefore it was rejected. However, the cost was high.
+- (C) The scheme was useful. It aimed to reduce traffic. However, the cost was high. Therefore it was rejected.
+- (D) Therefore it was rejected. The scheme was useful. It aimed to reduce traffic. However, the cost was high.
 
-**Q7.** *Idioms & Phrases · Moderate · ~35s*
+**Q7.** *Para Jumbles · Moderate · ~75s*
 
-What does the idiom 'To pull someone's leg' most nearly mean?
+Arrange these sentences into a coherent paragraph:
+(D) Farmers welcomed the decision. (A) Rainfall was heavy in July. (B) The reservoir filled quickly. (C) Authorities relaxed restrictions.
 
-- (A) To help someone walk
-- (B) To defeat someone
-- (C) To warn someone
-- (D) To tease someone playfully
+- (A) Rainfall was heavy in July. The reservoir filled quickly. Authorities relaxed restrictions. Farmers welcomed the decision.
+- (B) The reservoir filled quickly. Authorities relaxed restrictions. Rainfall was heavy in July. Farmers welcomed the decision.
+- (C) Authorities relaxed restrictions. Rainfall was heavy in July. Farmers welcomed the decision. The reservoir filled quickly.
+- (D) The reservoir filled quickly. Farmers welcomed the decision. Authorities relaxed restrictions. Rainfall was heavy in July.
 
-**Q8.** *Sentence Correction · Moderate · ~45s*
+**Q8.** *Para Jumbles · Moderate · ~75s*
 
-Select the grammatically correct version of: 'Neither of the boys were present.'
+Arrange these sentences into a coherent paragraph:
+(D) The plan was eventually revised. (A) A new road was proposed. (C) Some residents objected. (B) It would bypass the town.
 
-- (A) Neither of the boys was present.
-- (B) Neither of the boy was present.
-- (C) Neither boys were present.
-- (D) Neither of the boys are present.
+- (A) A new road was proposed. It would bypass the town. Some residents objected. The plan was eventually revised.
+- (B) It would bypass the town. The plan was eventually revised. Some residents objected. A new road was proposed.
+- (C) Some residents objected. A new road was proposed. The plan was eventually revised. It would bypass the town.
+- (D) The plan was eventually revised. It would bypass the town. Some residents objected. A new road was proposed.
 
 **Q9.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(D) The village became self-sufficient. (C) Crop yields improved. (B) Farmers added compost. (A) The soil was poor.
+(B) It caused widespread damage. (A) A cyclone hit the coast. (D) Authorities soon began relief work. (C) Many homes were destroyed.
 
-- (A) The soil was poor. The village became self-sufficient. Crop yields improved. Farmers added compost.
-- (B) Farmers added compost. Crop yields improved. The soil was poor. The village became self-sufficient.
-- (C) Farmers added compost. Crop yields improved. The village became self-sufficient. The soil was poor.
-- (D) The soil was poor. Farmers added compost. Crop yields improved. The village became self-sufficient.
+- (A) A cyclone hit the coast. It caused widespread damage. Many homes were destroyed. Authorities soon began relief work.
+- (B) It caused widespread damage. Many homes were destroyed. Authorities soon began relief work. A cyclone hit the coast.
+- (C) A cyclone hit the coast. Authorities soon began relief work. Many homes were destroyed. It caused widespread damage.
+- (D) It caused widespread damage. Many homes were destroyed. A cyclone hit the coast. Authorities soon began relief work.
 
-**Q10.** *Reading Comprehension · Difficult · ~35s*
+**Q10.** *Para Jumbles · Difficult · ~75s*
 
-Passage: Reading for pleasure declines when screens dominate leisure time. Educators argue that sustained reading builds attention span and empathy, skills that short-form content may not nurture. Schools that protect a daily reading period report better writing among students.
+Arrange these sentences into a coherent paragraph:
+(B) He was working on bacteria. (D) This discovery changed medicine. (A) Fleming noticed a mould. (C) It killed the bacteria.
 
-Question: The author's attitude is best described as
-
-- (A) Angry
-- (B) Sarcastic
-- (C) Concerned but constructive
-- (D) Indifferent
+- (A) This discovery changed medicine. It killed the bacteria. Fleming noticed a mould. He was working on bacteria.
+- (B) This discovery changed medicine. It killed the bacteria. He was working on bacteria. Fleming noticed a mould.
+- (C) He was working on bacteria. Fleming noticed a mould. It killed the bacteria. This discovery changed medicine.
+- (D) This discovery changed medicine. Fleming noticed a mould. He was working on bacteria. It killed the bacteria.
 
 ---
 
 ## Analytical & Logical Reasoning — Questions 11–30
 
-**Q11.** *Clocks & Calendars · Easy · ~35s*
+**Q11.** *Seating Arrangements · Easy · ~55s*
 
-If today is Thursday, what day will it be after 71 days?
+Five people — Priya, Arjun, Ravi, Vikram, Nikhil — sit in a row.
+(i) Priya is at the left end.
+(ii) Arjun sits immediately to the right of Priya.
+(iii) Ravi sits in the middle.
+(iv) Vikram sits immediately to the left of Nikhil.
+Who sits at the right end?
 
-- (A) Saturday
-- (B) Friday
-- (C) Thursday
-- (D) Sunday
+- (A) Arjun
+- (B) Nikhil
+- (C) Priya
+- (D) Ravi
 
-**Q12.** *Sequences & Series · Easy · ~40s*
+**Q12.** *Clocks & Calendars · Easy · ~35s*
 
-Find the next pair: AP, DS, GV, JY, ?
+If today is Friday, what day will it be after 71 days?
 
-- (A) MB
-- (B) MC
-- (C) NB
-- (D) YJ
+- (A) Sunday
+- (B) Monday
+- (C) Friday
+- (D) Saturday
 
-**Q13.** *Coding & Decoding · Easy · ~30s*
+**Q13.** *Visual & Spatial Reasoning · Easy · ~35s*
 
-If 'WAVE' is coded as 'EVAW', what is the code for 'WAVE'?
+What is the water image of the word 'TREE'?
 
-- (A) EVAW
-- (B) AVEW
-- (C) VZUD
-- (D) XBWF
+- (A) Reversed order with left–right flipped: EERT
+- (B) Same order, vertically inverted letters
+- (C) Rotated 180 degrees
+- (D) Completely unchanged
 
-**Q14.** *Coding & Decoding · Easy · ~30s*
+**Q14.** *Clocks & Calendars · Easy · ~35s*
 
-If 'ROAD' is coded as 'DAOR', what is the code for 'ROAD'?
+If today is Wednesday, what day will it be after 75 days?
 
-- (A) DAOR
-- (B) QNZC
-- (C) OADR
-- (D) SPBE
+- (A) Tuesday
+- (B) Monday
+- (C) Sunday
+- (D) Wednesday
 
 **Q15.** *Coding & Decoding · Easy · ~40s*
 
-In a code, 'ROAD' is written as 'URDG'. Using the same rule, how is 'BIRD' written?
+In a code, 'SUN' is written as 'RTM'. Using the same rule, how is 'ROAD' written?
 
-- (A) ELUG
-- (B) FMVH
-- (C) DKTF
-- (D) GNWI
+- (A) QNZC
+- (B) PMYB
+- (C) ROAD
+- (D) SPBE
 
 **Q16.** *Coding & Decoding · Easy · ~40s*
 
-In a code, 'STAR' is written as 'VWDU'. Using the same rule, how is 'MOON' written?
+In a code, 'BOOK' is written as 'ANNJ'. Using the same rule, how is 'SUN' written?
 
-- (A) RTTS
-- (B) OQQP
-- (C) QSSR
-- (D) PRRQ
+- (A) RTM
+- (B) TVO
+- (C) QSL
+- (D) SUN
 
-**Q17.** *Clocks & Calendars · Easy · ~35s*
+**Q17.** *Logical Deductions · Easy · ~35s*
 
-If today is Sunday, what day will it be after 26 days?
+Clock : Time :: Thermometer : ?
 
-- (A) Friday
-- (B) Sunday
-- (C) Thursday
-- (D) Saturday
+- (A) Time
+- (B) Clock
+- (C) Road
+- (D) Temperature
 
-**Q18.** *Coding & Decoding · Easy · ~30s*
+**Q18.** *Coding & Decoding · Easy · ~40s*
 
-If 'LAMP' is coded as 'PMAL', what is the code for 'LAMP'?
+In a code, 'BIRD' is written as 'ZGPB'. Using the same rule, how is 'BLUE' written?
 
-- (A) AMPL
-- (B) MBNQ
-- (C) PMAL
-- (D) KZLO
+- (A) BLUE
+- (B) YIRB
+- (C) AKTD
+- (D) ZJSC
 
-**Q19.** *Coding & Decoding · Easy · ~40s*
+**Q19.** *Seating Arrangements · Easy · ~55s*
 
-In a code, 'DOG' is written as 'BME'. Using the same rule, how is 'NEWS' written?
+Five people — Tara, Asha, Kriti, Vikram, Arjun — sit in a row.
+(i) Tara is at the left end.
+(ii) Asha sits immediately to the right of Tara.
+(iii) Kriti sits in the middle.
+(iv) Vikram sits immediately to the left of Arjun.
+Who sits at the right end?
 
-- (A) NEWS
-- (B) KBTP
-- (C) LCUQ
-- (D) MDVR
+- (A) Tara
+- (B) Kriti
+- (C) Arjun
+- (D) Asha
 
-**Q20.** *Sequences & Series · Moderate · ~65s*
+**Q20.** *Analytical Puzzles · Moderate · ~75s*
 
-Find the next term: 5, 20, 8, 22, 11, 24, ?
+Four friends — Tara, Dev, Rohan, Arjun — work in four cities: Kolkata, Mumbai, Chennai, Pune.
+Dev works in Mumbai; Arjun works in Pune.
+Rohan does not work in Kolkata; Tara does not work in Chennai.
+Where does Tara work?
 
-- (A) 14
-- (B) 4
-- (C) 16
-- (D) 19
+- (A) Pune
+- (B) Mumbai
+- (C) Kolkata
+- (D) Chennai
 
-**Q21.** *Blood Relations · Moderate · ~70s*
+**Q21.** *Syllogisms · Moderate · ~70s*
 
-Tara is the daughter of Kriti, and Kriti is the only son of Aman. How is Tara related to Aman?
+Statements: All flowers are cars. All cars are living things.
+Conclusions: I. All flowers are living things. II. All living things are flowers.
 
-- (A) Aunt
-- (B) Sister
-- (C) Granddaughter
-- (D) Mother
+- (A) Only II follows
+- (B) Only I follows
+- (C) Neither follows
+- (D) Both follow
 
-**Q22.** *Sequences & Series · Moderate · ~50s*
+**Q22.** *Directions · Moderate · ~75s*
 
-Find the next term: 8, 10, 16, 26, 40, 58, ?
+A person walks 7 km east, turns to face north and walks 3 km, then turns to face west and walks 7 km. Where is he relative to the start?
 
-- (A) 78
-- (B) 68
-- (C) 80
-- (D) 84
+- (A) 3 km north
+- (B) 2 km east and 3 km north
+- (C) 5 km north
+- (D) 2 km west and 3 km north
 
-**Q23.** *Directions · Moderate · ~75s*
+**Q23.** *Blood Relations · Moderate · ~70s*
 
-A person walks 7 km west, turns to face south and walks 8 km, then turns to face west and walks 7 km. Where is he relative to the start?
+Pointing to a photo, Arjun said, 'She is the daughter of my grandfather's only son.' How is the girl related to Arjun?
 
-- (A) 14 km west and 8 km south
-- (B) 14 km west and 6 km south
-- (C) 16 km west and 8 km south
-- (D) 12 km west and 8 km south
+- (A) Grandson
+- (B) Mother
+- (C) Sister
+- (D) Aunt
 
 **Q24.** *Blood Relations · Moderate · ~70s*
 
-Pointing to a boy, Tara said, 'He is the son of my wife's only brother.' How is the boy related to Tara?
+Arjun is the brother of Priya. Meera is the mother of Priya. Aman is the father of Meera. How is Arjun related to Aman?
 
 - (A) Aunt
-- (B) Nephew
+- (B) Grandson
 - (C) Mother
 - (D) Sister
 
-**Q25.** *Sequences & Series · Moderate · ~65s*
+**Q25.** *Sequences & Series · Moderate · ~50s*
 
-Find the next term: 6, 20, 11, 23, 16, 26, ?
+Find the next term: 2, 4, 9, 17, 28, 42, ?
 
-- (A) 25
-- (B) 14
+- (A) 71
+- (B) 59
+- (C) 57
+- (D) 69
+
+**Q26.** *Sequences & Series · Moderate · ~50s*
+
+Find the next term: 1, 5, 11, 19, 29, 41, ?
+
+- (A) 56
+- (B) 60
+- (C) 55
+- (D) 49
+
+**Q27.** *Blood Relations · Moderate · ~70s*
+
+Kriti is the sister of Arjun's father. How is Kriti related to Arjun?
+
+- (A) Aunt
+- (B) Mother
+- (C) Sister
+- (D) Grandson
+
+**Q28.** *Blood Relations · Difficult · ~70s*
+
+Kriti is the sister of Neha's father. How is Kriti related to Neha?
+
+- (A) Mother
+- (B) Aunt
+- (C) Sister
+- (D) Grandson
+
+**Q29.** *Sequences & Series · Difficult · ~65s*
+
+Find the next term: 3, 10, 5, 12, 7, 14, ?
+
+- (A) 2
+- (B) 9
 - (C) 21
-- (D) 18
-
-**Q26.** *Logical Deductions · Moderate · ~60s*
-
-Statement: If he studies, then data is lost. he studies happened. What follows?
-
-- (A) Data is lost
-- (B) Not he studies
-- (C) Not data is lost
-- (D) Data is lost is impossible
-
-**Q27.** *Coding & Decoding · Moderate · ~45s*
-
-If 'MOON' is coded as 13-15-15-14, how is 'FISH' coded?
-
-- (A) 7-10-20-9
-- (B) 21-18-8-19
-- (C) 13-15-15-14
-- (D) 6-9-19-8
-
-**Q28.** *Sequences & Series · Difficult · ~50s*
-
-Find the next term: 6, 11, 20, 33, 50, 71, ?
-
-- (A) 100
-- (B) 92
-- (C) 98
-- (D) 96
-
-**Q29.** *Syllogisms · Difficult · ~70s*
-
-Statements: All tables are trees. Some trees are round.
-Conclusions: I. Some trees are tables. II. Some tables are round.
-
-- (A) Both follow
-- (B) Only II follows
-- (C) Neither follows
-- (D) Only I follows
+- (D) 12
 
 **Q30.** *Coding & Decoding · Easy · ~40s*
 
-In a code, 'WAVE' is written as 'AEZI'. Using the same rule, how is 'CAT' written?
+In a code, 'RAIN' is written as 'SBJO'. Using the same rule, how is 'SUN' written?
 
-- (A) IGZ
-- (B) HFY
-- (C) FDW
-- (D) GEX
+- (A) SUN
+- (B) VXQ
+- (C) UWP
+- (D) TVO
 
 ---
 
 ## Quantitative, DI & Data Sufficiency — Questions 31–50
 
-**Q31.** *Time, Speed & Distance · Easy · ~35s*
+**Q31.** *Geometry & Mensuration · Easy · ~40s*
 
-A vehicle covers 450 km in 5 hours. What is its speed in km/h?
+Find the area of a circle of radius 35 cm (use π = 22/7), in cm².
 
-- (A) 90
-- (B) 89
-- (C) 83
+- (A) 3843
+- (B) 3845
+- (C) 3862
+- (D) 3850
+
+**Q32.** *Percentages · Easy · ~35s*
+
+What is 16% of 1000?
+
+- (A) 165
+- (B) 164
+- (C) 155
+- (D) 160
+
+**Q33.** *Time, Speed & Distance · Easy · ~35s*
+
+A vehicle covers 540 km in 6 hours. What is its speed in km/h?
+
+- (A) 100
+- (B) 98
+- (C) 90
 - (D) 87
 
-**Q32.** *Algebra · Easy · ~35s*
+**Q34.** *Geometry & Mensuration · Easy · ~40s*
 
-Solve for x: 7x + 4 = 53.
+Find the area of a circle of radius 7 cm (use π = 22/7), in cm².
 
-- (A) 7
-- (B) 17
-- (C) 11
-- (D) 6
+- (A) 155
+- (B) 154
+- (C) 161
+- (D) 157
 
-**Q33.** *Simple & Compound Interest · Easy · ~40s*
+**Q35.** *Number System · Easy · ~45s*
 
-Find the simple interest on ₹3000 at 10% per annum for 4 years. ₹
+Find the HCF of 72, 126 and 72.
 
-- (A) 1201
-- (B) 1200
-- (C) 1197
-- (D) 1190
-
-**Q34.** *Profit, Loss & Discount · Easy · ~40s*
-
-An article marked ₹200 is sold at a discount of 25%. What is the selling price? ₹
-
-- (A) 146
-- (B) 140
-- (C) 150
-- (D) 153
-
-**Q35.** *Permutations & Combinations · Easy · ~35s*
-
-Evaluate ^7C_3.
-
-- (A) 40
-- (B) 42
-- (C) 35
-- (D) 47
-
-**Q36.** *Percentages · Easy · ~35s*
-
-What is 80% of 300?
-
-- (A) 228
-- (B) 235
-- (C) 240
-- (D) 246
-
-**Q37.** *Set Theory · Easy · ~45s*
-
-In a survey, 40% like tea, 25% like coffee and 18% like both. What percent like at least one?
-
-- (A) 47
-- (B) 42
-- (C) 49
-- (D) 53
-
-**Q38.** *Data Interpretation · Easy · ~40s*
-
-| Year | Production ('000 units) |
-|---|---|
-| 2021 | 40 |
-| 2022 | 90 |
-| 2023 | 40 |
-| 2024 | 100 |
-| 2025 | 50 |
-
-What is the total production over the five years (in '000 units)?
-
-- (A) 320
-- (B) 328
-- (C) 321
-- (D) 314
-
-**Q39.** *Time, Speed & Distance · Easy · ~35s*
-
-A vehicle covers 200 km in 5 hours. What is its speed in km/h?
-
-- (A) 39
-- (B) 48
-- (C) 40
-- (D) 43
-
-**Q40.** *Algebra · Moderate · ~60s*
-
-Find the sum of the first 10 terms of the AP starting with 5 and common difference 5.
-
-- (A) 280
-- (B) 275
-- (C) 274
-- (D) 278
-
-**Q41.** *Algebra · Moderate · ~50s*
-
-Find the 8th term of the GP 5, 10, 20, …
-
-- (A) 633
-- (B) 642
-- (C) 637
-- (D) 640
-
-**Q42.** *Number System · Moderate · ~55s*
-
-How many factors does 240 have?
-
-- (A) 20
-- (B) 10
-- (C) 18
-- (D) 12
-
-**Q43.** *Algebra · Moderate · ~50s*
-
-Find the 5th term of the GP 2, 6, 18, …
-
-- (A) 162
-- (B) 163
-- (C) 154
-- (D) 152
-
-**Q44.** *Number System · Moderate · ~60s*
-
-Find the smallest number which leaves remainder 2 when divided by 6, 15 and 20.
-
-- (A) 66
-- (B) 60
-- (C) 61
-- (D) 62
-
-**Q45.** *Time & Work · Moderate · ~50s*
-
-A pipe fills a tank in 6 hours and a leak empties it in 12 hours. With both open, how long to fill the tank (hours)?
-
-- (A) 16
-- (B) 7
-- (C) 20
-- (D) 12
-
-**Q46.** *Number System · Moderate · ~45s*
-
-What is the unit digit of 27^106?
-
-- (A) 6
-- (B) 15
-- (C) 9
-- (D) 8
-
-**Q47.** *Time, Speed & Distance · Moderate · ~55s*
-
-A 150 m long train travelling at 90 km/h crosses a pole. How many seconds does it take?
-
-- (A) 6
-- (B) 2
+- (A) 15
+- (B) 18
 - (C) 14
 - (D) 10
 
-**Q48.** *Ratio & Proportion · Difficult · ~75s*
+**Q36.** *Set Theory · Easy · ~45s*
 
-A invests ₹4000 for 6 months and B invests ₹2000 for 12 months. If the total profit is ₹200, what is A's share? ₹
+In a survey, 30% like tea, 35% like coffee and 10% like both. What percent like at least one?
 
-- (A) 102
-- (B) 92
-- (C) 95
-- (D) 100
+- (A) 54
+- (B) 51
+- (C) 55
+- (D) 63
 
-**Q49.** *Profit, Loss & Discount · Difficult · ~70s*
+**Q37.** *Data Interpretation · Easy · ~40s*
 
-A trader marks goods 25% above cost and allows a 10% discount. What is the profit percent?
+| Year | Production ('000 units) |
+|---|---|
+| 2021 | 80 |
+| 2022 | 80 |
+| 2023 | 30 |
+| 2024 | 50 |
+| 2025 | 70 |
 
-- (A) 9.5
-- (B) 12.5
-- (C) 14.5
-- (D) 18.5
+What is the total production over the five years (in '000 units)?
+
+- (A) 300
+- (B) 313
+- (C) 316
+- (D) 310
+
+**Q38.** *Profit, Loss & Discount · Easy · ~40s*
+
+An article marked ₹1000 is sold at a discount of 25%. What is the selling price? ₹
+
+- (A) 745
+- (B) 750
+- (C) 740
+- (D) 748
+
+**Q39.** *Percentages · Easy · ~35s*
+
+What is 10% of 100?
+
+- (A) 22
+- (B) 20
+- (C) 3
+- (D) 10
+
+**Q40.** *Algebra · Moderate · ~50s*
+
+Find the 7th term of the GP 5, 20, 80, …
+
+- (A) 20490
+- (B) 20485
+- (C) 20487
+- (D) 20480
+
+**Q41.** *Algebra · Moderate · ~60s*
+
+Find the sum of the first 10 terms of the AP starting with 3 and common difference 4.
+
+- (A) 210
+- (B) 206
+- (C) 208
+- (D) 209
+
+**Q42.** *Number System · Moderate · ~50s*
+
+Find the LCM of 36, 6 and 15.
+
+- (A) 177
+- (B) 182
+- (C) 180
+- (D) 176
+
+**Q43.** *Number System · Moderate · ~60s*
+
+Find the smallest number which leaves remainder 2 when divided by 20, 6 and 15.
+
+- (A) 58
+- (B) 62
+- (C) 50
+- (D) 70
+
+**Q44.** *Number System · Moderate · ~50s*
+
+Find the LCM of 12, 25 and 24.
+
+- (A) 600
+- (B) 601
+- (C) 602
+- (D) 605
+
+**Q45.** *Ratio & Proportion · Moderate · ~60s*
+
+If A:B = 2:2 and B:C = 2:4, what is A:B:C?
+
+- (A) 4 : 4 : 4
+- (B) 4 : 2 : 4
+- (C) 2 : 4 : 4
+- (D) 2 : 2 : 4
+
+**Q46.** *Geometry & Mensuration · Moderate · ~60s*
+
+A cuboid measures 25 cm × 10 cm × 6 cm. Find its total surface area in cm².
+
+- (A) 917
+- (B) 927
+- (C) 920
+- (D) 908
+
+**Q47.** *Percentages · Moderate · ~50s*
+
+A value is increased by 25% and then decreased by 30%. What is the net percentage change?
+
+- (A) 20.5% decrease
+- (B) 4.5% decrease
+- (C) 12.5% decrease
+- (D) 16.5% decrease
+
+**Q48.** *Percentages · Difficult · ~50s*
+
+After a 50% increase, a number becomes 1200. What was the original number?
+
+- (A) 790
+- (B) 792
+- (C) 797
+- (D) 800
+
+**Q49.** *Data Sufficiency · Difficult · ~70s*
+
+What is the value of x?
+
+Statement I: x is a multiple of 15.
+
+Statement II: 9 < x < 19.
+
+- (A) Statement II only
+- (B) Either statement alone
+- (C) Statement I only
+- (D) Both statements together
 
 **Q50.** *Percentages · Easy · ~35s*
 
@@ -501,93 +519,93 @@ What is 10% of 800?
 
 **Q51.** *Ethical Principles · Easy · ~30s*
 
-Deciding by established rules rather than personal liking reflects
+Keeping promises is most directly an aspect of
 
-- (A) Arbitrary choice
-- (B) Rule of law
-- (C) Discretion alone
-- (D) Favouritism
+- (A) Humour
+- (B) Ambition
+- (C) Honesty
+- (D) Courage
 
 **Q52.** *Ethical Principles · Easy · ~30s*
 
-Disclosing relevant information to those affected demonstrates
+Deciding by established rules rather than personal liking reflects
 
-- (A) Delay
-- (B) Transparency
-- (C) Secrecy
-- (D) Ambiguity
+- (A) Favouritism
+- (B) Discretion alone
+- (C) Arbitrary choice
+- (D) Rule of law
 
 **Q53.** *Ethical Principles · Easy · ~30s*
 
-Public shaming of a defaulter most directly violates
+Accepting responsibility for a decision demonstrates
 
-- (A) Fraternity alone
-- (B) Thrift
-- (C) Dignity
-- (D) Liberty alone
+- (A) Speed
+- (B) Secrecy
+- (C) Obedience
+- (D) Accountability
 
 **Q54.** *Ethical Principles · Easy · ~30s*
 
 A test of fairness is to ask whether
 
-- (A) The rule is quick
-- (B) The rule is popular
-- (C) You would accept the rule if roles were reversed
-- (D) The rule benefits you
+- (A) You would accept the rule if roles were reversed
+- (B) The rule benefits you
+- (C) The rule is quick
+- (D) The rule is popular
 
 **Q55.** *Ethical Principles · Easy · ~30s*
 
-Acting rightly even when unobserved demonstrates
+In a dilemma, the first step is to identify
 
-- (A) Convenience
-- (B) Efficiency
-- (C) Integrity
-- (D) Popularity
+- (A) The fastest option
+- (B) The stakeholders affected
+- (C) The cheapest option
+- (D) What others usually do
 
 **Q56.** *Moral Reasoning · Moderate · ~40s*
 
-You are an intern in an organisation. A junior asks you to sign off on work you have not verified. What is the most ethical course of action?
+You are an analyst in an organisation. You see a colleague being mocked for a mistake in a meeting. What is the most ethical course of action?
 
-- (A) Sign and review later
-- (B) Decline and offer to help verify the work
-- (C) Sign to save time
-- (D) Tell them to ask someone else
+- (A) Intervene respectfully and redirect the discussion
+- (B) Laugh it off
+- (C) Join in
+- (D) Stay silent
 
 **Q57.** *Moral Reasoning · Moderate · ~40s*
 
-You are a branch head in an organisation. A colleague takes credit for your work in a review meeting. What is the most ethical course of action?
+You are a team leader in an organisation. A promotion is being given to a relative rather than a deserving employee. What is the most ethical course of action?
 
-- (A) Take credit for someone else's work
-- (B) Publicly accuse them
-- (C) Stay silent
-- (D) Clarify your contribution politely with evidence
+- (A) Support it quietly
+- (B) Ask for a favour in return
+- (C) Stay neutral
+- (D) Oppose the favouritism through the proper process
 
 **Q58.** *Moral Reasoning · Moderate · ~40s*
 
-You are a consultant in an organisation. You find a wallet with cash and identification in the office. What is the most ethical course of action?
+You are a consultant in an organisation. Your manager asks you to hide a mistake in a client report. What is the most ethical course of action?
 
-- (A) Keep the cash and return the wallet
-- (B) Ask for a reward before returning
-- (C) Hand it in with the identification intact
-- (D) Keep everything
+- (A) Hide it as instructed
+- (B) Refuse and correct the report through proper channels
+- (C) Blame a colleague
+- (D) Delete the evidence
 
 **Q59.** *Moral Reasoning · Moderate · ~40s*
 
-You are a team leader in an organisation. A junior asks you to sign off on work you have not verified. What is the most ethical course of action?
+You are a purchase executive in an organisation. A supplier offers you a personal gift to secure a contract. What is the most ethical course of action?
 
-- (A) Decline and offer to help verify the work
-- (B) Sign to save time
-- (C) Tell them to ask someone else
-- (D) Sign and review later
+- (A) Accept if small
+- (B) Accept and recommend them
+- (C) Negotiate for more
+- (D) Decline and disclose the offer
 
 **Q60.** *Moral Reasoning · Difficult · ~40s*
 
-You are a storekeeper in an organisation. An advertisement exaggerates a product's benefits. What is the most ethical course of action?
+You are a consultant in an organisation. A supplier offers you a personal gift to secure a contract. What is the most ethical course of action?
 
-- (A) Insist on accurate, supportable claims
-- (B) Keep the exaggeration
-- (C) Copy competitors
-- (D) Add a small disclaimer only
+- (A) Accept if small
+- (B) Decline and disclose the offer
+- (C) Accept and recommend them
+- (D) Negotiate for more
 
 ---
 

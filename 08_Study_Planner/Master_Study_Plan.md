@@ -61,6 +61,8 @@ Registration closed 25 Nov 2026, so a six-month plan would be fiction. This is a
 
 **Rule:** no two mocks without a complete analysis in between. Use [Mock_Analysis_Template.md](../06_Mock_Tests/Mock_Analysis_Template.md).
 
+**Bonus advanced set:** Mocks 11–20 (`06_Mock_Tests/Mock_11` … `Mock_20`) are progressively harder and contain no repeated questions. Use them after Mock 10, or anytime you want extra high-difficulty practice. Each still takes 60 minutes and follows the same official 2026 pattern.
+
 ## 5. PYQ completion schedule
 
 No verified official paper was obtainable during the build (see [PYQ README](../04_Previous_Year_Questions/README.md)). Therefore:

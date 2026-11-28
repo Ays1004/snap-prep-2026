@@ -26,385 +26,350 @@
 
 **Q1.** *Vocabulary · Easy · ~30s*
 
-Choose the word most similar in meaning to 'Pervasive'.
+Choose the antonym of 'Devise'.
 
-- (A) Localised
-- (B) Limited
-- (C) Rare
-- (D) Widespread
+- (A) Create
+- (B) Copy
+- (C) Design
+- (D) Invent
 
 **Q2.** *Vocabulary · Easy · ~30s*
 
-Choose the antonym of 'Formulate'.
+Choose the antonym of 'Discrepancy'.
 
-- (A) Frame
-- (B) Compose
-- (C) Copy
-- (D) Devise
+- (A) Inconsistency
+- (B) Gap
+- (C) Difference
+- (D) Agreement
 
 **Q3.** *Vocabulary · Easy · ~30s*
 
-Choose the word most similar in meaning to 'Lenient'.
+Choose the word most similar in meaning to 'Frugal'.
 
-- (A) Strict
-- (B) Permissive
-- (C) Severe
-- (D) Harsh
+- (A) Extravagant
+- (B) Wasteful
+- (C) Generous
+- (D) Thrifty
 
 **Q4.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(C) Word spread slowly. (B) At first, few members joined. (A) A book club started in the office. (D) Soon it had thirty members.
+(D) The village became self-sufficient. (A) The soil was poor. (B) Farmers added compost. (C) Crop yields improved.
 
-- (A) Word spread slowly. At first, few members joined. Soon it had thirty members. A book club started in the office.
-- (B) A book club started in the office. At first, few members joined. Word spread slowly. Soon it had thirty members.
-- (C) A book club started in the office. Word spread slowly. At first, few members joined. Soon it had thirty members.
-- (D) A book club started in the office. At first, few members joined. Soon it had thirty members. Word spread slowly.
+- (A) Farmers added compost. The soil was poor. Crop yields improved. The village became self-sufficient.
+- (B) Crop yields improved. Farmers added compost. The village became self-sufficient. The soil was poor.
+- (C) The soil was poor. Farmers added compost. Crop yields improved. The village became self-sufficient.
+- (D) Farmers added compost. The village became self-sufficient. Crop yields improved. The soil was poor.
 
 **Q5.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(B) An engineer inspected it. (C) A loose wire was found. (D) Production resumed by evening. (A) The machine stopped suddenly.
+(B) It would bypass the town. (D) The plan was eventually revised. (A) A new road was proposed. (C) Some residents objected.
 
-- (A) The machine stopped suddenly. Production resumed by evening. A loose wire was found. An engineer inspected it.
-- (B) Production resumed by evening. A loose wire was found. An engineer inspected it. The machine stopped suddenly.
-- (C) Production resumed by evening. The machine stopped suddenly. A loose wire was found. An engineer inspected it.
-- (D) The machine stopped suddenly. An engineer inspected it. A loose wire was found. Production resumed by evening.
+- (A) Some residents objected. A new road was proposed. It would bypass the town. The plan was eventually revised.
+- (B) A new road was proposed. Some residents objected. It would bypass the town. The plan was eventually revised.
+- (C) A new road was proposed. It would bypass the town. Some residents objected. The plan was eventually revised.
+- (D) A new road was proposed. The plan was eventually revised. Some residents objected. It would bypass the town.
 
 **Q6.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(C) Some residents objected. (A) A new road was proposed. (D) The plan was eventually revised. (B) It would bypass the town.
+(B) It aimed to reduce traffic. (A) The scheme was useful. (C) However, the cost was high. (D) Therefore it was rejected.
 
-- (A) Some residents objected. A new road was proposed. The plan was eventually revised. It would bypass the town.
-- (B) A new road was proposed. It would bypass the town. Some residents objected. The plan was eventually revised.
-- (C) It would bypass the town. Some residents objected. A new road was proposed. The plan was eventually revised.
-- (D) It would bypass the town. The plan was eventually revised. Some residents objected. A new road was proposed.
+- (A) The scheme was useful. It aimed to reduce traffic. However, the cost was high. Therefore it was rejected.
+- (B) It aimed to reduce traffic. Therefore it was rejected. The scheme was useful. However, the cost was high.
+- (C) Therefore it was rejected. However, the cost was high. The scheme was useful. It aimed to reduce traffic.
+- (D) The scheme was useful. However, the cost was high. It aimed to reduce traffic. Therefore it was rejected.
 
-**Q7.** *Sentence Correction · Moderate · ~45s*
+**Q7.** *Para Jumbles · Moderate · ~75s*
 
-Select the grammatically correct version of: 'He gave me a advice.'
+Arrange these sentences into a coherent paragraph:
+(C) Authorities relaxed restrictions. (B) The reservoir filled quickly. (A) Rainfall was heavy in July. (D) Farmers welcomed the decision.
 
-- (A) He gave me a piece advices.
-- (B) He gave me some advice.
-- (C) He gave me an advice.
-- (D) He gave me advices.
+- (A) Authorities relaxed restrictions. Farmers welcomed the decision. Rainfall was heavy in July. The reservoir filled quickly.
+- (B) Authorities relaxed restrictions. Rainfall was heavy in July. The reservoir filled quickly. Farmers welcomed the decision.
+- (C) Rainfall was heavy in July. The reservoir filled quickly. Authorities relaxed restrictions. Farmers welcomed the decision.
+- (D) The reservoir filled quickly. Farmers welcomed the decision. Rainfall was heavy in July. Authorities relaxed restrictions.
 
 **Q8.** *Para Jumbles · Moderate · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(A) A book club started in the office. (C) Word spread slowly. (D) Soon it had thirty members. (B) At first, few members joined.
+(B) At first, few members joined. (A) A book club started in the office. (C) Word spread slowly. (D) Soon it had thirty members.
 
-- (A) A book club started in the office. At first, few members joined. Word spread slowly. Soon it had thirty members.
-- (B) Word spread slowly. At first, few members joined. A book club started in the office. Soon it had thirty members.
-- (C) Soon it had thirty members. At first, few members joined. A book club started in the office. Word spread slowly.
-- (D) Soon it had thirty members. Word spread slowly. At first, few members joined. A book club started in the office.
+- (A) Word spread slowly. Soon it had thirty members. At first, few members joined. A book club started in the office.
+- (B) At first, few members joined. Word spread slowly. Soon it had thirty members. A book club started in the office.
+- (C) Word spread slowly. At first, few members joined. Soon it had thirty members. A book club started in the office.
+- (D) A book club started in the office. At first, few members joined. Word spread slowly. Soon it had thirty members.
 
-**Q9.** *Reading Comprehension · Difficult · ~30s*
-
-Passage: City governments that invest in cycling infrastructure often report lower congestion and cleaner air. Critics point to the upfront cost, but maintenance savings and health gains usually outweigh it within a few years. The real obstacle is not money but the difficulty of reallocating road space.
-
-Question: The word 'outweigh' in the passage most nearly means
-
-- (A) are less than
-- (B) are greater than
-- (C) equal
-- (D) are unknown
-
-**Q10.** *Para Jumbles · Difficult · ~75s*
+**Q9.** *Para Jumbles · Difficult · ~75s*
 
 Arrange these sentences into a coherent paragraph:
-(D) The village became self-sufficient. (B) Farmers added compost. (A) The soil was poor. (C) Crop yields improved.
+(A) Rainfall was heavy in July. (C) Authorities relaxed restrictions. (B) The reservoir filled quickly. (D) Farmers welcomed the decision.
 
-- (A) Farmers added compost. The village became self-sufficient. Crop yields improved. The soil was poor.
-- (B) The soil was poor. Farmers added compost. Crop yields improved. The village became self-sufficient.
-- (C) Crop yields improved. The village became self-sufficient. The soil was poor. Farmers added compost.
-- (D) Crop yields improved. Farmers added compost. The village became self-sufficient. The soil was poor.
+- (A) Rainfall was heavy in July. Authorities relaxed restrictions. Farmers welcomed the decision. The reservoir filled quickly.
+- (B) Rainfall was heavy in July. The reservoir filled quickly. Authorities relaxed restrictions. Farmers welcomed the decision.
+- (C) The reservoir filled quickly. Farmers welcomed the decision. Rainfall was heavy in July. Authorities relaxed restrictions.
+- (D) The reservoir filled quickly. Authorities relaxed restrictions. Rainfall was heavy in July. Farmers welcomed the decision.
+
+**Q10.** *Grammar · Difficult · ~40s*
+
+Choose the correct form: 'By the time we arrived, the film ___.'
+
+- (A) starts
+- (B) had started
+- (C) has started
+- (D) started
 
 ---
 
 ## Analytical & Logical Reasoning — Questions 11–30
 
-**Q11.** *Seating Arrangements · Easy · ~55s*
+**Q11.** *Coding & Decoding · Easy · ~40s*
 
-Five people — Aman, Rohan, Kabir, Arjun, Vikram — sit in a row.
-(i) Aman is at the left end.
-(ii) Rohan sits immediately to the right of Aman.
-(iii) Kabir sits in the middle.
-(iv) Arjun sits immediately to the left of Vikram.
+In a code, 'SUN' is written as 'QSL'. Using the same rule, how is 'DOG' written?
+
+- (A) CNF
+- (B) BME
+- (C) ALD
+- (D) DOG
+
+**Q12.** *Visual & Spatial Reasoning · Easy · ~35s*
+
+What is the mirror image of the word 'WAVE'?
+
+- (A) Reversed order with left–right flipped: EVAW
+- (B) Same order, vertically inverted letters
+- (C) Completely unchanged
+- (D) Rotated 180 degrees
+
+**Q13.** *Clocks & Calendars · Easy · ~35s*
+
+If today is Saturday, what day will it be after 28 days?
+
+- (A) Saturday
+- (B) Monday
+- (C) Friday
+- (D) Sunday
+
+**Q14.** *Seating Arrangements · Easy · ~55s*
+
+Five people — Dev, Arjun, Asha, Neha, Rohan — sit in a row.
+(i) Dev is at the left end.
+(ii) Arjun sits immediately to the right of Dev.
+(iii) Asha sits in the middle.
+(iv) Neha sits immediately to the left of Rohan.
 Who sits at the right end?
 
-- (A) Vikram
-- (B) Kabir
-- (C) Rohan
-- (D) Aman
+- (A) Asha
+- (B) Dev
+- (C) Arjun
+- (D) Rohan
 
-**Q12.** *Sequences & Series · Easy · ~40s*
+**Q15.** *Coding & Decoding · Easy · ~40s*
 
-Find the next pair: FS, IT, LU, OV, ?
+In a code, 'FISH' is written as 'ILVK'. Using the same rule, how is 'PEN' written?
 
-- (A) RX
-- (B) SW
-- (C) VO
-- (D) RW
-
-**Q13.** *Coding & Decoding · Easy · ~40s*
-
-In a code, 'COLD' is written as 'AMJB'. Using the same rule, how is 'CAT' written?
-
-- (A) ZXQ
-- (B) AYR
-- (C) BZS
-- (D) CAT
-
-**Q14.** *Coding & Decoding · Easy · ~30s*
-
-If 'TREE' is coded as 'EERT', what is the code for 'TREE'?
-
-- (A) REET
-- (B) USFF
-- (C) SQDD
-- (D) EERT
-
-**Q15.** *Seating Arrangements · Easy · ~55s*
-
-Five people — Ishita, Nikhil, Vikram, Tara, Arjun — sit in a row.
-(i) Ishita is at the left end.
-(ii) Nikhil sits immediately to the right of Ishita.
-(iii) Vikram sits in the middle.
-(iv) Tara sits immediately to the left of Arjun.
-Who sits at the right end?
-
-- (A) Arjun
-- (B) Ishita
-- (C) Nikhil
-- (D) Vikram
+- (A) RGP
+- (B) TIR
+- (C) SHQ
+- (D) UJS
 
 **Q16.** *Visual & Spatial Reasoning · Easy · ~35s*
 
-What is the mirror image of the word 'NEWS'?
+What is the mirror image of the word 'PEN'?
 
-- (A) Reversed order with left–right flipped: SWEN
-- (B) Rotated 180 degrees
-- (C) Same order, vertically inverted letters
-- (D) Completely unchanged
+- (A) Same order, vertically inverted letters
+- (B) Completely unchanged
+- (C) Reversed order with left–right flipped: NEP
+- (D) Rotated 180 degrees
 
-**Q17.** *Sequences & Series · Moderate · ~50s*
+**Q17.** *Logical Deductions · Moderate · ~65s*
 
-Find the next term: 4, 6, 12, 22, 36, 54, ?
+Argument: A company's sales rose after it launched a new advertisement. Therefore the advertisement caused the rise.
 
-- (A) 86
-- (B) 71
-- (C) 76
-- (D) 69
+Which statement is an underlying assumption?
 
-**Q18.** *Clocks & Calendars · Moderate · ~50s*
+- (A) The plan is cheap
+- (B) A competing cause explains the result
+- (C) The claimed cause actually influences the outcome
+- (D) Everyone agrees with the policy
 
-What is the smaller angle between the hour and minute hands at 5:10?
+**Q18.** *Logical Deductions · Moderate · ~60s*
 
-- (A) 87
-- (B) 95
-- (C) 83
-- (D) 96
+Statement: The system fails only if data is lost. The system fails happened. What follows?
+
+- (A) Data is lost is impossible
+- (B) Not the system fails
+- (C) Not data is lost
+- (D) Data is lost
 
 **Q19.** *Blood Relations · Moderate · ~70s*
 
-Sana is the sister of Ishita's father. How is Sana related to Ishita?
+Arjun is the brother of Aman. Dev is the mother of Aman. Meera is the father of Dev. How is Arjun related to Meera?
+
+- (A) Sister
+- (B) Grandson
+- (C) Aunt
+- (D) Mother
+
+**Q20.** *Sequences & Series · Moderate · ~65s*
+
+Find the next term: 5, 18, 10, 22, 15, 26, ?
+
+- (A) 20
+- (B) 32
+- (C) 14
+- (D) 30
+
+**Q21.** *Blood Relations · Moderate · ~70s*
+
+Pointing to a photo, Kabir said, 'She is the daughter of my grandfather's only son.' How is the girl related to Kabir?
 
 - (A) Grandson
 - (B) Sister
-- (C) Mother
-- (D) Aunt
-
-**Q20.** *Blood Relations · Moderate · ~70s*
-
-Pointing to a boy, Ishita said, 'He is the son of my wife's only brother.' How is the boy related to Ishita?
-
-- (A) Mother
-- (B) Sister
 - (C) Aunt
-- (D) Nephew
-
-**Q21.** *Directions · Moderate · ~75s*
-
-A person walks 11 km west, turns to face south and walks 8 km, then turns to face east and walks 11 km. Where is he relative to the start?
-
-- (A) 2 km east and 8 km south
-- (B) 2 km west and 8 km south
-- (C) 8 km south
-- (D) 6 km south
-
-**Q22.** *Syllogisms · Moderate · ~70s*
-
-Statements: All tables are dogs. All dogs are living things.
-Conclusions: I. All tables are living things. II. All living things are tables.
-
-- (A) Only II follows
-- (B) Both follow
-- (C) Only I follows
-- (D) Neither follows
-
-**Q23.** *Sequences & Series · Moderate · ~65s*
-
-Find the next term: 5, 15, 10, 17, 15, 19, ?
-
-- (A) 19
-- (B) 13
-- (C) 16
-- (D) 20
-
-**Q24.** *Sequences & Series · Moderate · ~65s*
-
-Find the next term: 5, 10, 7, 14, 9, 18, ?
-
-- (A) 14
-- (B) 8
-- (C) 11
-- (D) 12
-
-**Q25.** *Syllogisms · Moderate · ~70s*
-
-Statements: All cats are books. All books are living things.
-Conclusions: I. All cats are living things. II. All living things are cats.
-
-- (A) Only I follows
-- (B) Neither follows
-- (C) Only II follows
-- (D) Both follow
-
-**Q26.** *Sequences & Series · Difficult · ~65s*
-
-Find the next term: 3, 15, 6, 17, 9, 19, ?
-
-- (A) 5
-- (B) 12
-- (C) 4
-- (D) 22
-
-**Q27.** *Logical Deductions · Difficult · ~65s*
-
-Argument: Students who study more get higher marks; therefore more study causes higher marks.
-
-Which option most weakens the argument?
-
-- (A) A competing cause explains the result
-- (B) Aptitude may influence both study time and marks.
-- (C) The plan is cheap
-- (D) Everyone agrees with the policy
-
-**Q28.** *Directions · Difficult · ~75s*
-
-A person walks 8 km west, turns to face north and walks 2 km, then turns to face west and walks 8 km. Where is he relative to the start?
-
-- (A) 16 km west and 4 km north
-- (B) 16 km west and 2 km north
-- (C) 14 km west and 2 km north
-- (D) 18 km west and 2 km north
-
-**Q29.** *Blood Relations · Difficult · ~70s*
-
-Pointing to a photo, Asha said, 'She is the daughter of my grandfather's only son.' How is the girl related to Asha?
-
-- (A) Aunt
-- (B) Sister
-- (C) Grandson
 - (D) Mother
 
-**Q30.** *Coding & Decoding · Difficult · ~45s*
+**Q22.** *Clocks & Calendars · Moderate · ~50s*
 
-If 'TIME' is coded as 20-9-13-5, how is 'GATE' coded?
+What is the smaller angle between the hour and minute hands at 6:00?
 
-- (A) 8-2-21-6
-- (B) 20-26-7-22
-- (C) 20-9-13-5
-- (D) 7-1-20-5
+- (A) 180
+- (B) 172
+- (C) 184
+- (D) 175
+
+**Q23.** *Sequences & Series · Moderate · ~50s*
+
+Find the next term: 2, 4, 8, 14, 22, 32, ?
+
+- (A) 40
+- (B) 42
+- (C) 45
+- (D) 44
+
+**Q24.** *Coding & Decoding · Moderate · ~45s*
+
+If 'ROAD' is coded as 18-15-1-4, how is 'MOON' coded?
+
+- (A) 13-15-15-14
+- (B) 14-16-16-15
+- (C) 14-12-12-13
+- (D) 18-15-1-4
+
+**Q25.** *Directions · Moderate · ~75s*
+
+A person walks 6 km west, turns to face south and walks 5 km, then turns to face west and walks 6 km. Where is he relative to the start?
+
+- (A) 10 km west and 5 km south
+- (B) 12 km west and 5 km south
+- (C) 14 km west and 5 km south
+- (D) 12 km west and 3 km south
+
+**Q26.** *Analytical Puzzles · Difficult · ~75s*
+
+Four boxes are coloured green, yellow, blue, red. Box Ishita is not green; box Arjun is yellow; box Neha is not blue. What colour is box Vikram? Box Ishita is blue. Box Neha is green.
+
+- (A) yellow
+- (B) blue
+- (C) red
+- (D) green
+
+**Q27.** *Directions · Difficult · ~75s*
+
+A person walks 8 km north, turns to face west and walks 7 km, then turns to face south and walks 8 km. Where is he relative to the start?
+
+- (A) 7 km west
+- (B) 9 km west
+- (C) 5 km west
+- (D) 7 km west and 2 km north
+
+**Q28.** *Logical Deductions · Difficult · ~60s*
+
+Statement: If the shop is open, then data is lost. It is known that data is lost did not happen. What follows?
+
+- (A) Not data is lost
+- (B) Data is lost is impossible
+- (C) Not the shop is open
+- (D) Nothing follows
+
+**Q29.** *Clocks & Calendars · Difficult · ~50s*
+
+What is the smaller angle between the hour and minute hands at 5:00?
+
+- (A) 162
+- (B) 150
+- (C) 155
+- (D) 158
+
+**Q30.** *Sequences & Series · Difficult · ~50s*
+
+Find the next term: 8, 10, 15, 23, 34, 48, ?
+
+- (A) 71
+- (B) 57
+- (C) 65
+- (D) 63
 
 ---
 
 ## Quantitative, DI & Data Sufficiency — Questions 31–50
 
-**Q31.** *Algebra · Easy · ~45s*
+**Q31.** *Algebra · Easy · ~35s*
 
-Find the roots of x² − 10x + 24 = 0.
-
-- (A) 4 and 6
-- (B) 10 and 24
-- (C) 4 and −6
-- (D) −4 and 6
-
-**Q32.** *Number System · Easy · ~45s*
-
-Find the HCF of 12, 30 and 18.
-
-- (A) 9
-- (B) 11
-- (C) 10
-- (D) 6
-
-**Q33.** *Set Theory · Easy · ~45s*
-
-In a survey, 45% like tea, 35% like coffee and 10% like both. What percent like at least one?
-
-- (A) 77
-- (B) 80
-- (C) 70
-- (D) 66
-
-**Q34.** *Averages · Easy · ~40s*
-
-Find the average of: 21, 17, 18, 21, 23.
+Solve for x: 6x + 6 = 42.
 
 - (A) 14
-- (B) 32
+- (B) 3
+- (C) 7
+- (D) 6
+
+**Q32.** *Simple & Compound Interest · Easy · ~40s*
+
+Find the simple interest on ₹8000 at 12% per annum for 2 years. ₹
+
+- (A) 1920
+- (B) 1924
+- (C) 1917
+- (D) 1927
+
+**Q33.** *Averages · Easy · ~40s*
+
+Find the average of: 19, 18, 11, 12.
+
+- (A) 21
+- (B) 15
 - (C) 17
-- (D) 20
+- (D) 5
 
-**Q35.** *Algebra · Easy · ~45s*
+**Q34.** *Profit, Loss & Discount · Easy · ~40s*
 
-Find the 25th term of the AP 3, 7, 11, …
+An article marked ₹300 is sold at a discount of 30%. What is the selling price? ₹
 
-- (A) 99
-- (B) 97
-- (C) 94
-- (D) 98
+- (A) 208
+- (B) 206
+- (C) 210
+- (D) 215
 
-**Q36.** *Ratio & Proportion · Easy · ~40s*
+**Q35.** *Ratio & Proportion · Easy · ~40s*
 
-₹1200 is divided in the ratio 1:7. What is the first share? ₹
+₹2700 is divided in the ratio 2:7. What is the first share? ₹
 
-- (A) 144
-- (B) 150
-- (C) 155
-- (D) 156
+- (A) 607
+- (B) 592
+- (C) 600
+- (D) 601
 
-**Q37.** *Mixtures & Alligation · Moderate · ~60s*
+**Q36.** *Algebra · Easy · ~35s*
 
-In what ratio should two ingredients costing ₹30/kg and ₹45/kg be mixed to get a mixture worth ₹35/kg?
+Solve for x: 5x + 4 = 19.
 
-- (A) 5 : 10
-- (B) 11 : 5
-- (C) 2 : 1
-- (D) 10 : 6
+- (A) 10
+- (B) 6
+- (C) 3
+- (D) 8
 
-**Q38.** *Percentages · Moderate · ~50s*
-
-After a 100% increase, a number becomes 600. What was the original number?
-
-- (A) 290
-- (B) 301
-- (C) 295
-- (D) 300
-
-**Q39.** *Averages · Moderate · ~55s*
-
-A group of 40 students has average 60; another group of 10 has average 80. What is the combined average?
-
-- (A) 64
-- (B) 58
-- (C) 70
-- (D) 76
-
-**Q40.** *Data Interpretation · Moderate · ~40s*
+**Q37.** *Data Interpretation · Moderate · ~45s*
 
 | Year | Production ('000 units) |
 |---|---|
@@ -414,122 +379,145 @@ A group of 40 students has average 60; another group of 10 has average 80. What 
 | 2024 | 100 |
 | 2025 | 50 |
 
-What is the difference between the maximum and minimum production (in '000 units)?
+What is the average annual production (in '000 units)?
 
 - (A) 66
-- (B) 68
-- (C) 56
-- (D) 60
+- (B) 64
+- (C) 63
+- (D) 59
 
-**Q41.** *Time, Speed & Distance · Moderate · ~55s*
+**Q38.** *Number System · Moderate · ~45s*
 
-A 150 m long train travelling at 54 km/h crosses a pole. How many seconds does it take?
+What is the unit digit of 9^67?
+
+- (A) 9
+- (B) 3
+- (C) 14
+- (D) 12
+
+**Q39.** *Mixtures & Alligation · Moderate · ~60s*
+
+In what ratio should two ingredients costing ₹20/kg and ₹50/kg be mixed to get a mixture worth ₹25/kg?
+
+- (A) 25 : 6
+- (B) 5 : 25
+- (C) 5 : 1
+- (D) 26 : 5
+
+**Q40.** *Simple & Compound Interest · Moderate · ~45s*
+
+The difference between compound and simple interest on ₹4000 at 5% for 2 years is ₹
 
 - (A) 10
-- (B) 5
-- (C) 9
-- (D) 3
+- (B) 7
+- (C) 2
+- (D) 20
 
-**Q42.** *Mixtures & Alligation · Moderate · ~60s*
+**Q41.** *Ratio & Proportion · Moderate · ~75s*
 
-A vessel has 20 L of milk. 10 L is drawn and replaced with water twice. How much milk remains (in L)?
+A invests ₹2000 for 6 months and B invests ₹1000 for 12 months. If the total profit is ₹200, what is A's share? ₹
 
-- (A) 3
-- (B) -2
-- (C) 5
-- (D) -5
+- (A) 90
+- (B) 99
+- (C) 107
+- (D) 100
 
-**Q43.** *Number System · Moderate · ~45s*
+**Q42.** *Number System · Moderate · ~45s*
 
-What is the unit digit of 27^84?
+What is the unit digit of 12^31?
 
-- (A) 1
-- (B) 2
-- (C) 9
-- (D) 4
+- (A) 8
+- (B) 3
+- (C) 1
+- (D) 6
 
-**Q44.** *Time, Speed & Distance · Moderate · ~50s*
-
-A car travels equal distances at 20 km/h and 30 km/h. What is its average speed for the whole journey (km/h)?
-
-- (A) 32
-- (B) 21
-- (C) 14
-- (D) 24
-
-**Q45.** *Number System · Moderate · ~60s*
-
-Find the smallest number which leaves remainder 5 when divided by 10, 9 and 20.
-
-- (A) 185
-- (B) 181
-- (C) 183
-- (D) 182
-
-**Q46.** *Ratio & Proportion · Difficult · ~75s*
-
-A invests ₹2000 for 12 months and B invests ₹5000 for 12 months. If the total profit is ₹700, what is A's share? ₹
-
-- (A) 200
-- (B) 202
-- (C) 207
-- (D) 201
-
-**Q47.** *Data Sufficiency · Difficult · ~70s*
-
-What is the value of x?
-
-Statement I: x is a multiple of 7.
-
-Statement II: 36 < x < 46.
-
-- (A) Both statements together
-- (B) Either statement alone
-- (C) Statement II only
-- (D) Statement I only
-
-**Q48.** *Data Interpretation · Difficult · ~50s*
+**Q43.** *Data Interpretation · Moderate · ~40s*
 
 | Year | Production ('000 units) |
 |---|---|
-| 2021 | 30 |
-| 2022 | 45 |
+| 2021 | 100 |
+| 2022 | 40 |
 | 2023 | 80 |
-| 2024 | 90 |
-| 2025 | 70 |
-
-Production in 2025 is what percent of production in 2021?
-
-- (A) 232.33
-- (B) 231.33
-- (C) 225.33
-- (D) 233.33
-
-**Q49.** *Percentages · Difficult · ~50s*
-
-A value is increased by 20% and then decreased by 25%. What is the net percentage change?
-
-- (A) 10% decrease
-- (B) 11% decrease
-- (C) 16% decrease
-- (D) 2% decrease
-
-**Q50.** *Data Interpretation · Difficult · ~40s*
-
-| Year | Production ('000 units) |
-|---|---|
-| 2021 | 40 |
-| 2022 | 70 |
-| 2023 | 50 |
-| 2024 | 45 |
-| 2025 | 70 |
+| 2024 | 50 |
+| 2025 | 50 |
 
 What is the difference between the maximum and minimum production (in '000 units)?
 
-- (A) 30
-- (B) 35
-- (C) 25
-- (D) 29
+- (A) 55
+- (B) 66
+- (C) 54
+- (D) 60
+
+**Q44.** *Algebra · Moderate · ~60s*
+
+Find the sum of the first 15 terms of the AP starting with 5 and common difference 3.
+
+- (A) 390
+- (B) 392
+- (C) 387
+- (D) 385
+
+**Q45.** *Data Interpretation · Moderate · ~60s*
+
+| Year | Production ('000 units) |
+|---|---|
+| 2021 | 70 |
+| 2022 | 90 |
+| 2023 | 100 |
+| 2024 | 70 |
+| 2025 | 45 |
+
+What is the percentage increase from 2021 to 2025?
+
+- (A) 0.29
+- (B) 2.29
+- (C) 1.29
+- (D) -35.71
+
+**Q46.** *Probability · Difficult · ~70s*
+
+A bag has 5 red and 5 blue balls. Two balls are drawn together. What is the probability both are red?
+
+- (A) 10/45
+- (B) 5/10
+- (C) 25/100
+- (D) 10/10
+
+**Q47.** *Percentages · Difficult · ~50s*
+
+A value is increased by 15% and then decreased by 30%. What is the net percentage change?
+
+- (A) 29.5% decrease
+- (B) 19.5% decrease
+- (C) 25.5% decrease
+- (D) 24.5% decrease
+
+**Q48.** *Mixtures & Alligation · Difficult · ~60s*
+
+In what ratio should two ingredients costing ₹10/kg and ₹50/kg be mixed to get a mixture worth ₹30/kg?
+
+- (A) 21 : 20
+- (B) 20 : 20
+- (C) 1 : 1
+- (D) 20 : 21
+
+**Q49.** *Profit, Loss & Discount · Difficult · ~70s*
+
+A trader marks goods 40% above cost and allows a 25% discount. What is the profit percent?
+
+- (A) 10
+- (B) 8
+- (C) 12
+- (D) 5
+
+**Q50.** *Ratio & Proportion · Difficult · ~60s*
+
+If A:B = 2:2 and B:C = 2:7, what is A:B:C?
+
+- (A) 2 : 2 : 7
+- (B) 14 : 2 : 14
+- (C) 2 : 14 : 7
+- (D) 14 : 14 : 14
 
 ---
 
@@ -537,93 +525,93 @@ What is the difference between the maximum and minimum production (in '000 units
 
 **Q51.** *Moral Reasoning · Moderate · ~40s*
 
-You are a manager in an organisation. A junior asks you to sign off on work you have not verified. What is the most ethical course of action?
+You are a storekeeper in an organisation. Your manager asks you to hide a mistake in a client report. What is the most ethical course of action?
 
-- (A) Tell them to ask someone else
-- (B) Decline and offer to help verify the work
-- (C) Sign to save time
-- (D) Sign and review later
+- (A) Delete the evidence
+- (B) Refuse and correct the report through proper channels
+- (C) Hide it as instructed
+- (D) Blame a colleague
 
 **Q52.** *Moral Reasoning · Moderate · ~40s*
 
-You are a supervisor in an organisation. You find a wallet with cash and identification in the office. What is the most ethical course of action?
+You are an accounts officer in an organisation. A colleague takes credit for your work in a review meeting. What is the most ethical course of action?
 
-- (A) Ask for a reward before returning
-- (B) Keep everything
-- (C) Keep the cash and return the wallet
-- (D) Hand it in with the identification intact
+- (A) Stay silent
+- (B) Publicly accuse them
+- (C) Clarify your contribution politely with evidence
+- (D) Take credit for someone else's work
 
 **Q53.** *Moral Reasoning · Moderate · ~40s*
 
-You are a HR executive in an organisation. A friend asks you to share a confidential client list. What is the most ethical course of action?
+You are an accounts officer in an organisation. You find a wallet with cash and identification in the office. What is the most ethical course of action?
 
-- (A) Share it quietly
-- (B) Refuse and explain the confidentiality duty
-- (C) Share only names
-- (D) Share after office hours
+- (A) Ask for a reward before returning
+- (B) Hand it in with the identification intact
+- (C) Keep everything
+- (D) Keep the cash and return the wallet
 
 **Q54.** *Moral Reasoning · Moderate · ~40s*
 
-You are an accounts officer in an organisation. A colleague asks you to mark attendance for a day they did not work. What is the most ethical course of action?
+You are an intern in an organisation. A friend asks you to share a confidential client list. What is the most ethical course of action?
 
-- (A) Do it once as a favour
-- (B) Refuse and explain that records must be accurate
-- (C) Ask for money in return
-- (D) Agree quietly
+- (A) Share only names
+- (B) Refuse and explain the confidentiality duty
+- (C) Share it quietly
+- (D) Share after office hours
 
 **Q55.** *Moral Reasoning · Moderate · ~40s*
 
-You are a consultant in an organisation. A customer is overcharged due to a system error in your favour. What is the most ethical course of action?
+You are an intern in an organisation. Your boss asks you to falsify an expense claim. What is the most ethical course of action?
 
-- (A) Refund only if they complain
-- (B) Split the amount with a colleague
-- (C) Keep the extra amount
-- (D) Refund the customer and report the error
+- (A) Refuse and explain the integrity concern
+- (B) Ask someone else to do it
+- (C) Do as told
+- (D) Falsify a smaller amount
 
 **Q56.** *Moral Reasoning · Difficult · ~40s*
 
-You are a consultant in an organisation. A promotion is being given to a relative rather than a deserving employee. What is the most ethical course of action?
+You are an intern in an organisation. A colleague takes credit for your work in a review meeting. What is the most ethical course of action?
 
-- (A) Ask for a favour in return
-- (B) Support it quietly
-- (C) Oppose the favouritism through the proper process
-- (D) Stay neutral
+- (A) Publicly accuse them
+- (B) Clarify your contribution politely with evidence
+- (C) Take credit for someone else's work
+- (D) Stay silent
 
 **Q57.** *Moral Reasoning · Difficult · ~40s*
 
-You are a manager in an organisation. A friend asks you to share a confidential client list. What is the most ethical course of action?
+You are a storekeeper in an organisation. You find a wallet with cash and identification in the office. What is the most ethical course of action?
 
-- (A) Refuse and explain the confidentiality duty
-- (B) Share only names
-- (C) Share after office hours
-- (D) Share it quietly
+- (A) Keep everything
+- (B) Keep the cash and return the wallet
+- (C) Hand it in with the identification intact
+- (D) Ask for a reward before returning
 
-**Q58.** *Moral Reasoning · Moderate · ~40s*
+**Q58.** *Moral Reasoning · Difficult · ~40s*
 
-You are a consultant in an organisation. A friend asks you to share a confidential client list. What is the most ethical course of action?
+You are a branch head in an organisation. The team will miss a deadline because of your error. What is the most ethical course of action?
 
-- (A) Share after office hours
-- (B) Share it quietly
-- (C) Refuse and explain the confidentiality duty
-- (D) Share only names
+- (A) Hide it until noticed
+- (B) Own the error, inform stakeholders and fix it
+- (C) Blame the system
+- (D) Resign immediately
 
-**Q59.** *Moral Reasoning · Difficult · ~40s*
+**Q59.** *Moral Reasoning · Moderate · ~40s*
 
-You are a supervisor in an organisation. A colleague asks you to mark attendance for a day they did not work. What is the most ethical course of action?
+You are a HR executive in an organisation. A colleague asks you to mark attendance for a day they did not work. What is the most ethical course of action?
 
-- (A) Ask for money in return
-- (B) Agree quietly
+- (A) Agree quietly
+- (B) Refuse and explain that records must be accurate
 - (C) Do it once as a favour
-- (D) Refuse and explain that records must be accurate
+- (D) Ask for money in return
 
-**Q60.** *Moral Reasoning · Moderate · ~40s*
+**Q60.** *Moral Reasoning · Difficult · ~40s*
 
-You are a manager in an organisation. Your manager asks you to hide a mistake in a client report. What is the most ethical course of action?
+You are a purchase executive in an organisation. A new policy collects user data without clear consent. What is the most ethical course of action?
 
-- (A) Hide it as instructed
-- (B) Refuse and correct the report through proper channels
-- (C) Blame a colleague
-- (D) Delete the evidence
+- (A) Proceed silently
+- (B) Collect only a little
+- (C) Sell the data quickly
+- (D) Require informed consent and purpose limitation
 
 ---
 

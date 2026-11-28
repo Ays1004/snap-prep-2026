@@ -9,6 +9,10 @@
 | NCERT English grammar / Hindi-medium grammar resources | https://ncert.nic.in/ | Grammar basics | School level |
 | IndiaBIX — Quantitative Aptitude | https://www.indiabix.com/aptitude/questions-and-answers/ | Extra practice questions | Third-party; verify answers yourself |
 | IndiaBIX — Logical Reasoning | https://www.indiabix.com/logical-reasoning/questions-and-answers/ | Extra puzzles | Third-party |
+| IndiaBIX — Data Interpretation | https://www.indiabix.com/data-interpretation/questions-and-answers/ | Extra DI drills | Third-party |
+| IndiaBIX — Verbal Ability | https://www.indiabix.com/verbal-ability/questions-and-answers/ | Grammar/vocabulary drills | Third-party |
+| IndiaBIX — Non-verbal Reasoning | https://www.indiabix.com/non-verbal-reasoning/questions-and-answers/ | Visual/spatial practice | Third-party |
+| Disha SNAP PYQ compilation (Google Books) | https://books.google.co.in/books/about/19_Year_wise_SNAP_Previous_Year_Solved_P.html?id=ZoQKEQAAQBAJ | Locate genuine 2005–2023 papers legally (paid/preview) | ⚠️ Copyrighted — link only, do not copy |
 | IndiaBIX — English | https://www.indiabix.com/english/questions-and-answers/ | Grammar/vocabulary drills | Third-party |
 | GeeksforGeeks — aptitude | https://www.geeksforgeeks.org/quantitative-aptitude/ | Shortcut articles | Third-party |
 | Testbook / Career360 / Shiksha SNAP pages | Search "SNAP 2026 exam pattern" | Cross-checking reported trends | ⚠️ Third-party — never treat as official |

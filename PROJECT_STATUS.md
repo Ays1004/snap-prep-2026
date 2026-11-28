@@ -9,7 +9,7 @@
 | 3. Section-wise study material | ✅ Complete | 59 full 11-part topic notes (Quant 23, LR 11, English 10, Ethics 5) + 6 manual revision/overview notes. |
 | 4. Previous-year questions | ✅ Complete (with disclosed limitation) | Provenance framework, year folders, topic index, evidence-aware analysis. **0 verified PYQs admitted** — no official paper could be sourced. |
 | 5. Original practice question banks | ✅ Complete | 200 Quant + 200 LR + 150 English + 100 Mixed = **650 original questions**, each with options, answer, explanation, difficulty, topic, time. |
-| 6. Ten full-length mocks | ✅ Complete | 10 mocks × 60 questions = **600 original questions**; separate question paper / answer key / detailed solutions / performance analysis. Progressive difficulty verified. |
+| 6. Full-length mocks | ✅ Complete | 20 mocks × 60 questions = **1,200 original questions**; separate question paper / answer key / detailed solutions / performance analysis. Progressive difficulty verified; no repeated questions across mocks. |
 | 7. Study plan, trackers, revision | ✅ Complete | 14-day plan aligned to real dates, 3-attempt calendar, 6 revision docs, 2 CSV trackers + score tracker, checklist. |
 | 8. Quality control | ✅ Complete | 0 issues: all expected files present, no empty files/dirs, mock counts 60/60 with 10/20/20/10 sections, answer keys valid, no duplicate questions, no broken links, CSVs well-formed, no duplicate options, spot-checked solutions. |
 
@@ -27,8 +27,8 @@
 | Verified official PYQs | **0** (no official paper obtainable — disclosed, not fabricated) |
 | Reconstructed / unverified PYQs | **0** (folder intentionally empty) |
 | Original practice questions | **650** (200 / 200 / 150 / 100) |
-| Original mock questions | **600** (10 × 60) |
-| Total original questions with answers & solutions | **1,250** |
+| Original mock questions | **1,200** (20 × 60) |
+| Total original questions with answers & solutions | **1,850** (650 practice + 1,200 mock) |
 | Teaching notes with full 11-part structure | **59** |
 | Markdown files | **135** |
 | Total files | **138** |

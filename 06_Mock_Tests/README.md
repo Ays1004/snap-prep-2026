@@ -1,6 +1,6 @@
-# Full-Length Mock Tests (10)
+# Full-Length Mock Tests (20)
 
-Each mock follows the **officially verified SNAP 2026 pattern**: 60 questions / 60 marks / 60 minutes, four sections (English 10, ALR 20, Quant–DI–DS 20, Ethics 10). All questions are 🧪 original.
+Each mock follows the **officially verified SNAP 2026 pattern**: 60 questions / 60 marks / 60 minutes, four sections (English 10, ALR 20, Quant–DI–DS 20, Ethics 10). All questions are 🧪 original. Mocks 11–20 are progressively harder and reuse no question from Mocks 01–10.
 
 | Mock | Question paper | Answer key | Solutions | Analysis |
 |---|---|---|---|---|
@@ -14,12 +14,22 @@ Each mock follows the **officially verified SNAP 2026 pattern**: 60 questions / 
 | 08 | [QP](Mock_08/Question_Paper.md) | [Key](Mock_08/Answer_Key.md) | [Sol](Mock_08/Detailed_Solutions.md) | [Analysis](Mock_08/Performance_Analysis.md) |
 | 09 | [QP](Mock_09/Question_Paper.md) | [Key](Mock_09/Answer_Key.md) | [Sol](Mock_09/Detailed_Solutions.md) | [Analysis](Mock_09/Performance_Analysis.md) |
 | 10 | [QP](Mock_10/Question_Paper.md) | [Key](Mock_10/Answer_Key.md) | [Sol](Mock_10/Detailed_Solutions.md) | [Analysis](Mock_10/Performance_Analysis.md) |
+| 11 | [QP](Mock_11/Question_Paper.md) | [Key](Mock_11/Answer_Key.md) | [Sol](Mock_11/Detailed_Solutions.md) | [Analysis](Mock_11/Performance_Analysis.md) |
+| 12 | [QP](Mock_12/Question_Paper.md) | [Key](Mock_12/Answer_Key.md) | [Sol](Mock_12/Detailed_Solutions.md) | [Analysis](Mock_12/Performance_Analysis.md) |
+| 13 | [QP](Mock_13/Question_Paper.md) | [Key](Mock_13/Answer_Key.md) | [Sol](Mock_13/Detailed_Solutions.md) | [Analysis](Mock_13/Performance_Analysis.md) |
+| 14 | [QP](Mock_14/Question_Paper.md) | [Key](Mock_14/Answer_Key.md) | [Sol](Mock_14/Detailed_Solutions.md) | [Analysis](Mock_14/Performance_Analysis.md) |
+| 15 | [QP](Mock_15/Question_Paper.md) | [Key](Mock_15/Answer_Key.md) | [Sol](Mock_15/Detailed_Solutions.md) | [Analysis](Mock_15/Performance_Analysis.md) |
+| 16 | [QP](Mock_16/Question_Paper.md) | [Key](Mock_16/Answer_Key.md) | [Sol](Mock_16/Detailed_Solutions.md) | [Analysis](Mock_16/Performance_Analysis.md) |
+| 17 | [QP](Mock_17/Question_Paper.md) | [Key](Mock_17/Answer_Key.md) | [Sol](Mock_17/Detailed_Solutions.md) | [Analysis](Mock_17/Performance_Analysis.md) |
+| 18 | [QP](Mock_18/Question_Paper.md) | [Key](Mock_18/Answer_Key.md) | [Sol](Mock_18/Detailed_Solutions.md) | [Analysis](Mock_18/Performance_Analysis.md) |
+| 19 | [QP](Mock_19/Question_Paper.md) | [Key](Mock_19/Answer_Key.md) | [Sol](Mock_19/Detailed_Solutions.md) | [Analysis](Mock_19/Performance_Analysis.md) |
+| 20 | [QP](Mock_20/Question_Paper.md) | [Key](Mock_20/Answer_Key.md) | [Sol](Mock_20/Detailed_Solutions.md) | [Analysis](Mock_20/Performance_Analysis.md) |
 
 ## Rules
 - One sitting, 60 minutes, no breaks, no answer key visible.
 - Attempt all 60 questions (see [Marking Scheme](../00_Exam_Overview/Marking_Scheme.md)).
 - **Analyse before taking the next mock.** Fill the analysis template and update [Mock_Score_Tracker.csv](Mock_Score_Tracker.csv).
-- Mocks get progressively harder: early mocks favour Easy/Moderate questions; later mocks include more Difficult ones.
+- Mocks 01–10 move from easy to moderate; Mocks 11–20 are the advanced set (more Difficult questions).
 
 ## Analysis resources
 - [Mock_Analysis_Template.md](Mock_Analysis_Template.md)

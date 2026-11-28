@@ -11,6 +11,18 @@
 | 🔬 **Inferred** | Our working inference from reported material |
 | ❌ **Unknown** | No reliable evidence available |
 
+## 1b. Newly sourced third-party compilation (29 Nov 2026, second research pass)
+
+A **commercial** compilation was verified bibliographically: Disha Experts, *19 Year-wise SNAP Previous Year Solved Papers (2005–2023) with 5 Mock Tests*, 16th ed., Disha Publications, 2024, ISBN 9789355645128 ([Google Books](https://books.google.co.in/books/about/19_Year_wise_SNAP_Previous_Year_Solved_P.html?id=ZoQKEQAAQBAJ)).
+
+- ⚠️ **Reported (publisher description):** contains 19 year-wise papers 2005–2023 with solutions and 5 mock tests; mentions a "decision making" component in the older pattern.
+- ✅ **Observed directly:** the visible table of contents lists year sections 2005–2023.
+- ❌ **Not verified:** any individual question, answer key, or full paper — only metadata was accessible.
+- **Copyright:** the book is protected; no content was copied into this workspace. Verified PYQ count remains 0.
+- **Relevance to 2026:** the book predates the official four-section 2026 pattern. Use it for historical topic practice only, never as the paper structure.
+
+See [Third_Party_PYQ_Sources.md](Third_Party_PYQ_Sources.md) for the full source record.
+
 ## 2. Pattern evolution
 
 | Aspect | Status | Statement |
@@ -53,7 +65,7 @@
 5. **Normalisation/cut-off scores** — third-party cut-off claims are not verified.
 
 ## 8. How to convert your own mock data into evidence
-After each mock, record topic-wise right/wrong counts in [Weak_Areas_Tracker.csv](../08_Study_Planner/Weak_Areas_Tracker.csv). After 10 mocks you will have **your own** 600-question dataset — far more actionable for you than unverified historical claims.
+After each mock, record topic-wise right/wrong counts in [Weak_Areas_Tracker.csv](../08_Study_Planner/Weak_Areas_Tracker.csv). After 20 mocks you will have **your own** 1,200-question dataset — far more actionable for you than unverified historical claims.
 
 ---
 **Back to:** [PYQ README](README.md)
