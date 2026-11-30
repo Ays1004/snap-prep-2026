@@ -29,12 +29,15 @@ a:hover{text-decoration:underline}
 .nav-item{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:transparent;color:#cbd5f5;border:0;border-radius:10px;padding:11px 12px;font:inherit;font-size:14px;cursor:pointer;transition:.15s}
 .nav-item span{flex:1}
 .nav-item small{background:rgba(255,255,255,.1);border-radius:20px;padding:1px 7px;font-size:11px}
+.nav-item small.pyq-pill{background:#10b981;color:#fff;font-weight:800;letter-spacing:.4px;font-size:10px}
 .nav-item:hover{background:rgba(255,255,255,.08);color:#fff}
 .nav-item.active{background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(79,70,229,.45)}
 .sidebar-foot{border-top:1px solid rgba(255,255,255,.1);padding-top:14px;margin-top:10px}
 .countdown-mini{font-size:12px;color:#a9b8e8;margin-bottom:10px}
 .ghost-btn{width:100%;background:transparent;border:1px solid rgba(255,255,255,.2);color:#cbd5f5;border-radius:8px;padding:7px;font:inherit;font-size:12px;cursor:pointer}
 .ghost-btn:hover{border-color:#fff;color:#fff}
+.backup-btns{display:flex;gap:8px;margin-bottom:8px}
+.backup-btns .ghost-btn{flex:1}
 .small-note{font-size:10px;color:#7d8dbb;margin:10px 0 0;line-height:1.4}
 
 /* Main */
@@ -100,6 +103,9 @@ p{margin:0 0 12px}
 .badge.moderate{background:#fef3c7;color:#b45309}
 .badge.difficult{background:#fee2e2;color:#b91c1c}
 .badge.official{background:#dcfce7;color:#15803d}
+.badge.pyqs{background:#10b981;color:#fff}
+.pyq-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.pyq-head h3{margin:0}
 .badge.unverified{background:#f1f5f9;color:#475569}
 
 /* Question items */

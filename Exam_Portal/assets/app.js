@@ -19,6 +19,48 @@ function loadProgress(){
 }
 let prog = Object.assign({seen:{}, answers:{}, flagged:{}, attempts:[]}, loadProgress());
 function saveProgress(){ try{ localStorage.setItem(PKEY, JSON.stringify(prog)); }catch(e){} }
+
+/* ---------------- progress backup ---------------- */
+const BACKUP_VERSION = 1;
+function updateProgressNote(){
+  const el=document.getElementById('progressNote'); if(!el) return;
+  const n=(prog.attempts||[]).length;
+  const backup=prog.lastExport ? ' · Backed up '+new Date(prog.lastExport).toLocaleDateString() : ' · Not backed up yet';
+  el.textContent=`${n} quiz attempt${n===1?'':'s'} in this browser${backup}. Export to save a file copy.`;
+}
+function exportProgress(){
+  prog.lastExport = new Date().toISOString();
+  saveProgress(); updateProgressNote();
+  const payload={app:'SNAP 2026 Exam Portal',key:PKEY,version:BACKUP_VERSION,exportedAt:prog.lastExport,progress:prog};
+  const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url; a.download='snap-progress-'+prog.lastExport.slice(0,10)+'.json';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+  toast('Progress exported — keep the JSON inside Exam_Portal/progress/.');
+}
+function obj(o){ return (o && typeof o==='object' && !Array.isArray(o)) ? o : {}; }
+function attemptKey(a){ return JSON.stringify([a&&a.label,a&&a.date,a&&a.score,a&&a.total]); }
+function importProgress(data){
+  const p = data && data.progress ? data.progress : data;
+  if(!p || typeof p!=='object' || Array.isArray(p)) throw new Error('That file does not contain portal progress.');
+  const incoming=obj(p);
+  prog.seen    = Object.assign({}, obj(incoming.seen), obj(prog.seen));
+  prog.answers = Object.assign({}, obj(incoming.answers), obj(prog.answers));
+  prog.flagged = Object.assign({}, obj(incoming.flagged), obj(prog.flagged));
+  const existing=(prog.attempts||[]).filter(a=>a && typeof a==='object');
+  const keys=new Set(existing.map(attemptKey));
+  let added=0;
+  (Array.isArray(incoming.attempts)?incoming.attempts:[]).forEach(a=>{
+    if(!a || typeof a!=='object') return;
+    const k=attemptKey(a);
+    if(!keys.has(k)){ keys.add(k); existing.push(a); added++; }
+  });
+  prog.attempts=existing;
+  saveProgress(); applyTheme(); updateProgressNote(); route();
+  toast(`Imported ${added} new attempt${added===1?'':'s'}; existing progress kept.`);
+}
 function applyTheme(){
   const dark = prog.theme==='dark';
   document.body.classList.toggle('dark',dark);
@@ -316,6 +358,27 @@ function renderMaterial(prefix){
 }
 
 function renderMocks(){
+  const PYQ_PDFS=[
+    {mock:21, title:'SNAP 2022 paper', meta:'Cracku · older 3-section pattern · third-party, unverified', file:'snap-2022-question-paper-by-cracku.pdf'},
+    {mock:22, title:'SNAP 2023 paper', meta:'Cracku · older 3-section pattern · third-party, unverified', file:'snap-2023-question-paper-by-cracku.pdf'},
+    {mock:23, title:'SNAP 2024 paper', meta:'Cracku · older 3-section pattern · third-party, unverified', file:'snap-2024-question-paper-by-cracku.pdf'},
+    {mock:24, title:'SIBM Pune mock',  meta:'SIBM Pune · mock paper, not a PYQ · unverified', file:'snap-mock-test-by-sibm-pune.pdf'}
+  ];
+  const pyqCards=PYQ_PDFS.map(p=>{
+    const n=String(p.mock).padStart(2,'0');
+    const base=`06_Mock_Tests/Mock_${n}/`;
+    const done=(prog.attempts||[]).some(a=>a.label===`Mock ${p.mock}`);
+    return `<div class="card">
+    <div class="pyq-head"><h3>Mock ${p.mock} — ${esc(p.title)}</h3><span class="badge pyqs">PYQS</span></div>
+    <p>${esc(p.meta)} · ${(MOCKS[String(p.mock)]||[]).length} timed questions${done?' · <b>Attempted</b>':''}</p>
+    <div class="btn-row">
+      <button class="btn small" data-quiz="${p.mock}">▶ Take timed quiz</button>
+      <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Question_Paper.md')}">Question paper</a>
+      <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Answer_Key.md')}">Answer key</a>
+      <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Detailed_Solutions.md')}">Solutions</a>
+      <a class="btn small ghost" href="../06_Mock_Tests/PYQ_PDFs/${encodeURIComponent(p.file)}" target="_blank" rel="noopener">Source PDF ↗</a>
+    </div>
+  </div>`;}).join('');
   const cards=[];
   for(let i=1;i<=20;i++){
     const n=String(i).padStart(2,'0');
@@ -334,8 +397,12 @@ function renderMocks(){
     </div>`);
   }
   view.innerHTML=`<div class="eyebrow">Full-length tests</div><h1>Mock Tests</h1>
+    <h2>PYQ papers → timed mocks <span class="badge pyqs">PYQS</span></h2>
+    <p class="subtitle">The four PDFs you added are now 60-minute mocks with answer keys and solutions. They are third-party / unverified — <b>not</b> official SIU papers — and follow the older three-section pattern. Image-based questions are marked in the paper and excluded from the timed set.</p>
+    <div class="grid cols-2">${pyqCards}</div>
+    <h2>Original SNAP 2026 mocks (20)</h2>
     <p class="subtitle">Each mock matches the official SNAP 2026 pattern. Take it in one 60-minute sitting — do not open the answer key first.</p>
-    <div class="alert">The <b>Take timed quiz</b> button runs the same 60 questions inside this portal with a 60-minute timer and −0.25 negative marking. Use the document links to read or print the paper.</div>
+    <div class="alert">The <b>Take timed quiz</b> button runs the questions inside this portal with a 60-minute timer and −0.25 negative marking. Use the document links to read or print the paper.</div>
     <div class="grid cols-2">${cards.join('')}</div>`;
   view.querySelectorAll('[data-quiz]').forEach(b=>b.addEventListener('click',()=>{
     const n=b.dataset.quiz;
@@ -639,10 +706,22 @@ document.getElementById('searchForm').addEventListener('submit',e=>{
   e.preventDefault(); const v=document.getElementById('searchInput').value.trim();
   if(v) navigate('#/search/'+encodeURIComponent(v));
 });
+document.getElementById('exportProgress').addEventListener('click',exportProgress);
+const importFile=document.getElementById('importFile');
+document.getElementById('importProgress').addEventListener('click',()=>importFile.click());
+importFile.addEventListener('change',()=>{
+  const file=importFile.files && importFile.files[0]; if(!file) return;
+  const reader=new FileReader();
+  reader.onload=()=>{ try{ importProgress(JSON.parse(reader.result)); }catch(e){ toast(e.message||'Invalid progress file.'); } };
+  reader.onerror=()=>toast('Could not read that file.');
+  reader.readAsText(file);
+  importFile.value='';
+});
 document.getElementById('resetProgress').addEventListener('click',()=>{
   if(!confirm('Clear all quiz attempts and question progress stored in this browser?')) return;
-  prog={seen:{},answers:{},flagged:{},attempts:[]}; saveProgress(); applyTheme(); toast('Progress reset.'); route();
+  prog={seen:{},answers:{},flagged:{},attempts:[]}; saveProgress(); applyTheme(); updateProgressNote(); toast('Progress reset.'); route();
 });
 applyTheme();
+updateProgressNote();
 route();
 })();

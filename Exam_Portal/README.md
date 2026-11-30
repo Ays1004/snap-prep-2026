@@ -16,7 +16,7 @@ An **offline, self-contained website** that turns the study workspace into a cli
 |---|---|
 | **Dashboard** | Quick stats, countdown to Test 1, jump cards, your progress |
 | **Study Material** | Browse all 193 Markdown documents by their workspace folder structure (subjects, PYQs, mocks, revision, planner), filter within a folder and open any file in the reader |
-| **Mock Tests** | All 20 mocks: question paper, answer key, detailed solutions, analysis sheet, **plus a 60-minute timed quiz** with −0.25 marking |
+| **Mock Tests** | All 20 original SNAP 2026 mocks **plus 4 PYQ-based mocks (21–24)** built from your added PDFs: question paper, answer key, solutions, analysis sheet and a 60-minute timed quiz with −0.25 marking. Green **PYQS** pill marks the PDF-based mocks — third-party, unverified |
 | **Practice Bank** | Filter the original questions by section, topic and difficulty; show/hide answers; start a 20-question timed set |
 | **Previous Year Qs** | Honest PYQ status, year-wise table, provenance rules and all repository documents |
 | **Revision** | All 6 revision documents + section revision maps + full formula sheet |
@@ -29,6 +29,7 @@ An **offline, self-contained website** that turns the study workspace into a cli
 - **In-app Markdown reader** — every `.md` file in the workspace renders as a formatted page (tables, headings, lists, collapsible answers, internal links). Clicking a link inside a note opens the next note inside the portal.
 - **Timed quizzes** — 60-minute mock mode or custom 20-question practice sets. Flags, question navigator, auto-submit at time-up, score with negative marking, full review with explanations.
 - **Progress tracking** — answers, flagged questions and attempt history are saved in your browser's `localStorage`. Use *Reset progress* in the sidebar to clear.
+- **Backup your progress** — **⬇ Export** downloads your attempts/answers as a JSON file; keep it in [`progress/`](progress/README.md). **⬆ Import** merges a saved file back into the browser (including in another browser). Browser storage is not part of the workspace files, so export regularly.
 - **Dark mode** — the ☀️/🌙 button in the top bar switches theme and remembers your choice.
 - **Clickable document rows** — in *Study Material*, click anywhere on a file row (or press Enter when focused) to open the note; the **Open →** link is just a visual cue.
 - **Global search** — type in the top bar and press Enter.
@@ -42,9 +43,10 @@ Exam_Portal/
 ├── assets/
 │   ├── styles.css
 │   └── app.js
-└── data/
-    ├── questions.js        ← 1,846 original questions + 20 mock sets
-    └── docs.js             ← all 193 Markdown documents
+├── data/
+│   ├── questions.js        ← 2,085 questions (1,845 original + 240 from added PDFs) + 24 mock sets
+│   └── docs.js             ← all 193 Markdown documents
+└── progress/               ← put exported progress JSON backups here
 ```
 
 `data/*.js` are **generated exports** of the workspace, not hand-edited content. If you change the study files, re-run the export script (kept in the build tooling) to refresh the portal.

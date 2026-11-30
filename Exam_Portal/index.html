@@ -19,7 +19,7 @@
       <nav class="nav" id="nav">
         <button class="nav-item" data-route="#/">🏠 <span>Dashboard</span></button>
         <button class="nav-item" data-route="#/material">📖 <span>Study Material</span><small id="nav-material"></small></button>
-        <button class="nav-item" data-route="#/mocks">📝 <span>Mock Tests</span><small id="nav-mocks">20</small></button>
+        <button class="nav-item" data-route="#/mocks">📝 <span>Mock Tests</span><small id="nav-mocks">20</small><small class="pyq-pill">PYQS</small></button>
         <button class="nav-item" data-route="#/practice">🧠 <span>Practice Bank</span><small id="nav-practice">1250</small></button>
         <button class="nav-item" data-route="#/pyq">🗂️ <span>Previous Year Qs</span></button>
         <button class="nav-item" data-route="#/revision">⚡ <span>Revision</span></button>
@@ -28,8 +28,13 @@
       </nav>
       <div class="sidebar-foot">
         <div class="countdown-mini" id="sideCountdown">—</div>
+        <div class="backup-btns">
+          <button class="ghost-btn" id="exportProgress" title="Download your progress as a JSON file">⬇ Export</button>
+          <button class="ghost-btn" id="importProgress" title="Restore progress from a JSON file">⬆ Import</button>
+        </div>
         <button class="ghost-btn" id="resetProgress">Reset progress</button>
-        <p class="small-note">100% offline · Your progress stays in this browser.</p>
+        <p class="small-note" id="progressNote">100% offline · Your progress stays in this browser.</p>
+        <input type="file" id="importFile" accept=".json,application/json" hidden>
       </div>
     </aside>
 

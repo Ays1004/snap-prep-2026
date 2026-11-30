@@ -1,6 +1,8 @@
-# Full-Length Mock Tests (20)
+# Mock Tests (20 original + 4 PYQ-derived)
 
-Each mock follows the **officially verified SNAP 2026 pattern**: 60 questions / 60 marks / 60 minutes, four sections (English 10, ALR 20, Quant–DI–DS 20, Ethics 10). All questions are 🧪 original. Mocks 11–20 are progressively harder and reuse no question from Mocks 01–10.
+Mocks 01–20 follow the **officially verified SNAP 2026 pattern**: 60 questions / 60 marks / 60 minutes, four sections (English 10, ALR 20, Quant–DI–DS 20, Ethics 10). All are 🧪 original. Mocks 11–20 are progressively harder and reuse no question from Mocks 01–10.
+
+Mocks 21–24 are transcribed from the third-party PDFs in [PYQ_PDFs/](PYQ_PDFs/README.md). They are **unverified historical papers** with the older three-section pattern, not official SIU papers and not 2026-pattern mocks.
 
 | Mock | Question paper | Answer key | Solutions | Analysis |
 |---|---|---|---|---|
@@ -25,6 +27,17 @@ Each mock follows the **officially verified SNAP 2026 pattern**: 60 questions / 
 | 19 | [QP](Mock_19/Question_Paper.md) | [Key](Mock_19/Answer_Key.md) | [Sol](Mock_19/Detailed_Solutions.md) | [Analysis](Mock_19/Performance_Analysis.md) |
 | 20 | [QP](Mock_20/Question_Paper.md) | [Key](Mock_20/Answer_Key.md) | [Sol](Mock_20/Detailed_Solutions.md) | [Analysis](Mock_20/Performance_Analysis.md) |
 
+## PYQ-derived mocks (21–24) — third-party, unverified
+
+| Mock | Question paper | Answer key | Solutions | Analysis |
+|---|---|---|---|---|
+| 21 | [QP](Mock_21/Question_Paper.md) | [Key](Mock_21/Answer_Key.md) | [Sol](Mock_21/Detailed_Solutions.md) | [Analysis](Mock_21/Performance_Analysis.md) |
+| 22 | [QP](Mock_22/Question_Paper.md) | [Key](Mock_22/Answer_Key.md) | [Sol](Mock_22/Detailed_Solutions.md) | [Analysis](Mock_22/Performance_Analysis.md) |
+| 23 | [QP](Mock_23/Question_Paper.md) | [Key](Mock_23/Answer_Key.md) | [Sol](Mock_23/Detailed_Solutions.md) | [Analysis](Mock_23/Performance_Analysis.md) |
+| 24 | [QP](Mock_24/Question_Paper.md) | [Key](Mock_24/Answer_Key.md) | [Sol](Mock_24/Detailed_Solutions.md) | [Analysis](Mock_24/Performance_Analysis.md) |
+
+Built from the PDFs in [PYQ_PDFs/](PYQ_PDFs/README.md). These are historical three-section papers, not official SIU papers and not the 2026 pattern. Image-based questions are marked in the paper.
+
 ## Rules
 - One sitting, 60 minutes, no breaks, no answer key visible.
 - Attempt all 60 questions (see [Marking Scheme](../00_Exam_Overview/Marking_Scheme.md)).
@@ -34,6 +47,9 @@ Each mock follows the **officially verified SNAP 2026 pattern**: 60 questions / 
 ## Analysis resources
 - [Mock_Analysis_Template.md](Mock_Analysis_Template.md)
 - [Mock_Score_Tracker.csv](Mock_Score_Tracker.csv)
+
+## Added PYQ / third-party PDFs
+Four PDFs added from the Desktop live in [PYQ_PDFs/](PYQ_PDFs/README.md) — SNAP 2022, 2023 and 2024 question papers (Cracku) plus a SIBM Pune mock. The Exam Portal shows them at the top of the **Mock Tests** tab with a green **PYQS** pill. They are third-party and unverified, so they are not admitted to the Verified PYQ collection.
 
 ---
 **Back to:** [Workspace README](../README.md)
