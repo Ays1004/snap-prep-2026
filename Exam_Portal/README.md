@@ -15,14 +15,14 @@ An **offline, self-contained website** that turns the study workspace into a cli
 | Area | What you can do |
 |---|---|
 | **Dashboard** | Quick stats, countdown to Test 1, jump cards, your progress |
-| **Study Material** | Browse all 158 Markdown documents by their workspace folder structure (subjects, PYQs, mocks, revision, planner), filter within a folder and open any file in the reader |
-| **Mock Tests** | All 20 original SNAP 2026 mocks **plus 9 PYQ mocks (21–29)** built from your added PDFs: question paper, answer key, solutions, analysis sheet and a 60-minute timed quiz with −0.25 marking. Green **PYQS** pill marks the PDF-based mocks — third-party, unverified |
+| **Study Material** | Browse all 264 Markdown documents by their workspace folder structure (subjects, PYQs, mocks, revision, planner), filter within a folder and open any file in the reader |
+| **Mock Tests** | All 20 original SNAP 2026 mocks **plus 17 PYQ mocks (21–37)** built from your added PDFs: question paper, answer key, solutions, analysis sheet and a 60-minute timed quiz with −0.25 marking. Green **PYQS** pill marks the PDF-based mocks — third-party, unverified |
 | **Practice Bank** | Filter the original questions by section, topic and difficulty; show/hide answers; start a 20-question timed set |
 | **Previous Year Qs** | Honest PYQ status, year-wise table, provenance rules and all repository documents |
 | **Revision** | All 6 revision documents + section revision maps + full formula sheet |
 | **Study Planner** | 14-day master plan, checklist, CSV trackers and mock analysis method |
 | **Resources** | Official sources, books, free resources and citation log |
-| **Search** | Search across all 158 study notes and all 2,269 questions |
+| **Search** | Search across all 264 study notes and all 2,269 questions |
 
 ## Key features
 
@@ -44,8 +44,8 @@ Exam_Portal/
 │   ├── styles.css
 │   └── app.js
 ├── data/
-│   ├── questions.js        ← 2,269 questions (1,845 original + 229 PDF + 184 verified PYQs) + 29 mock sets
-│   └── docs.js             ← all 158 Markdown documents
+│   ├── questions.js        ← 2,616 questions (1,845 original + 229 PDF + 184 verified PYQs + 347 attached-PDF PYQs) + 37 mock sets
+│   └── docs.js             ← all 264 Markdown documents
 └── progress/               ← put exported progress JSON backups here
 ```
 

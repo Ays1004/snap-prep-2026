@@ -401,6 +401,31 @@ function renderMocks(){
       <a class="btn small ghost" href="../06_Mock_Tests/PYQ_PDFs/${encodeURIComponent(p.file)}" target="_blank" rel="noopener">Source PDF ↗</a>
     </div>
   </div>`;}).join('');
+  const ATTACHED_PDFS=[
+    {mock:30, title:'SNAP 2020 paper', meta:'2020 · solutions PDF · third-party, unverified', file:'SNAP_2020_Solutions.pdf'},
+    {mock:31, title:'SNAP 2022 paper', meta:'2022 · solutions PDF · third-party, unverified', file:'SNAP_2022_Solutions.pdf'},
+    {mock:32, title:'SNAP 2023 paper', meta:'2023 · solutions PDF · third-party, unverified', file:'SNAP_2023_Solutions.pdf'},
+    {mock:33, title:'SNAP 2024 question paper', meta:'2024 · paper-only PDF · answers from solutions PDF', file:'SNAP_2024_Question_Paper.pdf'},
+    {mock:34, title:'SNAP 2024 paper + solutions', meta:'2024 · solutions PDF · third-party, unverified', file:'SNAP_2024_Solutions.pdf'},
+    {mock:35, title:'SNAP 2025 memory-based questions', meta:'2025 · recalled questions · no options on some items', file:'SNAP_2025_Memory_based_Questions_with_Solutions.pdf'},
+    {mock:36, title:'SNAP 2025 Test 1 Slot 1', meta:'2025 · solutions PDF · third-party, unverified', file:'SNAP_2025_Slot1_Question_Paper_Solutions.pdf'},
+    {mock:37, title:'SNAP 2025 Test 2 (memory-based)', meta:'2025 · recalled questions · short set', file:'SNAP_2025_Test2_Memory_based_Solutions.pdf'}
+  ];
+  const attachedCards=ATTACHED_PDFS.map(p=>{
+    const n=String(p.mock).padStart(2,'0');
+    const base=`06_Mock_Tests/Mock_${n}/`;
+    const done=(prog.attempts||[]).some(a=>a.label===`Mock ${p.mock}`);
+    return `<div class="card">
+    <div class="pyq-head"><h3>Mock ${p.mock} — ${esc(p.title)}</h3><span class="badge pyqs">PYQS</span></div>
+    <p>${esc(p.meta)} · ${(MOCKS[String(p.mock)]||[]).length} timed questions${done?' · <b>Attempted</b>':''}</p>
+    <div class="btn-row">
+      <button class="btn small" data-quiz="${p.mock}">▶ Take timed quiz</button>
+      <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Question_Paper.md')}">Question paper</a>
+      <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Answer_Key.md')}">Answer key</a>
+      <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Detailed_Solutions.md')}">Solutions</a>
+      <a class="btn small ghost" href="../../SNAP_Attachments/${encodeURIComponent(p.file)}" target="_blank" rel="noopener">Source PDF ↗</a>
+    </div>
+  </div>`;}).join('');
   const cards=[];
   for(let i=1;i<=20;i++){
     const n=String(i).padStart(2,'0');
@@ -425,6 +450,9 @@ function renderMocks(){
     <h2>PDF-based mocks (third-party) <span class="badge pyqs">PYQS</span></h2>
     <p class="subtitle">The four PDFs you added are now 60-minute mocks with answer keys and solutions. They are third-party / unverified — <b>not</b> official SIU papers — and follow the older three-section pattern. Image-based questions are marked in the paper and excluded from the timed set.</p>
     <div class="grid cols-2">${pyqCards}</div>
+    <h2>PDF-based PYQ mocks from the attached papers (30–37)</h2>
+    <p class="subtitle">The 8 PDFs you added on 30 Nov 2026 are now labelled PYQ mocks. They are third-party / memory-based and <b>not</b> official SIU papers; questions without printed options are shown in the paper but excluded from the timed quiz. The source PDFs stay on the Desktop.</p>
+    <div class="grid cols-2">${attachedCards}</div>
     <h2>Original SNAP 2026 mocks (20)</h2>
     <p class="subtitle">Each mock matches the official SNAP 2026 pattern. Take it in one 60-minute sitting — do not open the answer key first.</p>
     <div class="alert">The <b>Take timed quiz</b> button runs the questions inside this portal with a 60-minute timer and −0.25 negative marking. Use the document links to read or print the paper.</div>

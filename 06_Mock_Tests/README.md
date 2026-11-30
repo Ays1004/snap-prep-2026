@@ -63,5 +63,20 @@ Imported from the [Apti4All SNAP archive](https://www.apti4all.com/cat-mba/previ
 ## Added PYQ / third-party PDFs
 Four PDFs added from the Desktop live in [PYQ_PDFs/](PYQ_PDFs/README.md) — SNAP 2022, 2023 and 2024 question papers (Cracku) plus a SIBM Pune mock. The Exam Portal shows them at the top of the **Mock Tests** tab with a green **PYQS** pill. They are third-party and unverified, so they are not admitted to the Verified PYQ collection.
 
+## Mock 30–37 — PYQs from the attached PDFs
+
+Built from the 8 PDFs in `~/Desktop/SNAP_Attachments/` (PDFs are not copied into the repo). Third-party / memory-based, unverified. Questions without printed options are excluded from the timed quiz.
+
+| Mock | Paper | Question paper | Key | Solutions |
+|---|---|---|---|---|
+| 30 | SNAP 2020 paper | [QP](Mock_30/Question_Paper.md) | [Key](Mock_30/Answer_Key.md) | [Sol](Mock_30/Detailed_Solutions.md) |
+| 31 | SNAP 2022 paper | [QP](Mock_31/Question_Paper.md) | [Key](Mock_31/Answer_Key.md) | [Sol](Mock_31/Detailed_Solutions.md) |
+| 32 | SNAP 2023 paper | [QP](Mock_32/Question_Paper.md) | [Key](Mock_32/Answer_Key.md) | [Sol](Mock_32/Detailed_Solutions.md) |
+| 33 | SNAP 2024 question paper | [QP](Mock_33/Question_Paper.md) | [Key](Mock_33/Answer_Key.md) | [Sol](Mock_33/Detailed_Solutions.md) |
+| 34 | SNAP 2024 paper + solutions | [QP](Mock_34/Question_Paper.md) | [Key](Mock_34/Answer_Key.md) | [Sol](Mock_34/Detailed_Solutions.md) |
+| 35 | SNAP 2025 memory-based questions | [QP](Mock_35/Question_Paper.md) | [Key](Mock_35/Answer_Key.md) | [Sol](Mock_35/Detailed_Solutions.md) |
+| 36 | SNAP 2025 Test 1 Slot 1 | [QP](Mock_36/Question_Paper.md) | [Key](Mock_36/Answer_Key.md) | [Sol](Mock_36/Detailed_Solutions.md) |
+| 37 | SNAP 2025 Test 2 (memory-based) | [QP](Mock_37/Question_Paper.md) | [Key](Mock_37/Answer_Key.md) | [Sol](Mock_37/Detailed_Solutions.md) |
+
 ---
 **Back to:** [Workspace README](../README.md)
