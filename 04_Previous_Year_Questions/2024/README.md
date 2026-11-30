@@ -1,6 +1,6 @@
 # SNAP 2024 — Intake File
 
-**Verified official questions in this year folder: 0** (as of 29 Nov 2026).
+**Verified PYQs in this year folder: 60** — imported from [Apti4All](https://www.apti4all.com/cat-mba/previous-year-papers/snap) on 2026-11-30. See [Verified_PYQs/2024_Apti4All_Verified.md](../Verified_PYQs/2024_Apti4All_Verified.md).
 
 ## Status
 - Official paper/bulletin hosted on snaptest.org for this year: **not located** in this research window.

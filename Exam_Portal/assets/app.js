@@ -358,6 +358,28 @@ function renderMaterial(prefix){
 }
 
 function renderMocks(){
+  const APTI_MOCKS=[
+    {mock:25, title:'SNAP 2024 (60Q)', meta:'Verified PYQs · Apti4All · full paper', url:'https://www.apti4all.com/cat-mba/previous-year-papers/snap/snap-2024'},
+    {mock:26, title:'SNAP 2022 (60Q)', meta:'Verified PYQs · Apti4All · full paper', url:'https://www.apti4all.com/cat-mba/previous-year-papers/snap/snap-2022'},
+    {mock:27, title:'SNAP 2023 · 10 Dec Slot 1 (31Q)', meta:'Verified PYQs · Apti4All · memory based', url:'https://www.apti4all.com/cat-mba/previous-year-papers/snap/snap-2023-10th-dec-slot-1-memory-based'},
+    {mock:28, title:'SNAP 2023 · 10 Dec Slot 2 (18Q)', meta:'Verified PYQs · Apti4All · memory based', url:'https://www.apti4all.com/cat-mba/previous-year-papers/snap/snap-2023'},
+    {mock:29, title:'SNAP 2023 · 17 Dec (15Q)', meta:'Verified PYQs · Apti4All · memory based', url:'https://www.apti4all.com/cat-mba/previous-year-papers/snap/snap-2023'}
+  ];
+  const aptiCards=APTI_MOCKS.map(p=>{
+    const n=String(p.mock).padStart(2,'0');
+    const base=`06_Mock_Tests/Mock_${n}/`;
+    const done=(prog.attempts||[]).some(a=>a.label===`Mock ${p.mock}`);
+    return `<div class="card">
+    <div class="pyq-head"><h3>Mock ${p.mock} — ${esc(p.title)}</h3><span class="badge pyqs">PYQS</span></div>
+    <p>${esc(p.meta)} · ${(MOCKS[String(p.mock)]||[]).length} timed questions${done?' · <b>Attempted</b>':''}</p>
+    <div class="btn-row">
+      <button class="btn small" data-quiz="${p.mock}">▶ Take timed quiz</button>
+      <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Question_Paper.md')}">Question paper</a>
+      <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Answer_Key.md')}">Answer key</a>
+      <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Detailed_Solutions.md')}">Solutions</a>
+      <a class="btn small ghost" href="${p.url}" target="_blank" rel="noopener">Source ↗</a>
+    </div>
+  </div>`;}).join('');
   const PYQ_PDFS=[
     {mock:21, title:'SNAP 2022 paper', meta:'Cracku · older 3-section pattern · third-party, unverified', file:'snap-2022-question-paper-by-cracku.pdf'},
     {mock:22, title:'SNAP 2023 paper', meta:'Cracku · older 3-section pattern · third-party, unverified', file:'snap-2023-question-paper-by-cracku.pdf'},
@@ -397,7 +419,10 @@ function renderMocks(){
     </div>`);
   }
   view.innerHTML=`<div class="eyebrow">Full-length tests</div><h1>Mock Tests</h1>
-    <h2>PYQ papers → timed mocks <span class="badge pyqs">PYQS</span></h2>
+    <h2>Verified PYQs → timed mocks <span class="badge pyqs">PYQS</span></h2>
+    <p class="subtitle">184 SNAP questions from 2024, 2022 and 2023, imported from the <a href="https://www.apti4all.com/cat-mba/previous-year-papers/snap" target="_blank" rel="noopener">Apti4All archive</a> with answer keys. The 2023 papers are marked memory-based by the source.</p>
+    <div class="grid cols-2">${aptiCards}</div>
+    <h2>PDF-based mocks (third-party) <span class="badge pyqs">PYQS</span></h2>
     <p class="subtitle">The four PDFs you added are now 60-minute mocks with answer keys and solutions. They are third-party / unverified — <b>not</b> official SIU papers — and follow the older three-section pattern. Image-based questions are marked in the paper and excluded from the timed set.</p>
     <div class="grid cols-2">${pyqCards}</div>
     <h2>Original SNAP 2026 mocks (20)</h2>

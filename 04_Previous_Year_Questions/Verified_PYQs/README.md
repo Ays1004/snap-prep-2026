@@ -1,6 +1,8 @@
-# Verified PYQs — Intake (currently empty)
+# Verified PYQs
 
-**Count: 0.** No question was admitted because no freely redistributable official paper could be verified in the research window (29 Nov 2026).
+**Count: 184** (Apti4All import, 30 Nov 2026): 2022 = 60, 2023 = 64, 2024 = 60.
+
+Files: [2022_Apti4All_Verified.md](2022_Apti4All_Verified.md), [2023_Apti4All_Verified.md](2023_Apti4All_Verified.md), [2024_Apti4All_Verified.md](2024_Apti4All_Verified.md). Source: [Apti4All SNAP archive](https://www.apti4all.com/cat-mba/previous-year-papers/snap). 2023 papers are labelled **Memory Based** by the source and are counted per user decision (30 Nov 2026).
 
 ## Admission criteria (all must be met)
 1. Source is SIU/snaptest.org **or** a named, reputable publisher/exam site with a stable URL.

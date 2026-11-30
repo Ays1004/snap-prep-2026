@@ -1,4 +1,4 @@
-# Mock Tests (20 original + 4 PYQ-derived)
+# Mock Tests (20 original + 9 PYQ mocks)
 
 Mocks 01–20 follow the **officially verified SNAP 2026 pattern**: 60 questions / 60 marks / 60 minutes, four sections (English 10, ALR 20, Quant–DI–DS 20, Ethics 10). All are 🧪 original. Mocks 11–20 are progressively harder and reuse no question from Mocks 01–10.
 
@@ -37,6 +37,18 @@ Mocks 21–24 are transcribed from the third-party PDFs in [PYQ_PDFs/](PYQ_PDFs/
 | 24 | [QP](Mock_24/Question_Paper.md) | [Key](Mock_24/Answer_Key.md) | [Sol](Mock_24/Detailed_Solutions.md) | [Analysis](Mock_24/Performance_Analysis.md) |
 
 Built from the PDFs in [PYQ_PDFs/](PYQ_PDFs/README.md). These are historical three-section papers, not official SIU papers and not the 2026 pattern. Image-based questions are marked in the paper.
+
+## Apti4All verified mocks (25–29)
+
+| Mock | Question paper | Answer key | Solutions | Analysis |
+|---|---|---|---|---|
+| 25 | [QP](Mock_25/Question_Paper.md) | [Key](Mock_25/Answer_Key.md) | [Sol](Mock_25/Detailed_Solutions.md) | [Analysis](Mock_25/Performance_Analysis.md) |
+| 26 | [QP](Mock_26/Question_Paper.md) | [Key](Mock_26/Answer_Key.md) | [Sol](Mock_26/Detailed_Solutions.md) | [Analysis](Mock_26/Performance_Analysis.md) |
+| 27 | [QP](Mock_27/Question_Paper.md) | [Key](Mock_27/Answer_Key.md) | [Sol](Mock_27/Detailed_Solutions.md) | [Analysis](Mock_27/Performance_Analysis.md) |
+| 28 | [QP](Mock_28/Question_Paper.md) | [Key](Mock_28/Answer_Key.md) | [Sol](Mock_28/Detailed_Solutions.md) | [Analysis](Mock_28/Performance_Analysis.md) |
+| 29 | [QP](Mock_29/Question_Paper.md) | [Key](Mock_29/Answer_Key.md) | [Sol](Mock_29/Detailed_Solutions.md) | [Analysis](Mock_29/Performance_Analysis.md) |
+
+Imported from the [Apti4All SNAP archive](https://www.apti4all.com/cat-mba/previous-year-papers/snap) — 2024 (60Q), 2022 (60Q), 2023 memory-based sittings (31/18/15Q).
 
 ## Rules
 - One sitting, 60 minutes, no breaks, no answer key visible.
