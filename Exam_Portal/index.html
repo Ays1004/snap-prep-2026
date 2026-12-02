@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#view">Skip to content</a>
   <div class="app">
     <aside class="sidebar" id="sidebar">
       <div class="brand">
@@ -19,8 +20,10 @@
       <nav class="nav" id="nav">
         <button class="nav-item" data-route="#/">🏠 <span>Dashboard</span></button>
         <button class="nav-item" data-route="#/material">📖 <span>Study Material</span><small id="nav-material"></small></button>
-        <button class="nav-item" data-route="#/mocks">📝 <span>Mock Tests</span><small id="nav-mocks">20</small><small class="pyq-pill">PYQS</small></button>
+        <button class="nav-item" data-route="#/mocks">📝 <span>Mock Tests</span><small id="nav-mocks">17</small></button>
         <button class="nav-item" data-route="#/practice">🧠 <span>Practice Bank</span><small id="nav-practice">1250</small></button>
+        <button class="nav-item" data-route="#/mistakes">🩹 <span>Mistakes</span><small id="nav-mistakes"></small></button>
+        <button class="nav-item" data-route="#/history">📊 <span>Progress</span><small id="nav-history"></small></button>
         <button class="nav-item" data-route="#/pyq">🗂️ <span>Previous Year Qs</span></button>
         <button class="nav-item" data-route="#/revision">⚡ <span>Revision</span></button>
         <button class="nav-item" data-route="#/planner">📅 <span>Study Planner</span></button>
@@ -55,14 +58,37 @@
       <main id="view" class="view"></main>
       <footer class="footer">
         <span>Built for the official SNAP 2026 pattern · 4 sections · 60 questions · 60 minutes</span>
-        <span>All questions are original study material, not actual exam papers.</span>
+        <span>Original study questions plus clearly labelled third-party PYQ/PDF sets.</span>
       </footer>
     </div>
   </div>
-  <div id="toast" class="toast"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="activeBar" class="active-bar" hidden>
+    <div class="active-bar-info">
+      <b id="activeLabel">Test in progress</b>
+      <span id="activeTimer">--:--</span>
+      <span id="activeCount"></span>
+    </div>
+    <div class="active-bar-actions">
+      <button class="btn small" id="activeResume">Resume</button>
+      <button class="btn ghost small" id="activeSubmit">Submit</button>
+    </div>
+  </div>
+
+  <dialog id="submitDialog" class="dialog">
+    <h2>Submit this test?</h2>
+    <p id="submitSummary"></p>
+    <p class="dialog-note">Your answers are saved locally. Submitting locks this attempt and records it in Progress.</p>
+    <div class="btn-row">
+      <button class="btn ghost" id="cancelSubmit">Keep working</button>
+      <button class="btn danger" id="confirmSubmit">Submit test</button>
+    </div>
+  </dialog>
 
   <script src="data/questions.js"></script>
   <script src="data/docs.js"></script>
+  <script src="data/meta.js"></script>
   <script src="assets/app.js"></script>
 </body>
 </html>

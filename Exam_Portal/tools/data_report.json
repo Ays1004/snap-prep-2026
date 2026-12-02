@@ -1,0 +1,593 @@
+{
+  "builtAt": "2026-12-03T02:46:47+05:30",
+  "counts": {
+    "bank": 2616,
+    "quizReady": 2568,
+    "uniquePractice": 2458,
+    "paperOnly": 48,
+    "duplicateCopies": 116,
+    "duplicateGroups": 112,
+    "mocks": 37,
+    "activeMocks": 17,
+    "archivedMocks": 20,
+    "docs": 268,
+    "csvDocuments": 3,
+    "topicNotes": 49,
+    "original": 1846,
+    "verifiedPyq": 184,
+    "officialPyq": 0,
+    "memoryBased": 76,
+    "bySection": {
+      "English": 544,
+      "Ethics": 212,
+      "LR": 912,
+      "Quant": 948
+    },
+    "byDifficulty": {
+      "Easy": 728,
+      "Difficult": 592,
+      "Moderate": 1296
+    },
+    "byOrigin": {
+      "original": 1846,
+      "pdf-cracku": 180,
+      "third-party-mock": 59,
+      "pyq-apti4all": 184,
+      "pdf-attached": 347
+    },
+    "byMockGroup": {
+      "original": 1200,
+      "pdf": 229,
+      "verified-pyq": 184,
+      "attached": 303
+    }
+  },
+  "at32_sections_fixed": 0,
+  "paper_only_ids": [
+    "PY23Q46",
+    "PY23Q47",
+    "PY24Q43",
+    "PY24Q49",
+    "PY24Q50",
+    "PY24Q53",
+    "PY24Q55",
+    "PYSML21",
+    "PYSML23",
+    "PYSMQ50",
+    "AT30Q26",
+    "AT30Q29",
+    "AT30Q30",
+    "AT31L20",
+    "AT31Q54",
+    "AT32E04",
+    "AT32E25",
+    "AT32E26",
+    "AT32E28",
+    "AT32E29",
+    "AT32E30",
+    "AT32E31",
+    "AT32E40",
+    "AT32E43",
+    "AT32E44",
+    "AT32E48",
+    "AT32E55",
+    "AT32E57",
+    "AT32E58",
+    "AT32E59",
+    "AT34Q18",
+    "AT33Q18",
+    "AT35E01",
+    "AT35E05",
+    "AT35E06",
+    "AT35E07",
+    "AT35E08",
+    "AT35Q09",
+    "AT35Q10",
+    "AT35Q11",
+    "AT35Q12",
+    "AT36Q13",
+    "AT36Q31",
+    "AT36Q32",
+    "AT36Q33",
+    "AT36Q34",
+    "AT36Q36",
+    "AT36Q38"
+  ],
+  "five_option_ids": [
+    "PY22E08",
+    "AP112007"
+  ],
+  "duplicate_groups": {
+    "fill in the blanks with the correct modal verb i consult my doctor about this persistent cough": [
+      "PY22E01",
+      "AP112000"
+    ],
+    "choose the word from the options with the same meaning as the phrase given below the activity of making designs by rolling and shaping narrow strips of paper": [
+      "PY22E02",
+      "AP112001"
+    ],
+    "identify the word with a prefix in this sentence the submarine descended to a depth of 200 meters below the surface to explore the ocean floor": [
+      "PY22E03",
+      "AP112002"
+    ],
+    "which of the following is closest to the given word conflagration": [
+      "PY22E04",
+      "AP112003"
+    ],
+    "which type of figurative language has been used in the sentence given below the new teacher is as tall as a giraffe": [
+      "PY22E06",
+      "AP112005"
+    ],
+    "identify the option that represents the given sentence in the active voice the car was driven by john to the mechanic for repairs": [
+      "PY22E07",
+      "AP112006"
+    ],
+    "fill in the blanks with the appropriate words the government has ruled out the possibility of including the petroleum products gst": [
+      "PY22E14",
+      "AP112013"
+    ],
+    "in the question given below a statement along with three assumptions are given an assumption is something supposed to be taken for granted find out which assumptions are implicit in the given statement statement newly inducted ministers were advised to comment carefully so that public doesn t question the abilities of the government assumption i public have no trust in the government ii commenting carefully will help win next elections iii the newly inducted ministers were inexperienced": [
+      "PY22L16",
+      "AP112035"
+    ],
+    "each question contains a statement followed by an inference conclusion find if each one of them is an implicit inference based on the statement mumbai is a very congested city and to overcome this problem government had built a new city navi mumbai near to the mumbai city in 1972 i the population density in mumbai has not reduced much even after the creation of navi mumbai ii navi mumbai currently is less populated than mumbai": [
+      "PY22L17",
+      "AP112036"
+    ],
+    "read the information carefully and answer the given questions a k p d r s and t are members of a family such that 1 a is the husband of t 2 k is the son of r 3 p is the daughter of a 4 d is the wife of s who is the brother of p 5 r is married to p how is k related to s": [
+      "PY22L28",
+      "AP112047"
+    ],
+    "identify the missing term in each of the following sequences 3 11 31 69 131": [
+      "PY22L29",
+      "AP112048"
+    ],
+    "what should come in place of question mark in the following number series 1 2 7 14 23": [
+      "PY22L30",
+      "AP112049"
+    ],
+    "a machine rearranges word and numbers as shown in the steps below input goose fun everyone 18 36 25 ail 66 step 1 ail goose fun everyone 18 36 25 66 step 2 ail 66 goose fun everyone 18 36 25 step 3 ail 66 everyone goose fun 18 36 25 step 4 ail 66 everyone 36 goose fun 18 25 step 5 ail 66 everyone 36 fun goose 18 25 last step ail 66 everyone 36 fun 25 goose 18 using this information answer the questions below cat 80 disc 12 44 33 too much if the above is the step 3 what will be step 6": [
+      "PY22L40",
+      "AP112059"
+    ],
+    "praveen who has a furniture shop sold a table at 20 profit if he had sold the table for 500 rupees less he would have incurred a loss of 20 what is the actual cost of the table": [
+      "PY22Q41",
+      "AP112015"
+    ],
+    "5 men working together can finish a piece of work in 10 days 10 women can finish the same piece of work in 7 5 days if 3 men and 3 women work together than how much time will it take to complete the work": [
+      "PY22Q42",
+      "AP112016"
+    ],
+    "a two digit number increases by 75 when it s digits get reversed find the original number when the difference between the digits of the two digit number is 3": [
+      "PY22Q44",
+      "AP112018"
+    ],
+    "the largest 4 digit number that leaves the same remainder when divided by 2 3 4 and 5 is": [
+      "PY22Q45",
+      "AP112019"
+    ],
+    "find the number of ways of arranging the letters of the word important such that imp are always together in any order": [
+      "PY22Q46",
+      "AP112020"
+    ],
+    "the revenue and the operating expenses as a percentage of revenue of five companies a b c d and e is given in the following table the revenue is given in crores profit revenue operating expenses what is the average profit of companies a and e in crores": [
+      "PY22Q54",
+      "AP112028"
+    ],
+    "instructions each of the following questions consists of a question followed by three statements i ii and iii you have to study the question and the statements and decide which of the statement s is are necessary to answer the question what is the speed of boat in still water i the boat covers 12 km in 2 hours in downstream ii the boat covers same distance in 4 hours in upstream iii the speed of stream is one third of that of boat in still water": [
+      "PY22Q55",
+      "AP112029"
+    ],
+    "the following sentence has been split into four segments identify the segment that contains an inappropriately used preposition the hiker stumbled upon a beautiful waterfall at the end of the trail and marvelled on its majestic beauty for several minutes": [
+      "PY24E01",
+      "AP112060"
+    ],
+    "select the grammatically incorrect sentences a the thing the time traveller held in his hand was a glittering metallic framework scarcely larger than a small clock and very delicately made b there was ivory in it and some transparent crystalline substance c and now i must be explicit for this that follows unless his explanation is to be accepted an absolutely unaccountable thing d taking one of the small octagonal tables that were scattered about the room and setting it in front of the fire with two legs on the hearthrug e on this table he placed the mechanism": [
+      "PY24E02",
+      "AP112061"
+    ],
+    "select the option that represents the given sentence in the passive voice the reforms could have affected a large number of marginal workers": [
+      "PY24E03",
+      "AP112062"
+    ],
+    "the sentences given with blanks are to be filled with an appropriate word s four alternatives are suggested for each question for each question choose the correct alternative and click the button corresponding to it pakistan has approached the united nations after india to revoke the indus water treaty": [
+      "PY24E04",
+      "AP112063"
+    ],
+    "choose the option that would fit both the given blanks the jury failed to grasp the full of her testimony you have to pay duties on goods that you into the country": [
+      "PY24E05",
+      "AP112064"
+    ],
+    "each of the following questions has a series of numbers which follow a definite pattern except for one number identify the incorrect term of the series 4 18 48 100 180 295": [
+      "PY24L16",
+      "AP112095"
+    ],
+    "below are given three statements assume these statements are true irrespective of whether they are true in real life each question has two conclusions statements some pins are boards some boards are white no pin is a box conclusion i some boxes are not boards conclusion ii no pins are white": [
+      "PY24L20",
+      "AP112099"
+    ],
+    "an organization decides to distribute seven types of laptops on week days starting from monday to sunday the seven laptops to be distributed are of sony acer asus dell hp lenovo and hcl but not necessarily in the same order dell laptops are to be given on saturday lenovo laptops are given just after asus laptops and asus laptops are not given on wednesday hp laptops are given three days after the distribution of asus laptops acer laptops are distributed just after sony laptop hcl laptops are distributed before acer laptops hp laptops are distributed after dell laptops if hcl is related with tuesday sony is related with wednesday similarly lenovo is related with which day": [
+      "PY24L22",
+      "AP112101"
+    ],
+    "an organization decides to distribute seven types of laptops on week days starting from monday to sunday the seven laptops to be distributed are of sony acer asus dell hp lenovo and hcl but not necessarily in the same order dell laptops are to be given on saturday lenovo laptops are given just after asus laptops and asus laptops are not given on wednesday hp laptops are given three days after the distribution of asus laptops acer laptops are distributed just after sony laptop hcl laptops are distributed before acer laptops hp laptops are distributed after dell laptops on which day of the week lenovo laptops are distributed": [
+      "PY24L23",
+      "AP112102"
+    ],
+    "an organization decides to distribute seven types of laptops on week days starting from monday to sunday the seven laptops to be distributed are of sony acer asus dell hp lenovo and hcl but not necessarily in the same order dell laptops are to be given on saturday lenovo laptops are given just after asus laptops and asus laptops are not given on wednesday hp laptops are given three days after the distribution of asus laptops acer laptops are distributed just after sony laptop hcl laptops are distributed before acer laptops hp laptops are distributed after dell laptops which laptops are distributed just between the days when lenovo and hp are distributed": [
+      "PY24L24",
+      "AP112103"
+    ],
+    "in each of the questions given below which one of the five answer figures on the right should come after the problem figures on the left if the sequence were continued": [
+      "PY24L31",
+      "PY24L32",
+      "AP112110",
+      "AP112111"
+    ],
+    "directions for the following five questions study the following information carefully and answer the given questions in a certain code language make your trip interesting is written as de la pa ni your trip be customized is written as ha ni ta de customized trip always good is written as ta fa ka ni and good make me happy is written as ka ro pa na which of the following represents good trip always interesting": [
+      "PY24L34",
+      "AP112113"
+    ],
+    "a statement is given followed by two assumptions numbered i and ii consider the statement to be true even if it is at variance with commonly known facts you have to decide which of the assumptions if any follow from the given statement statement after the reserve bank of india s adoption of a flexible inflation targeting framework from august 2016 the rules of monetary policy have changed in india with the central bank becoming even more focused on anchoring inflation and inflation expectations than ever before assumptions i there was a perceived need or rationale for the rbi to shift its monetary policy framework in 2016 suggesting that the previous rules may have been inadequate ii monetary policy can be adjusted and adapted to changing economic conditions and goals such as inflation targeting": [
+      "PY24L35",
+      "AP112114"
+    ],
+    "in the given questions below few statements are given and are followed by two courses of action numbered i and ii on the basis of the information given you have to assume everything in the statement to be true and then decide which of the suggested courses of action logically follow s for pursuing statement a large number of people from city x are admitted in hospitals and are diagnosed to be suffering from malaria courses of action i the municipal authority of the city x should take immediate steps to carry out extensive fumigation ii city x should be vacated immediately": [
+      "PY24L37",
+      "AP112116"
+    ],
+    "in the question below a statement is given followed by two arguments choose the most appropriate option statement companies serious about more harmonious relationships with the contractual workforce should offer them a pathway to up skill and be employed as permanent workers over time argument i building a good relationship with the contractual workforce will help both the companies and the employees to progress ii the policy of offering contractual workers permanent status is likely to face opposition from existing permanent staff": [
+      "PY24L38",
+      "AP112117"
+    ],
+    "the question given below consists of some statements you need to decide which of the statements is are the cause of the situation or effect of the situation and accordingly choose your answer from the alternative given below each question statements i a new covid variant named omicron is spreading rapidly in the country lots of new cases are being reported in a short period of time ii the central government is in a dilemma on whether to proceed with a lockdown or not": [
+      "PY24L40",
+      "AP112119"
+    ],
+    "in a two digit number the difference between the digits is 4 and 10 times the number is equal to 14 times the sum of the number obtained by adding the digits of the original and the number formed by reversing the digits find the number": [
+      "PY24Q44",
+      "AP112078"
+    ],
+    "a large cube of volume 64 cubic metre is broken down into small cubes of volume 8 cubic metre each the percentage increase in the surface area is": [
+      "PY24Q45",
+      "AP112079"
+    ],
+    "a tank is fitted with 3 pipes a b and c a takes twice as much time to fill the tank as b takes to empty the tank b takes twice as much time to empty the tank as c takes to fill the tank if it is known that c takes 10 hours to fill the tank in how much time three quarters of the tank will be filled provided that all the taps were opened simultaneously": [
+      "PY24Q47",
+      "AP112081"
+    ],
+    "sam and ram run a 100 m race sam beats ram by 20 m sam gives ram a head start such that both ram and sam will be meeting each other at the 75 m mark what will be the result of the race": [
+      "PY24Q48",
+      "AP112082"
+    ],
+    "if cosec 30 cot 60 y what is the value of y": [
+      "PY24Q49",
+      "AP112083"
+    ],
+    "krishna s piggy bank contains coins in the denominations of rs 1 rs 2 rs 5 in the ratio of 3 4 5 respectively if the total value of all the coins combined is rs 1296 what is the number of rs 2 coins in the piggy bank": [
+      "PY24Q51",
+      "AP112085"
+    ],
+    "a person travels one fourth of his distance with 20 km hr half of the distance with 40 km hr and the rest of the distance with 10 km hr what is his average speed throughout the journey": [
+      "PY24Q52",
+      "AP112086"
+    ],
+    "an arithmetic progression is such that the 12th term is 42 what should the common difference be such that the product of the first second and 33rd terms is maximum": [
+      "PY24Q53",
+      "AP112087"
+    ],
+    "in a carom tournament in school all the kids played against each other exactly once the number of games involving a girl and a boy is 150 and the number of games involving two girls is 60 less than the number of games involving two boys find the total strength of the school": [
+      "PY24Q54",
+      "AP112088"
+    ],
+    "in a bag there are 6 red balls 3 green balls and 7 blue balls one ball is picked up randomly what is the probability that it is neither red nor blue": [
+      "PY24Q55",
+      "AP112089"
+    ],
+    "a reduction of 20 in the price of rice enables a customer to purchase 4kg more for rs 120 then find original price of rice per kg": [
+      "PY24Q56",
+      "AP112090"
+    ],
+    "the time required for a sum of money to become 31 times of itself at 15 simple interest per annum is": [
+      "PY24Q57",
+      "AP112091"
+    ],
+    "a trader mixes 20 kg of rice at rs 15 per kg with 25 kg of rice at rs 20 per kg and sells the mixture at rs 24 per kg then find his profit loss percent": [
+      "PY24Q58",
+      "AP112092"
+    ],
+    "answer the following using pie chart and the total chocolates are 350 what is the difference between the person receiving highest and lowest number of chocolates": [
+      "PY24Q59",
+      "AP112093"
+    ],
+    "answer the following using pie chart and the total chocolates are 350 what is the average number of chocolates received by ravi praful and srujay": [
+      "PY24Q60",
+      "AP112094"
+    ],
+    "in the following question choose the word which is the exact opposite of the given": [
+      "AT31E04",
+      "AT34E04",
+      "AT33E04"
+    ],
+    "find the correctly spelt word": [
+      "AT31E11",
+      "AT34E11",
+      "AT33E11"
+    ],
+    "arrange the following words in lexicographical dictionary order from highest to": [
+      "AT32E32",
+      "AT32E33"
+    ],
+    "in the question below each passage consists of six sentences the first s1 and sixth": [
+      "AT34E01",
+      "AT33E01"
+    ],
+    "to burn the midnight oil": [
+      "AT34E02",
+      "AT33E02"
+    ],
+    "hit the nail on the head": [
+      "AT34E03",
+      "AT33E03"
+    ],
+    "she said i have completed my assignment on time": [
+      "AT34E05",
+      "AT33E05"
+    ],
+    "the teacher told the students that the earth revolves around the sun": [
+      "AT34E06",
+      "AT33E06"
+    ],
+    "even though she was unwell": [
+      "AT34E07",
+      "AT33E07"
+    ],
+    "the moment the fire alarm rang": [
+      "AT34E08",
+      "AT33E08"
+    ],
+    "if we don t leave now": [
+      "AT34E09",
+      "AT33E09"
+    ],
+    "in the following question choose the word which best expresses the meaning of the": [
+      "AT34E10",
+      "AT33E10"
+    ],
+    "the manager s decision to fire the employee was seen as a": [
+      "AT34E12",
+      "AT33E12"
+    ],
+    "despite his repeated failures the entrepreneur remained": [
+      "AT34E13",
+      "AT33E13"
+    ],
+    "choose the pair that best expresses the same relationship as florist": [
+      "AT34E14",
+      "AT33E14"
+    ],
+    "choose the pair that best expresses the same relationship as sentinel watch": [
+      "AT34E15",
+      "AT33E15"
+    ],
+    "on a certain principal ci and si at a certain rate of interest for 2 years is 16560": [
+      "AT34Q16",
+      "AT33Q16"
+    ],
+    "x y z 850 if x is reduced by 100 y by 25 and z by 50 then": [
+      "AT34Q17",
+      "AT33Q17"
+    ],
+    "find the value of log 87600 log 23100 8": [
+      "AT34Q18",
+      "AT33Q18"
+    ],
+    "average monthly expenditure for january june is 3200 he spends 3000 july": [
+      "AT34Q19",
+      "AT33Q19"
+    ],
+    "ram and shyam are 10 km apart they both see a hot air balloon making angles of": [
+      "AT34Q20",
+      "AT33Q20"
+    ],
+    "a manufacturer makes 1500 articles at the cost of 120 paisa per article he fixes the": [
+      "AT34Q21",
+      "AT33Q21"
+    ],
+    "find the missing number in the table": [
+      "AT34Q22",
+      "AT33Q22"
+    ],
+    "in a box there are 3 red marbles 3 blue marbles and 7 green marbles if 2 marbles": [
+      "AT34Q23",
+      "AT33Q23"
+    ],
+    "45000 is deposited at compound interest for 4 years the rates are 6 1st year": [
+      "AT34Q24",
+      "AT33Q24"
+    ],
+    "a shopkeeper marks 30 above cost and allows a 15 discount he also uses a": [
+      "AT34Q25",
+      "AT33Q25"
+    ],
+    "ritu wants to make a trapezium such that ab is parallel to cd abc 90 and": [
+      "AT34Q26",
+      "AT33Q26"
+    ],
+    "if 100 fewer students had applied and 50 fewer were selected the ratio": [
+      "AT34Q27",
+      "AT33Q27"
+    ],
+    "find the smallest number between 2000 and 3000 that is exactly divisible by 21 24": [
+      "AT34Q28",
+      "AT33Q28"
+    ],
+    "based on the given pattern find the next term of the given series 5 6 16 57 244": [
+      "AT34Q29",
+      "AT33Q29"
+    ],
+    "there are 3 different types of rice weighing 435 493 and 551 kg respectively the": [
+      "AT34Q30",
+      "AT33Q30"
+    ],
+    "776 is divided among 300 students boys and girls each boy gets 2 40 and each": [
+      "AT34Q31",
+      "AT33Q31"
+    ],
+    "find": [
+      "AT34Q32",
+      "AT33Q32"
+    ],
+    "below is the export and import data of a company which year has the lowest": [
+      "AT34Q33",
+      "AT33Q33"
+    ],
+    "two oranges three bananas and four apples cost 15 three oranges two bananas": [
+      "AT34Q34",
+      "AT33Q34"
+    ],
+    "two equal glasses filled with mixtures of alcohol and water in the proportions of": [
+      "AT34Q35",
+      "AT33Q35"
+    ],
+    "if 2nd october is monday then which day of the week is 2nd november": [
+      "AT34L36",
+      "AT33L36"
+    ],
+    "three thieves m b and v each make one statement only one statement is true": [
+      "AT34L37",
+      "AT33L37"
+    ],
+    "a clock is correct on monday at 3 00 am but gains 2 minutes per hour what time": [
+      "AT34L38",
+      "AT33L38"
+    ],
+    "find the missing code": [
+      "AT34L39",
+      "AT33L39"
+    ],
+    "a introduces b she is the wife of the grandson of the father of my father what is": [
+      "AT34L40",
+      "AT33L40"
+    ],
+    "narmada bachao andolan medha patkar bhudan andolan": [
+      "AT34L41",
+      "AT33L41"
+    ],
+    "find the correct number that will complete the series 14 26 36 44 50": [
+      "AT34L42",
+      "AT33L42"
+    ],
+    "statement company has made it compulsory to mark online attendance using": [
+      "AT34L43",
+      "AT33L43"
+    ],
+    "earthquake happened in the ocean due to the earthquake tsunami waves": [
+      "AT34L44",
+      "AT33L44"
+    ],
+    "statements some m are l all h are w some w are m": [
+      "AT34L45",
+      "AT33L45"
+    ],
+    "how is mrs mohan related to sumit": [
+      "AT34L46",
+      "AT33L46"
+    ],
+    "what is the surname of sohan": [
+      "AT34L47",
+      "AT33L47"
+    ],
+    "raj travelled from a point x straight to y at a distance of 80 m he turned right": [
+      "AT34L48",
+      "AT33L48"
+    ],
+    "if they are arranged in descending order of their ages who will be in the third": [
+      "AT34L49",
+      "AT33L49"
+    ],
+    "if they are arranged in ascending order of their height who will be in the fourth": [
+      "AT34L50",
+      "AT33L50"
+    ],
+    "if it is possible to make a meaningful word with the second the fifth and the eighth": [
+      "AT34L51",
+      "AT33L51"
+    ],
+    "which among the following regions represent the graduates or teachers but not": [
+      "AT34L52",
+      "AT33L52"
+    ],
+    "which among the following regions represent the graduate politicians but not the": [
+      "AT34L53",
+      "AT33L53"
+    ],
+    "if all sweet things are fluids and some fluids are coloured things then it implies": [
+      "AT34L54",
+      "AT33L54"
+    ],
+    "there are four trees lemon coconut mango and neem each at a different": [
+      "AT34L55",
+      "AT33L55"
+    ],
+    "find the missing letter number": [
+      "AT34L56",
+      "AT33L56"
+    ],
+    "select the combination of numbers so that letters arranged accordingly will form a": [
+      "AT34L57",
+      "AT33L57"
+    ],
+    "what was the day on 15th august 1947": [
+      "AT35E05",
+      "AT37Q01"
+    ],
+    "the sum of first n terms of an a p is sn n2 4n find the 10th term": [
+      "AT36Q01",
+      "AT36Q09"
+    ],
+    "if tan cot 4 find tan2 cot2": [
+      "AT36Q02",
+      "AT36Q32"
+    ]
+  },
+  "mock_sizes": {
+    "1": 60,
+    "2": 60,
+    "3": 60,
+    "4": 60,
+    "5": 60,
+    "6": 60,
+    "7": 60,
+    "8": 60,
+    "9": 60,
+    "10": 60,
+    "11": 60,
+    "12": 60,
+    "13": 60,
+    "14": 60,
+    "15": 60,
+    "16": 60,
+    "17": 60,
+    "18": 60,
+    "19": 60,
+    "20": 60,
+    "21": 60,
+    "22": 58,
+    "23": 55,
+    "24": 56,
+    "25": 60,
+    "26": 60,
+    "27": 31,
+    "28": 18,
+    "29": 15,
+    "30": 55,
+    "31": 53,
+    "32": 44,
+    "33": 55,
+    "34": 55,
+    "35": 3,
+    "36": 32,
+    "37": 6
+  }
+}

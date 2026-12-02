@@ -5,23 +5,95 @@
 const BANK = window.SNAP_BANK || [];
 const MOCKS = window.SNAP_MOCKS || {};
 const DOCS = window.SNAP_DOCS || {};
+const META = window.SNAP_META || {};
+const META_COUNTS = META.counts || {};
+const MOCK_META = META.mocks || {};
 const BY_ID = new Map(BANK.map(q => [q.id, q]));
 const SECTION_LABEL = {
   Quant:'Quantitative Aptitude', LR:'Logical Reasoning',
   English:'General English', Ethics:'Ethics & Values'
 };
-const EXAM = new Date('2026-12-13T09:00:00');
+const ATTEMPT_DATES = [
+  {label:'Test 1', date:new Date('2026-12-13T09:00:00')},
+  {label:'Test 2', date:new Date('2026-12-19T09:00:00')},
+  {label:'Test 3', date:new Date('2026-12-26T09:00:00')}
+];
 const PKEY = 'snapPortal.v1';
+const QKEY = 'snapPortal.activeQuiz.v1';
+const SCHEMA_VERSION = 2;
 
-/* ---------------- progress ---------------- */
+const MOCK_GROUP_INFO = [
+  {key:'verified-pyq', title:'Verified PYQ sets — Apti4All', desc:'Real previous-year questions imported from the named Apti4All archive. The 2023 sets are memory-based. These follow the older three-section pattern — use them for practice, not as 2026 simulations.'},
+  {key:'pdf', title:'Third-party PDF mocks', desc:'Papers transcribed from third-party PDFs. Unverified, and not official SIU papers. The SIBM Pune set is a mock, not a PYQ.'},
+  {key:'attached', title:'Attached PDF sets (30–37)', desc:'Eight PDFs added on 30 Nov 2026. These are third-party or memory-based; questions without printed options are paper-only and excluded from timed sets.'}
+];
+const ORIGIN_INFO = {
+  'pyq-apti4all':{label:'PYQ', cls:'pyq'},
+  'pdf-cracku':{label:'PDF PYQ', cls:'pdf'},
+  'pdf-attached':{label:'PDF', cls:'pdf'},
+  'third-party-mock':{label:'MOCK', cls:'mock'}
+};
+
+function obj(o){ return (o && typeof o==='object' && !Array.isArray(o)) ? o : {}; }
+function hashString(s){
+  let h=0; for(let i=0;i<s.length;i++){ h=((h<<5)-h)+s.charCodeAt(i); h|=0; }
+  return Math.abs(h).toString(36);
+}
+function normalizeAttempt(a, index){
+  if(!a || typeof a!=='object' || Array.isArray(a)) return null;
+  const out=Object.assign({}, a);
+  if(!out.id) out.id='legacy-'+index+'-'+hashString(JSON.stringify([out.label,out.date,out.score,out.total]));
+  if(!out.kind) out.kind=/^Mock\s+\d+/.test(out.label||'')?'mock':'practice';
+  if(!Array.isArray(out.rows)) out.rows=[];
+  if(!out.at && out.date) out.at=out.date;
+  out.legacy = out.legacy===true || out.rows.length===0;
+  return out;
+}
+function normalizeProgress(raw){
+  const p=Object.assign({schemaVersion:SCHEMA_VERSION, seen:{}, answers:{}, flagged:{}, attempts:[], resolved:{}, dailyHistory:{}, theme:undefined, lastExport:null}, raw||{});
+  p.seen=obj(p.seen); p.answers=obj(p.answers); p.flagged=obj(p.flagged);
+  p.resolved=obj(p.resolved); p.dailyHistory=obj(p.dailyHistory);
+  p.attempts=(Array.isArray(p.attempts)?p.attempts:[]).map(normalizeAttempt).filter(Boolean);
+  p.schemaVersion=SCHEMA_VERSION;
+  return p;
+}
 function loadProgress(){
   try { return JSON.parse(localStorage.getItem(PKEY)) || {}; } catch(e){ return {}; }
 }
-let prog = Object.assign({seen:{}, answers:{}, flagged:{}, attempts:[]}, loadProgress());
+const initialProgress = loadProgress();
+let prog = normalizeProgress(initialProgress);
+if(initialProgress.schemaVersion!==SCHEMA_VERSION){
+  try{ localStorage.setItem(PKEY, JSON.stringify(prog)); }catch(e){}
+}
+let quiz = null, lastResult = null, timerHandle = null, pendingResultId = null;
 function saveProgress(){ try{ localStorage.setItem(PKEY, JSON.stringify(prog)); }catch(e){} }
 
+/* ---------------- active quiz persistence ---------------- */
+function loadActiveQuiz(){
+  try{
+    const saved=JSON.parse(localStorage.getItem(QKEY));
+    if(!saved || !Array.isArray(saved.ids) || !saved.ids.length) return null;
+    if(!Number.isFinite(Number(saved.endAt))) return null;
+    saved.answers=obj(saved.answers);
+    saved.flagged=obj(saved.flagged);
+    saved.ids=saved.ids.filter(id=>BY_ID.has(id));
+    if(!saved.ids.length) return null;
+    saved.index=Math.min(Math.max(0,Number(saved.index)||0),saved.ids.length-1);
+    saved.endAt=Number(saved.endAt);
+    saved.started=Number(saved.started)||Date.now();
+    saved.minutes=Number(saved.minutes)||Math.max(1,Math.round((saved.endAt-saved.started)/60000));
+    return saved;
+  }catch(e){ return null; }
+}
+function saveActiveQuiz(){
+  try{
+    if(quiz) localStorage.setItem(QKEY, JSON.stringify(quiz));
+    else localStorage.removeItem(QKEY);
+  }catch(e){}
+}
+function clearActiveQuiz(){ try{ localStorage.removeItem(QKEY); }catch(e){} }
+
 /* ---------------- progress backup ---------------- */
-const BACKUP_VERSION = 1;
 function updateProgressNote(){
   const el=document.getElementById('progressNote'); if(!el) return;
   const n=(prog.attempts||[]).length;
@@ -31,7 +103,7 @@ function updateProgressNote(){
 function exportProgress(){
   prog.lastExport = new Date().toISOString();
   saveProgress(); updateProgressNote();
-  const payload={app:'SNAP 2026 Exam Portal',key:PKEY,version:BACKUP_VERSION,exportedAt:prog.lastExport,progress:prog};
+  const payload={app:'SNAP 2026 Exam Portal',key:PKEY,version:SCHEMA_VERSION,schemaVersion:SCHEMA_VERSION,exportedAt:prog.lastExport,builtAt:META.builtAt||null,progress:prog};
   const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
   const url=URL.createObjectURL(blob);
   const a=document.createElement('a');
@@ -40,8 +112,10 @@ function exportProgress(){
   setTimeout(()=>URL.revokeObjectURL(url),1000);
   toast('Progress exported — keep the JSON inside Exam_Portal/progress/.');
 }
-function obj(o){ return (o && typeof o==='object' && !Array.isArray(o)) ? o : {}; }
-function attemptKey(a){ return JSON.stringify([a&&a.label,a&&a.date,a&&a.score,a&&a.total]); }
+function attemptKey(a){
+  if(a && a.id) return 'id:'+a.id;
+  return JSON.stringify([a&&a.label,a&&a.date,a&&a.score,a&&a.total]);
+}
 function importProgress(data){
   const p = data && data.progress ? data.progress : data;
   if(!p || typeof p!=='object' || Array.isArray(p)) throw new Error('That file does not contain portal progress.');
@@ -49,16 +123,21 @@ function importProgress(data){
   prog.seen    = Object.assign({}, obj(incoming.seen), obj(prog.seen));
   prog.answers = Object.assign({}, obj(incoming.answers), obj(prog.answers));
   prog.flagged = Object.assign({}, obj(incoming.flagged), obj(prog.flagged));
+  prog.resolved = Object.assign({}, obj(incoming.resolved), obj(prog.resolved));
+  prog.dailyHistory = Object.assign({}, obj(incoming.dailyHistory), obj(prog.dailyHistory));
   const existing=(prog.attempts||[]).filter(a=>a && typeof a==='object');
   const keys=new Set(existing.map(attemptKey));
   let added=0;
-  (Array.isArray(incoming.attempts)?incoming.attempts:[]).forEach(a=>{
+  (Array.isArray(incoming.attempts)?incoming.attempts:[]).forEach((a,i)=>{
     if(!a || typeof a!=='object') return;
-    const k=attemptKey(a);
-    if(!keys.has(k)){ keys.add(k); existing.push(a); added++; }
+    const normalized=normalizeAttempt(a,i);
+    if(!normalized) return;
+    const k=attemptKey(normalized);
+    if(!keys.has(k)){ keys.add(k); existing.push(normalized); added++; }
   });
   prog.attempts=existing;
-  saveProgress(); applyTheme(); updateProgressNote(); route();
+  prog.schemaVersion=SCHEMA_VERSION;
+  saveProgress(); applyTheme(); updateProgressNote(); updateHistoryNav(); updateMistakeNav(); route();
   toast(`Imported ${added} new attempt${added===1?'':'s'}; existing progress kept.`);
 }
 function applyTheme(){
@@ -73,12 +152,184 @@ function toast(msg){
   clearTimeout(toast._t); toast._t=setTimeout(()=>el.classList.remove('show'),2200);
 }
 
+/* ---------------- metadata helpers ---------------- */
+function count(key, fallback){
+  const v=META_COUNTS[key];
+  return Number.isFinite(v) ? v : fallback;
+}
+function practicePool(){
+  return BANK.filter(q=>q && q.quiz_ready!==false && !q.duplicate_of);
+}
+function originBadge(q){
+  if(!q || q.origin==='original' || !q.origin) return '';
+  const info=ORIGIN_INFO[q.origin];
+  if(!info) return '';
+  return `<span class="badge ${info.cls}">${info.label}</span>`;
+}
+function mockMeta(n){
+  const key=String(n);
+  const ids=MOCKS[key]||[];
+  const fallback={
+    title:'Mock '+n, group:'original', badge:'ORIGINAL', pattern:'SNAP 2026 · 4 sections',
+    year:2026, source:'Original', note:'', questions:ids.length,
+    minutes:Math.min(60,Math.max(3,ids.length||60)),
+    isFull:ids.length>=60, archived:false, docBase:`06_Mock_Tests/Mock_${String(n).padStart(2,'0')}/`
+  };
+  return Object.assign(fallback, MOCK_META[key]||{}, {questions:ids.length, minutes:(MOCK_META[key]&&MOCK_META[key].minutes)||fallback.minutes});
+}
+function mockMinutes(n){ return mockMeta(n).minutes; }
+function mockDoc(n, name){ return mockMeta(n).docBase+name; }
+function activeMockIds(){ return Object.keys(MOCKS).filter(n=>!mockMeta(n).archived && mockMeta(n).group!=='original'); }
+let _archivedMockIds=null;
+function archivedMockIds(){
+  if(_archivedMockIds) return _archivedMockIds;
+  const set=new Set();
+  Object.keys(MOCKS).forEach(n=>{
+    if(mockMeta(n).archived || mockMeta(n).group==='original') (MOCKS[n]||[]).forEach(id=>set.add(id));
+  });
+  _archivedMockIds=set;
+  return set;
+}
+function dailyPool(){
+  const archived=archivedMockIds();
+  return practicePool().filter(q=>!archived.has(q.id));
+}
+
+/* ---------------- daily drill and mistake notebook ---------------- */
+const DAILY_QUOTAS={English:3, LR:3, Quant:3, Ethics:1};
+function localDateKey(d){
+  d=d||new Date();
+  return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+}
+function seedNumber(str){
+  let h=2166136261;
+  for(let i=0;i<str.length;i++){ h^=str.charCodeAt(i); h=Math.imul(h,16777619); }
+  return h>>>0;
+}
+function mulberry32(a){
+  return function(){
+    a|=0; a=(a+0x6D2B79F5)|0;
+    let t=Math.imul(a^(a>>>15),1|a);
+    t=(t+Math.imul(t^(t>>>7),61|t))^t;
+    return ((t^(t>>>14))>>>0)/4294967296;
+  };
+}
+function seededShuffle(arr, seed){
+  const out=arr.slice(); const rnd=mulberry32(seedNumber(seed));
+  for(let i=out.length-1;i>0;i--){ const j=Math.floor(rnd()*(i+1)); [out[i],out[j]]=[out[j],out[i]]; }
+  return out;
+}
+function dailyPlanIds(){
+  const key=localDateKey();
+  const pool=dailyPool();
+  const used=new Set(), ids=[];
+  Object.keys(DAILY_QUOTAS).forEach(section=>{
+    const picks=seededShuffle(pool.filter(q=>q.section===section && !used.has(q.id)), key+'|'+section).slice(0,DAILY_QUOTAS[section]);
+    picks.forEach(q=>{ used.add(q.id); ids.push(q.id); });
+  });
+  if(ids.length<10){
+    const rest=seededShuffle(pool.filter(q=>!used.has(q.id)), key+'|fill');
+    rest.slice(0,10-ids.length).forEach(q=>{ used.add(q.id); ids.push(q.id); });
+  }
+  return ids.slice(0,10);
+}
+function dailyStreak(){
+  const hist=prog.dailyHistory||{};
+  const d=new Date();
+  if(!hist[localDateKey(d)]) d.setDate(d.getDate()-1);
+  let n=0;
+  while(hist[localDateKey(d)]){ n++; d.setDate(d.getDate()-1); }
+  return n;
+}
+function dailyStatus(){
+  const key=localDateKey();
+  const record=(prog.dailyHistory||{})[key]||null;
+  return {key, ids:dailyPlanIds(), record, done:!!record, streak:dailyStreak()};
+}
+function startDailyDrill(force){
+  const ds=dailyStatus();
+  if(!force && ds.record && ds.record.attemptId && (prog.attempts||[]).some(a=>a.id===ds.record.attemptId)){
+    navigate('#/result/'+encodeURIComponent(ds.record.attemptId));
+    return;
+  }
+  if(!ds.ids.length) return toast('No daily drill questions are available.');
+  startQuiz(ds.ids, 'Daily drill · '+ds.key, Math.max(5,ds.ids.length), 'daily');
+}
+function mistakeEntries(){
+  const map=new Map();
+  (prog.attempts||[]).forEach(a=>{
+    const flagged=new Set(Array.isArray(a.flagged)?a.flagged:[]);
+    (a.rows||[]).forEach(row=>{
+      const q=BY_ID.get(row.id); if(!q) return;
+      const blank=row.a===undefined;
+      const wrong=!blank && !row.ok;
+      const isFlagged=flagged.has(row.id);
+      if(!blank && !wrong && !isFlagged) return;
+      const at=a.finishedAt||a.at||a.date||0;
+      let e=map.get(row.id);
+      if(!e){
+        e={id:row.id,q,count:0,wrong:0,blank:0,flagged:0,lastAt:at,lastLabel:a.label,lastAttemptId:a.id};
+        map.set(row.id,e);
+      }
+      e.count++;
+      if(wrong)e.wrong++;
+      if(blank)e.blank++;
+      if(isFlagged)e.flagged++;
+      const t=timeValue(at), prev=timeValue(e.lastAt);
+      if(t>=prev){ e.lastAt=at; e.lastLabel=a.label; e.lastAttemptId=a.id; }
+    });
+  });
+  const resolved=obj(prog.resolved);
+  return [...map.values()].map(e=>{
+    const resolvedAt=resolved[e.id]||null;
+    const isResolved=!!resolvedAt && timeValue(resolvedAt)>=timeValue(e.lastAt);
+    return Object.assign({},e,{resolvedAt,isResolved});
+  }).sort((a,b)=>timeValue(b.lastAt)-timeValue(a.lastAt));
+}
+function unresolvedMistakes(){ return mistakeEntries().filter(e=>!e.isResolved); }
+function updateMistakeNav(){
+  const el=document.getElementById('nav-mistakes');
+  if(el) el.textContent=String(unresolvedMistakes().length);
+}
+function aggregateAttemptStats(){
+  const sectionAgg={}, topicAgg={};
+  (prog.attempts||[]).forEach(a=>{
+    (a.rows||[]).forEach(row=>{
+      const q=BY_ID.get(row.id); if(!q) return;
+      const sec=q.section||'Unknown';
+      sectionAgg[sec]=sectionAgg[sec]||{correct:0,wrong:0,blank:0,total:0};
+      topicAgg[q.topic]=topicAgg[q.topic]||{correct:0,wrong:0,blank:0,total:0};
+      [sectionAgg[sec],topicAgg[q.topic]].forEach(agg=>{
+        agg.total++;
+        if(row.a===undefined) agg.blank++;
+        else if(row.ok) agg.correct++;
+        else agg.wrong++;
+      });
+    });
+  });
+  return {sectionAgg,topicAgg};
+}
+function weakTopicsFrom(topicAgg, limit, minAnswered){
+  limit=limit||8; minAnswered=minAnswered||4;
+  return Object.entries(topicAgg)
+    .filter(([topic,agg])=>(agg.correct+agg.wrong)>=minAnswered)
+    .map(([topic,agg])=>({
+      topic,total:agg.total,answered:agg.correct+agg.wrong,
+      accuracy:Math.round(agg.correct/Math.max(1,agg.correct+agg.wrong)*100)
+    }))
+    .sort((a,b)=>a.accuracy-b.accuracy)
+    .slice(0,limit);
+}
+
 /* ---------------- utils ---------------- */
 function esc(s){ return String(s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 function daysLeft(){
-  const d = Math.ceil((EXAM - new Date())/86400000);
-  if (d > 0) return d + ' days to Test 1';
-  if (d >= -13) return 'Exam window in progress';
+  const now=new Date();
+  const next=ATTEMPT_DATES.find(a=>a.date>now);
+  if(next){
+    const d=Math.max(0,Math.ceil((next.date-now)/86400000));
+    return d===0?`${next.label} today`:`${d} day${d===1?'':'s'} to ${next.label}`;
+  }
   return 'SNAP 2026 cycle complete';
 }
 function fmtTime(sec){
@@ -89,6 +340,16 @@ function badge(diff){ return `<span class="badge ${(diff||'').toLowerCase()}">${
 function sectionPath(p){
   const parts=p.split('/');
   return parts.slice(0,-1).join('/') || '(root)';
+}
+function timeValue(v){
+  if(typeof v==='number' && Number.isFinite(v)) return v;
+  const t=Date.parse(v);
+  return Number.isFinite(t)?t:0;
+}
+function formatWhen(at){
+  if(!at) return '—';
+  const d=new Date(at);
+  return isNaN(d.getTime())?String(at):d.toLocaleDateString('en-IN');
 }
 
 /* ---------------- markdown (lightweight, offline) ---------------- */
@@ -202,24 +463,33 @@ function currentRoute(){
   return decodeURI(h.replace(/^#\/?/,''));
 }
 function route(){
-  stopTimer();
   const raw = location.hash || '#/';
   const r = raw.replace(/^#/, '');
   const nav = r.split('/')[1] || '';
-  document.querySelectorAll('.nav-item').forEach(b=>b.classList.toggle('active', b.dataset.route==='#/'+nav || (nav===''&&b.dataset.route==='#/')));
+  document.querySelectorAll('.nav-item').forEach(b=>{
+    const match=b.dataset.route==='#/'+nav || (nav===''&&b.dataset.route==='#/') ||
+      (nav==='result'&&b.dataset.route==='#/history');
+    b.classList.toggle('active',match);
+    if(match) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current');
+  });
+  updateActiveBar();
   if(r==='/'||r==='') return renderDashboard();
   if(r.startsWith('/material')) return renderMaterial(r.startsWith('/material/')?decodeURIComponent(r.slice(10)):'');
   if(r.startsWith('/mocks')) return renderMocks();
   if(r.startsWith('/mock/')) return renderMockDetail(r.split('/')[2]);
   if(r.startsWith('/practice')) return renderPractice();
+  if(r.startsWith('/history')) return renderHistory();
+  if(r.startsWith('/mistakes')) return renderMistakes();
   if(r.startsWith('/pyq')) return renderPYQ();
   if(r.startsWith('/revision')) return renderRevision();
   if(r.startsWith('/planner')) return renderPlanner();
   if(r.startsWith('/resources')) return renderResources();
   if(r.startsWith('/doc/')) return renderDoc(decodeURIComponent(r.slice(5)));
+  if(r.startsWith('/question/')) return renderQuestion(decodeURIComponent(r.slice(10)));
   if(r.startsWith('/search/')) return renderSearch(decodeURIComponent(r.slice(8)));
   if(r.startsWith('/quiz')) return renderQuiz();
-  if(r.startsWith('/result')) return renderResult();
+  if(r.startsWith('/result/')) return renderResult(decodeURIComponent(r.slice(8)));
+  if(r.startsWith('/result')) return renderResult('');
   renderDashboard();
 }
 window.addEventListener('hashchange', route);
@@ -227,41 +497,88 @@ window.addEventListener('hashchange', route);
 /* ---------------- views ---------------- */
 function renderDashboard(){
   const attempts = prog.attempts||[];
-  const seenCount = Object.keys(prog.seen||{}).length;
+  const answeredCount = Object.keys(prog.answers||{}).filter(id=>{
+    const q=BY_ID.get(id); return q && q.quiz_ready!==false && !q.duplicate_of;
+  }).length;
   const last = attempts[attempts.length-1];
+  const mockCount = count('activeMocks', activeMockIds().length);
+  const quizReady = count('quizReady', BANK.length);
+  const uniquePractice = count('uniquePractice', practicePool().length);
+  const topicNotes = count('topicNotes', 49);
+  const verifiedPyq = count('verifiedPyq', 0);
+  const paperOnly = count('paperOnly', 0);
+  const duplicateCopies = count('duplicateCopies', 0);
+  const answeredPct = Math.min(100, Math.round(answeredCount/Math.max(1,uniquePractice)*100));
+  const remaining = quiz ? Math.max(0,Math.round((quiz.endAt-Date.now())/1000)) : 0;
+  const daily = dailyStatus();
+  const dailyAttempt = daily.record ? (prog.attempts||[]).find(a=>a.id===daily.record.attemptId) : null;
+  const unresolved = unresolvedMistakes();
+  const weak = weakTopicsFrom(aggregateAttemptStats().topicAgg,1,4)[0]||null;
   view.innerHTML = `
     <div class="hero">
       <div class="eyebrow">Your offline command centre</div>
       <h1>SNAP 2026 Exam Portal</h1>
-      <p>Everything you built in this workspace, in one place: 20 full mocks, 650 original practice questions, provenance-aware PYQs, revision notes and a realistic 14-day plan.</p>
+      <p>Everything in one place: ${mockCount} timed sets, ${uniquePractice.toLocaleString()} unique practice questions, ${verifiedPyq} verified third-party PYQs, ${topicNotes} topic notes and a realistic 14-day plan.</p>
       <div class="chips"><span class="chip">📅 ${daysLeft()}</span><span class="chip">60 Q · 60 marks · 60 min</span><span class="chip">4 sections incl. Ethics</span></div>
     </div>
+    ${quiz?`<div class="alert"><b>Test in progress:</b> ${esc(quiz.label)} — ${fmtTime(remaining)} left. <a href="#/quiz">Resume attempt →</a></div>`:''}
     <div class="alert"><b>Heads up:</b> SNAP 2026 officially includes a fourth section — <b>Ethics, Morality and Values (10 questions)</b>. Older three-section material is out of date. <a href="#/doc/00_Exam_Overview/SNAP_Exam_Pattern.md">Read the official pattern →</a></div>
     <div class="grid cols-4" style="margin-bottom:22px">
-      <div class="stat"><b>20</b><span>Full-length mocks</span></div>
-      <div class="stat"><b>${BANK.length.toLocaleString()}</b><span>Original questions</span></div>
-      <div class="stat"><b>59</b><span>Detailed topic notes</span></div>
-      <div class="stat"><b>${attempts.length}</b><span>Quizzes taken by you</span></div>
+      <div class="stat"><b>${mockCount}</b><span>Timed sets</span></div>
+      <div class="stat"><b>${quizReady.toLocaleString()}</b><span>Quiz-ready questions</span></div>
+      <div class="stat"><b>${topicNotes}</b><span>Detailed topic notes</span></div>
+      <div class="stat"><b>${attempts.length}</b><span>Attempts by you</span></div>
+    </div>
+    <h2>Today's focus</h2>
+    <div class="grid cols-3" style="margin-bottom:8px">
+      <div class="card focus-card">
+        <span class="card-icon">🎯</span>
+        <h3>Daily drill</h3>
+        <p>${daily.done?`Completed today — <b>${Number(daily.record.score||0).toFixed(2)} / ${daily.record.total}</b>.`:`10 mixed questions · ~10 min · ${daily.streak?daily.streak+' day streak':'build a streak'}.`}</p>
+        <div class="btn-row">${dailyAttempt?`<a class="btn small secondary" href="#/result/${encodeURIComponent(dailyAttempt.id)}">Review today</a><button class="btn small ghost" id="retakeDaily">Retake</button>`:'<button class="btn small" id="startDaily">Start daily drill</button>'}</div>
+      </div>
+      <div class="card focus-card">
+        <span class="card-icon">🧩</span>
+        <h3>${weak?esc(weak.topic):'Calibrate with a mock'}</h3>
+        <p>${weak?`${weak.accuracy}% accuracy across ${weak.answered} answered questions.`:'No weak-topic data yet. Take a mock or a 20-question set.'}</p>
+        <div class="btn-row">${weak?'<button class="btn small secondary" id="focusPractice">Practice this topic</button>':''}<a class="btn small ghost" href="#/history">Progress</a></div>
+      </div>
+      <div class="card focus-card">
+        <span class="card-icon">🩹</span>
+        <h3>Mistake notebook</h3>
+        <p>${unresolved.length?`${unresolved.length} unresolved question${unresolved.length===1?'':'s'} from your attempts.`:'No unresolved mistakes. Nice work.'}</p>
+        <div class="btn-row"><a class="btn small secondary" href="#/mistakes">Open notebook →</a></div>
+      </div>
     </div>
     <h2>Jump in</h2>
     <div class="grid cols-3">
       ${card('📖','Study Material','Browse every study note by subject folder — Quant, LR, English, Ethics and more.','#/material','Browse notes')}
-      ${card('📝','Mock Tests','20 full 60-question papers with keys, solutions and analysis.','#/mocks','Open mocks')}
-      ${card('🧠','Practice Bank','Browse 650 practice questions by section, topic and difficulty, or start a timed set.','#/practice','Browse questions')}
-      ${card('🗂️','Previous Year Qs','Provenance-first PYQ framework. No fabricated papers — see the honest status.','#/pyq','Inspect PYQs')}
+      ${card('📝','Mock Tests',`${mockCount} timed PYQ/PDF sets. The 20 original mock papers are archived because they do not match the current exam difficulty.`,'#/mocks','Open mocks')}
+      ${card('🧠','Practice Bank',`${uniquePractice.toLocaleString()} unique practice questions with filters and timed sets.`,'#/practice','Browse questions')}
+      ${card('🗂️','Previous Year Qs',`${verifiedPyq} verified third-party PYQs, labelled by source and confidence. No fabricated official papers.`,'#/pyq','Inspect PYQs')}
       ${card('⚡','Revision','Formula sheets, vocabulary and 15-minute daily revision plans.','#/revision','Revise now')}
       ${card('📅','Study Planner','14-day roadmap to Test 1, three-attempt calendar and trackers.','#/planner','Open planner')}
       ${card('📚','Resources','Official sources, books, free resources and the full citation log.','#/resources','View resources')}
     </div>
     <h2>Your progress</h2>
     <div class="grid cols-2">
-      <div class="card"><h3>Questions covered</h3><p>${seenCount} of ${BANK.length} questions seen in this browser.</p>
-        <div style="background:var(--bg);border-radius:20px;height:8px;overflow:hidden"><div style="height:100%;width:${Math.min(100,Math.round(seenCount/Math.max(1,BANK.length)*100))}%;background:var(--brand)"></div></div>
+      <div class="card"><h3>Questions answered</h3><p>${answeredCount} of ${uniquePractice.toLocaleString()} unique practice questions answered in this browser.</p>
+        <div class="progress-track"><div class="progress-fill" style="width:${answeredPct}%"></div></div>
+        ${paperOnly||duplicateCopies?`<p class="small-copy">${paperOnly} paper-only and ${duplicateCopies} duplicate copies are excluded from practice to keep sets clean.</p>`:''}
+        <div class="btn-row"><a class="btn small secondary" href="#/history">View progress →</a></div>
       </div>
-      <div class="card"><h3>Last attempt</h3><p>${last? `${esc(last.label)} — ${esc(last.score)} / ${esc(last.total)} on ${esc(last.date)}`:'No quiz attempt recorded yet. Start with Mock 01 or a 20-question practice set.'}</p>
-        <div class="btn-row"><button class="btn small" data-go="#/mocks">Take a mock</button><button class="btn small ghost" data-go="#/practice">Quick practice</button></div>
+      <div class="card"><h3>Last attempt</h3><p>${last? `${esc(last.label)} — ${esc(last.score)} / ${esc(last.total)} on ${esc(last.date)}`:'No attempt recorded yet. Start with Mock 01 or a 20-question practice set.'}</p>
+        <div class="btn-row">${last?`<a class="btn small secondary" href="#/result/${encodeURIComponent(last.id)}">Review last attempt</a>`:''}<button class="btn small" data-go="#/mocks">Take a mock</button><button class="btn small ghost" data-go="#/practice">Quick practice</button></div>
       </div>
     </div>`;
+  const dailyBtn=document.getElementById('startDaily');
+  if(dailyBtn) dailyBtn.addEventListener('click',()=>startDailyDrill(false));
+  const retakeBtn=document.getElementById('retakeDaily');
+  if(retakeBtn) retakeBtn.addEventListener('click',()=>startDailyDrill(true));
+  const focusBtn=document.getElementById('focusPractice');
+  if(focusBtn && weak) focusBtn.addEventListener('click',()=>{
+    pf.section='All'; pf.topic=weak.topic; pf.q=''; shown=30; expanded.clear(); navigate('#/practice');
+  });
   bindGo();
 }
 function card(icon,title,text,href,cta){
@@ -357,131 +674,76 @@ function renderMaterial(prefix){
   });
 }
 
+function mockCard(n){
+  const meta=mockMeta(n);
+  const ids=MOCKS[String(n)]||[];
+  const done=(prog.attempts||[]).some(a=>a.label===`Mock ${n}`);
+  const badgeClass=(meta.badge||'PDF').toLowerCase();
+  const source=meta.sourceUrl
+    ? `<a class="btn small ghost" href="${esc(meta.sourceUrl)}" target="_blank" rel="noopener">Source ↗</a>`
+    : (meta.sourcePdf ? `<a class="btn small ghost" href="${esc(meta.sourcePdf)}" target="_blank" rel="noopener">Source PDF ↗</a>` : '');
+  return `<div class="card mock-card">
+    <div class="pyq-head"><h3>${meta.group==='original'?'Mock '+n:'Mock '+n+' — '+esc(meta.title)}</h3><span class="badge ${badgeClass}">${esc(meta.badge)}</span></div>
+    <p>${esc(meta.note||'')}${meta.note?' · ':''}${ids.length} quiz-ready question${ids.length===1?'':'s'} · ~${meta.minutes} min · ${esc(meta.pattern)}${done?' · <b>Attempted</b>':''}</p>
+    <div class="btn-row">
+      <button class="btn small" data-quiz="${n}">▶ Take timed quiz</button>
+      <a class="btn small ghost" href="#/doc/${encodeURIComponent(meta.docBase+'Question_Paper.md')}">Question paper</a>
+      <a class="btn small ghost" href="#/doc/${encodeURIComponent(meta.docBase+'Answer_Key.md')}">Answer key</a>
+      <a class="btn small ghost" href="#/doc/${encodeURIComponent(meta.docBase+'Detailed_Solutions.md')}">Solutions</a>
+      <a class="btn small ghost" href="#/doc/${encodeURIComponent(meta.docBase+'Performance_Analysis.md')}">Analysis sheet</a>
+      ${source}
+    </div>
+  </div>`;
+}
 function renderMocks(){
-  const APTI_MOCKS=[
-    {mock:25, title:'SNAP 2024 (60Q)', meta:'Verified PYQs · Apti4All · full paper', url:'https://www.apti4all.com/cat-mba/previous-year-papers/snap/snap-2024'},
-    {mock:26, title:'SNAP 2022 (60Q)', meta:'Verified PYQs · Apti4All · full paper', url:'https://www.apti4all.com/cat-mba/previous-year-papers/snap/snap-2022'},
-    {mock:27, title:'SNAP 2023 · 10 Dec Slot 1 (31Q)', meta:'Verified PYQs · Apti4All · memory based', url:'https://www.apti4all.com/cat-mba/previous-year-papers/snap/snap-2023-10th-dec-slot-1-memory-based'},
-    {mock:28, title:'SNAP 2023 · 10 Dec Slot 2 (18Q)', meta:'Verified PYQs · Apti4All · memory based', url:'https://www.apti4all.com/cat-mba/previous-year-papers/snap/snap-2023'},
-    {mock:29, title:'SNAP 2023 · 17 Dec (15Q)', meta:'Verified PYQs · Apti4All · memory based', url:'https://www.apti4all.com/cat-mba/previous-year-papers/snap/snap-2023'}
-  ];
-  const aptiCards=APTI_MOCKS.map(p=>{
-    const n=String(p.mock).padStart(2,'0');
-    const base=`06_Mock_Tests/Mock_${n}/`;
-    const done=(prog.attempts||[]).some(a=>a.label===`Mock ${p.mock}`);
-    return `<div class="card">
-    <div class="pyq-head"><h3>Mock ${p.mock} — ${esc(p.title)}</h3><span class="badge pyqs">PYQS</span></div>
-    <p>${esc(p.meta)} · ${(MOCKS[String(p.mock)]||[]).length} timed questions${done?' · <b>Attempted</b>':''}</p>
-    <div class="btn-row">
-      <button class="btn small" data-quiz="${p.mock}">▶ Take timed quiz</button>
-      <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Question_Paper.md')}">Question paper</a>
-      <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Answer_Key.md')}">Answer key</a>
-      <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Detailed_Solutions.md')}">Solutions</a>
-      <a class="btn small ghost" href="${p.url}" target="_blank" rel="noopener">Source ↗</a>
-    </div>
-  </div>`;}).join('');
-  const PYQ_PDFS=[
-    {mock:21, title:'SNAP 2022 paper', meta:'Cracku · older 3-section pattern · third-party, unverified', file:'snap-2022-question-paper-by-cracku.pdf'},
-    {mock:22, title:'SNAP 2023 paper', meta:'Cracku · older 3-section pattern · third-party, unverified', file:'snap-2023-question-paper-by-cracku.pdf'},
-    {mock:23, title:'SNAP 2024 paper', meta:'Cracku · older 3-section pattern · third-party, unverified', file:'snap-2024-question-paper-by-cracku.pdf'},
-    {mock:24, title:'SIBM Pune mock',  meta:'SIBM Pune · mock paper, not a PYQ · unverified', file:'snap-mock-test-by-sibm-pune.pdf'}
-  ];
-  const pyqCards=PYQ_PDFS.map(p=>{
-    const n=String(p.mock).padStart(2,'0');
-    const base=`06_Mock_Tests/Mock_${n}/`;
-    const done=(prog.attempts||[]).some(a=>a.label===`Mock ${p.mock}`);
-    return `<div class="card">
-    <div class="pyq-head"><h3>Mock ${p.mock} — ${esc(p.title)}</h3><span class="badge pyqs">PYQS</span></div>
-    <p>${esc(p.meta)} · ${(MOCKS[String(p.mock)]||[]).length} timed questions${done?' · <b>Attempted</b>':''}</p>
-    <div class="btn-row">
-      <button class="btn small" data-quiz="${p.mock}">▶ Take timed quiz</button>
-      <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Question_Paper.md')}">Question paper</a>
-      <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Answer_Key.md')}">Answer key</a>
-      <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Detailed_Solutions.md')}">Solutions</a>
-      <a class="btn small ghost" href="../06_Mock_Tests/PYQ_PDFs/${encodeURIComponent(p.file)}" target="_blank" rel="noopener">Source PDF ↗</a>
-    </div>
-  </div>`;}).join('');
-  const ATTACHED_PDFS=[
-    {mock:30, title:'SNAP 2020 paper', meta:'2020 · solutions PDF · third-party, unverified', file:'SNAP_2020_Solutions.pdf'},
-    {mock:31, title:'SNAP 2022 paper', meta:'2022 · solutions PDF · third-party, unverified', file:'SNAP_2022_Solutions.pdf'},
-    {mock:32, title:'SNAP 2023 paper', meta:'2023 · solutions PDF · third-party, unverified', file:'SNAP_2023_Solutions.pdf'},
-    {mock:33, title:'SNAP 2024 question paper', meta:'2024 · paper-only PDF · answers from solutions PDF', file:'SNAP_2024_Question_Paper.pdf'},
-    {mock:34, title:'SNAP 2024 paper + solutions', meta:'2024 · solutions PDF · third-party, unverified', file:'SNAP_2024_Solutions.pdf'},
-    {mock:35, title:'SNAP 2025 memory-based questions', meta:'2025 · recalled questions · no options on some items', file:'SNAP_2025_Memory_based_Questions_with_Solutions.pdf'},
-    {mock:36, title:'SNAP 2025 Test 1 Slot 1', meta:'2025 · solutions PDF · third-party, unverified', file:'SNAP_2025_Slot1_Question_Paper_Solutions.pdf'},
-    {mock:37, title:'SNAP 2025 Test 2 (memory-based)', meta:'2025 · recalled questions · short set', file:'SNAP_2025_Test2_Memory_based_Solutions.pdf'}
-  ];
-  const attachedCards=ATTACHED_PDFS.map(p=>{
-    const n=String(p.mock).padStart(2,'0');
-    const base=`06_Mock_Tests/Mock_${n}/`;
-    const done=(prog.attempts||[]).some(a=>a.label===`Mock ${p.mock}`);
-    return `<div class="card">
-    <div class="pyq-head"><h3>Mock ${p.mock} — ${esc(p.title)}</h3><span class="badge pyqs">PYQS</span></div>
-    <p>${esc(p.meta)} · ${(MOCKS[String(p.mock)]||[]).length} timed questions${done?' · <b>Attempted</b>':''}</p>
-    <div class="btn-row">
-      <button class="btn small" data-quiz="${p.mock}">▶ Take timed quiz</button>
-      <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Question_Paper.md')}">Question paper</a>
-      <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Answer_Key.md')}">Answer key</a>
-      <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Detailed_Solutions.md')}">Solutions</a>
-      <a class="btn small ghost" href="../../SNAP_Attachments/${encodeURIComponent(p.file)}" target="_blank" rel="noopener">Source PDF ↗</a>
-    </div>
-  </div>`;}).join('');
-  const cards=[];
-  for(let i=1;i<=20;i++){
-    const n=String(i).padStart(2,'0');
-    const base=`06_Mock_Tests/Mock_${n}/`;
-    const done=(prog.attempts||[]).some(a=>a.label===`Mock ${n}`);
-    cards.push(`<div class="card">
-      <div style="display:flex;justify-content:space-between;align-items:center"><h3>Mock ${n}</h3>${done?'<span class="badge official">Attempted</span>':''}</div>
-      <p>60 questions · 60 marks · balanced difficulty · ${i<=3?'gentler':i<=7?'moderate':'tougher'} paper</p>
-      <div class="btn-row">
-        <button class="btn small" data-quiz="${i}">▶ Take timed quiz</button>
-        <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Question_Paper.md')}">Question paper</a>
-        <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Answer_Key.md')}">Answer key</a>
-        <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Detailed_Solutions.md')}">Solutions</a>
-        <a class="btn small ghost" href="#/doc/${encodeURIComponent(base+'Performance_Analysis.md')}">Analysis sheet</a>
-      </div>
-    </div>`);
-  }
+  const groups=MOCK_GROUP_INFO.map(group=>{
+    const items=Object.keys(MOCKS)
+      .filter(n=>!mockMeta(n).archived && mockMeta(n).group===group.key)
+      .sort((a,b)=>(+a)-(+b));
+    return Object.assign({},group,{items});
+  }).filter(group=>group.items.length);
+  const total=activeMockIds().length;
   view.innerHTML=`<div class="eyebrow">Full-length tests</div><h1>Mock Tests</h1>
-    <h2>Verified PYQs → timed mocks <span class="badge pyqs">PYQS</span></h2>
-    <p class="subtitle">184 SNAP questions from 2024, 2022 and 2023, imported from the <a href="https://www.apti4all.com/cat-mba/previous-year-papers/snap" target="_blank" rel="noopener">Apti4All archive</a> with answer keys. The 2023 papers are marked memory-based by the source.</p>
-    <div class="grid cols-2">${aptiCards}</div>
-    <h2>PDF-based mocks (third-party) <span class="badge pyqs">PYQS</span></h2>
-    <p class="subtitle">The four PDFs you added are now 60-minute mocks with answer keys and solutions. They are third-party / unverified — <b>not</b> official SIU papers — and follow the older three-section pattern. Image-based questions are marked in the paper and excluded from the timed set.</p>
-    <div class="grid cols-2">${pyqCards}</div>
-    <h2>PDF-based PYQ mocks from the attached papers (30–37)</h2>
-    <p class="subtitle">The 8 PDFs you added on 30 Nov 2026 are now labelled PYQ mocks. They are third-party / memory-based and <b>not</b> official SIU papers; questions without printed options are shown in the paper but excluded from the timed quiz. The source PDFs stay on the Desktop.</p>
-    <div class="grid cols-2">${attachedCards}</div>
-    <h2>Original SNAP 2026 mocks (20)</h2>
-    <p class="subtitle">Each mock matches the official SNAP 2026 pattern. Take it in one 60-minute sitting — do not open the answer key first.</p>
-    <div class="alert">The <b>Take timed quiz</b> button runs the questions inside this portal with a 60-minute timer and −0.25 negative marking. Use the document links to read or print the paper.</div>
-    <div class="grid cols-2">${cards.join('')}</div>`;
+    <p class="subtitle">${total} timed sets: verified PYQ and third-party PDF sets. The 20 original mock papers are archived because they do not match the current exam difficulty; their documents remain in Study Material for reference.</p>
+    ${groups.map(group=>`${group.hideHeader?'':`<h2>${esc(group.title)} <span class="badge">${group.items.length}</span></h2>
+      <p class="subtitle">${esc(group.desc)}</p>`}
+      <div class="grid cols-2">${group.items.map(mockCard).join('')}</div>`).join('')}
+    <div class="alert">The <b>Take timed quiz</b> button runs the questions with negative marking (−0.25 per wrong answer). Partial sets use one minute per question; full papers use 60 minutes. Use the document links to read or print the paper.</div>`;
   view.querySelectorAll('[data-quiz]').forEach(b=>b.addEventListener('click',()=>{
     const n=b.dataset.quiz;
-    startQuiz(MOCKS[n]||[], 'Mock '+n, 60);
+    const meta=mockMeta(n);
+    startQuiz(MOCKS[n]||[], 'Mock '+n, meta.minutes, 'mock');
   }));
 }
 function renderMockDetail(n){
   if(!MOCKS[n]) return view.innerHTML='<div class="empty">Mock not found.</div>';
-  const base=`06_Mock_Tests/Mock_${String(n).padStart(2,'0')}/`;
-  view.innerHTML=`<div class="eyebrow">Mock ${n}</div><h1>Mock ${n} — resources</h1>
+  const meta=mockMeta(n);
+  if(meta.archived){
+    view.innerHTML=`<div class="empty">This original mock is archived because it does not match the current exam difficulty.<br><a href="#/mocks">Open the active mock catalog</a> or <a href="#/material">browse its documents</a>.</div>`;
+    return;
+  }
+  const ids=MOCKS[n]||[];
+  view.innerHTML=`<div class="eyebrow">Mock ${n}</div><h1>Mock ${n} — ${esc(meta.title)}</h1>
+   <p class="subtitle">${esc(meta.note||'')} · ${ids.length} quiz-ready questions · ~${meta.minutes} min · ${esc(meta.pattern)}</p>
    <div class="grid cols-2">
-    ${card('📄','Question paper','The full 60-question paper as stored in your workspace.','#/doc/'+encodeURIComponent(base+'Question_Paper.md'),'Read paper')}
-    ${card('🔑','Answer key','Letter answers only — check after finishing.','#/doc/'+encodeURIComponent(base+'Answer_Key.md'),'Read key')}
-    ${card('💡','Detailed solutions','Step-by-step explanation for all 60 questions.','#/doc/'+encodeURIComponent(base+'Detailed_Solutions.md'),'Read solutions')}
-    ${card('📊','Performance analysis','Fill-in template: accuracy, time, error tags and action plan.','#/doc/'+encodeURIComponent(base+'Performance_Analysis.md'),'Open template')}
+    ${card('📄','Question paper','The paper as stored in your workspace.','#/doc/'+encodeURIComponent(meta.docBase+'Question_Paper.md'),'Read paper')}
+    ${card('🔑','Answer key','Letter answers only — check after finishing.','#/doc/'+encodeURIComponent(meta.docBase+'Answer_Key.md'),'Read key')}
+    ${card('💡','Detailed solutions','Step-by-step explanation for the paper.','#/doc/'+encodeURIComponent(meta.docBase+'Detailed_Solutions.md'),'Read solutions')}
+    ${card('📊','Performance analysis','Fill-in template: accuracy, time, error tags and action plan.','#/doc/'+encodeURIComponent(meta.docBase+'Performance_Analysis.md'),'Open template')}
    </div>
-   <p style="margin-top:18px"><button class="btn" id="startMock">▶ Start 60-minute timed quiz</button></p>`;
-  document.getElementById('startMock').addEventListener('click',()=>startQuiz(MOCKS[n],'Mock '+n,60));
+   <p style="margin-top:18px"><button class="btn" id="startMock">▶ Start ${meta.minutes}-minute timed quiz</button>
+   ${meta.sourceUrl?`<a class="btn ghost" href="${esc(meta.sourceUrl)}" target="_blank" rel="noopener">Source ↗</a>`:''}
+   ${meta.sourcePdf?`<a class="btn ghost" href="${esc(meta.sourcePdf)}" target="_blank" rel="noopener">Source PDF ↗</a>`:''}</p>`;
+  document.getElementById('startMock').addEventListener('click',()=>startQuiz(ids,'Mock '+n,meta.minutes,'mock'));
 }
 
 /* ---------------- practice ---------------- */
 let pf = {section:'All', topic:'All', difficulty:'All', q:''};
 let shown = 30;
+let mistakeFilter = 'unresolved';
 const expanded = new Set();
 function filteredQuestions(){
-  return BANK.filter(q=>{
+  return practicePool().filter(q=>{
     if(pf.section!=='All' && q.section!==pf.section) return false;
     if(pf.topic!=='All' && q.topic!==pf.topic) return false;
     if(pf.difficulty!=='All' && q.difficulty!==pf.difficulty) return false;
@@ -490,12 +752,16 @@ function filteredQuestions(){
   });
 }
 function renderPractice(){
+  const pool=practicePool();
   const sections=['All',...Object.keys(SECTION_LABEL)];
-  const topics=['All',...Array.from(new Set(BANK.filter(q=>pf.section==='All'||q.section===pf.section).map(q=>q.topic))).sort()];
+  const topics=['All',...Array.from(new Set(pool.filter(q=>pf.section==='All'||q.section===pf.section).map(q=>q.topic))).sort()];
   if(!topics.includes(pf.topic)) pf.topic='All';
   const list=filteredQuestions();
-  view.innerHTML=`<div class="eyebrow">Original question bank</div><h1>Practice Bank</h1>
-   <p class="subtitle">${BANK.length.toLocaleString()} questions with verified answers, explanations and shortcuts. Filter, browse, or start a timed set.</p>
+  const hiddenPaper=count('paperOnly',0);
+  const hiddenDupes=count('duplicateCopies',0);
+  view.innerHTML=`<div class="eyebrow">Practice question bank</div><h1>Practice Bank</h1>
+   <p class="subtitle">${pool.length.toLocaleString()} unique practice questions with answers, explanations and shortcuts. Filter, browse, or start a timed set.</p>
+   ${hiddenPaper||hiddenDupes?`<div class="alert small-alert"><b>Clean sets:</b> ${hiddenPaper} paper-only questions (no printed options/answer) and ${hiddenDupes} duplicate copies are hidden from practice. They remain available in their mock papers.</div>`:''}
    <div class="filters">
      <select id="fSection">${sections.map(s=>`<option ${pf.section===s?'selected':''} value="${s}">${s==='All'?'All sections':SECTION_LABEL[s]||s}</option>`).join('')}</select>
      <select id="fTopic">${topics.map(t=>`<option ${pf.topic===t?'selected':''} value="${esc(t)}">${t==='All'?'All topics':esc(t)}</option>`).join('')}</select>
@@ -513,7 +779,8 @@ function renderPractice(){
     const ids=list.map(q=>q.id);
     if(ids.length<2) return toast('Need at least 2 matching questions.');
     const pool=ids.slice(); for(let k=pool.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[pool[k],pool[j]]=[pool[j],pool[k]];}
-    startQuiz(pool.slice(0,Math.min(20,pool.length)),'Practice set · '+Math.min(20,pool.length)+' Q',Math.min(20,pool.length));
+    const n=Math.min(20,pool.length);
+    startQuiz(pool.slice(0,n),'Practice set · '+n+' Q',n,'practice');
   });
   const more=document.getElementById('loadMore'); if(more) more.addEventListener('click',()=>{shown+=30;renderPractice();});
   bindQuestionItems();
@@ -521,12 +788,13 @@ function renderPractice(){
 function qItem(q){
   const open=expanded.has(q.id);
   const seen=prog.seen&&prog.seen[q.id];
+  const answer=(typeof q.answer==='number' && q.options[q.answer]) ? q.options[q.answer] : null;
   return `<div class="q-item" data-id="${q.id}">
-    <div class="q-meta"><span class="q-id">${q.id}</span><span>${esc(q.topic)}</span>${badge(q.difficulty)}<span>~${q.time}s</span>${seen?'<span class="badge official">seen</span>':''}</div>
+    <div class="q-meta"><span class="q-id">${q.id}</span><span>${esc(q.topic)}</span>${originBadge(q)}${badge(q.difficulty)}<span>~${q.time}s</span>${seen?'<span class="badge official">seen</span>':''}</div>
     <div class="q-stem">${esc(q.stem)}</div>
     <ul class="opts">${q.options.map((o,k)=>`<li>${esc(o)}</li>`).join('')}</ul>
     <div class="btn-row" style="margin-top:10px"><button class="btn small secondary" data-answer="${q.id}">${open?'Hide answer':'Show answer'}</button></div>
-    ${open?`<div class="answer-box"><b>Answer (${q.options[q.answer].charAt(1)})</b> — ${esc(q.explanation)}${q.shortcut?`<div class="shortcut">Shortcut: ${esc(q.shortcut)}</div>`:''}</div>`:''}
+    ${open?`<div class="answer-box"><b>${answer?'Answer ('+esc(answer.charAt(1))+')':'Answer not available'}</b>${answer?' — '+esc(q.explanation):' — this source item has no printed answer/options and is shown for reference only.'}${q.shortcut?`<div class="shortcut">Shortcut: ${esc(q.shortcut)}</div>`:''}</div>`:''}
   </div>`;
 }
 function bindQuestionItems(){
@@ -536,15 +804,64 @@ function bindQuestionItems(){
     renderPractice();
   }));
 }
+function renderQuestion(id){
+  const q=BY_ID.get(id);
+  if(!q){ view.innerHTML=`<div class="empty">Question not found: ${esc(id)}<br><a href="#/practice">Back to practice</a></div>`; return; }
+  const answer=(typeof q.answer==='number' && q.options[q.answer]) ? q.options[q.answer] : null;
+  view.innerHTML=`<div class="eyebrow">Question detail</div>
+    <h1>${esc(q.id)}</h1>
+    <div class="crumb"><a href="#/practice">Practice Bank</a> / ${esc(q.section)} / ${esc(q.topic)}</div>
+    <div class="q-item">
+      <div class="q-meta"><span class="q-id">${esc(q.id)}</span><span>${esc(SECTION_LABEL[q.section]||q.section)}</span><span>${esc(q.topic)}</span>${originBadge(q)}${badge(q.difficulty)}<span>~${q.time}s</span></div>
+      <div class="q-stem">${esc(q.stem)}</div>
+      <ul class="opts">${q.options.map((o,i)=>`<li class="${i===q.answer?'correct':''}">${esc(o)}</li>`).join('')}</ul>
+      <div class="answer-box"><b>${answer?'Answer ('+esc(answer.charAt(1))+')':'Answer not available'}</b>${answer?' — '+esc(q.explanation):' — this source item has no printed answer/options and is shown for reference only.'}${q.shortcut?`<div class="shortcut">Shortcut: ${esc(q.shortcut)}</div>`:''}</div>
+      <div class="btn-row" style="margin-top:12px">
+        ${q.quiz_ready!==false && !q.duplicate_of?'<button class="btn small" id="practiceTopic">Practice this topic</button>':''}
+        <a class="btn small ghost" href="#/practice">All practice</a>
+      </div>
+    </div>`;
+  const topicBtn=document.getElementById('practiceTopic');
+  if(topicBtn) topicBtn.addEventListener('click',()=>{
+    pf.section=q.section; pf.topic=q.topic; pf.q=''; shown=30; expanded.clear(); navigate('#/practice');
+  });
+}
 
 /* ---------------- PYQ / revision / planner / resources ---------------- */
 function docCard(icon,title,path,desc){
   return `<div class="card"><span class="card-icon">${icon}</span><h3>${title}</h3><p>${desc}</p><a class="btn secondary small" href="#/doc/${encodeURIComponent(path)}">Open document →</a></div>`;
 }
 function renderPYQ(){
-  const years=[2025,2024,2023,2022,2021];
+  const pyq=META.pyq||{};
+  const byYear=pyq.byYear||{};
+  const byOrigin=META_COUNTS.byOrigin||{};
+  const verified=count('verifiedPyq',byOrigin['pyq-apti4all']||0);
+  const memory=pyq.memoryBased||0;
+  const cracku=byOrigin['pdf-cracku']||0;
+  const sibm=byOrigin['third-party-mock']||0;
+  const attached=byOrigin['pdf-attached']||0;
+  const rows=[
+    {source:'Official SIU', year:'—', count:0, status:'No downloadable paper verified', where:'—', cls:'unverified'},
+    {source:'Apti4All', year:'2022', count:byYear['2022']||0, status:'Verified third-party', where:'Mock 26', cls:'pyq', href:'#/mock/26'},
+    {source:'Apti4All', year:'2023', count:byYear['2023']||0, status:'Memory-based third-party', where:'Mocks 27–29', cls:'memory', href:'#/mock/27'},
+    {source:'Apti4All', year:'2024', count:byYear['2024']||0, status:'Verified third-party', where:'Mock 25', cls:'pyq', href:'#/mock/25'},
+    {source:'Cracku PDFs', year:'2022–24', count:cracku, status:'Unverified third-party', where:'Mocks 21–23', cls:'pdf', href:'#/mock/21'},
+    {source:'SIBM Pune', year:'Mock', count:sibm, status:'Mock, not a PYQ', where:'Mock 24', cls:'mock', href:'#/mock/24'},
+    {source:'Attached PDFs', year:'2020–25', count:attached, status:'Unverified / memory-based', where:'Mocks 30–37', cls:'pdf', href:'#/mock/30'}
+  ];
   view.innerHTML=`<div class="eyebrow">Provenance first</div><h1>Previous Year Questions</h1>
-   <div class="alert"><b>Verified official PYQs in this workspace: 0.</b> No downloadable official paper could be verified during the build. Nothing has been fabricated and labelled as a real SNAP question. This folder is a ready-to-use intake system.</div>
+   <div class="alert"><b>Official SIU papers verified: 0.</b> SIU does not publish downloadable previous-year papers. The workspace does contain <b>${verified} verified third-party PYQs</b> from Apti4All — 2023 is memory-based — plus clearly labelled PDF sets. Nothing is presented as an official paper unless it is one.</div>
+   <div class="grid cols-4" style="margin-bottom:20px">
+     <div class="stat"><b>${verified}</b><span>Verified third-party PYQs</span></div>
+     <div class="stat"><b>${memory}</b><span>Apti4All memory-based</span></div>
+     <div class="stat"><b>${cracku}</b><span>Cracku PDF questions</span></div>
+     <div class="stat"><b>${attached}</b><span>Attached PDF questions</span></div>
+   </div>
+   <h2>Source and confidence</h2>
+   <div class="card table-wrap"><table class="data-table"><thead><tr><th>Source</th><th>Year</th><th>Questions</th><th>Status</th><th>Where</th></tr></thead><tbody>
+   ${rows.map(r=>`<tr><td>${esc(r.source)}</td><td>${esc(r.year)}</td><td>${r.count}</td><td><span class="badge ${r.cls}">${esc(r.status)}</span></td><td>${r.href?`<a href="${r.href}">${esc(r.where)}</a>`:esc(r.where)}</td></tr>`).join('')}
+   </tbody></table></div>
+   <p class="small-copy">Some PDF-derived questions have no printed options or answer key. They stay in their paper documents but are excluded from timed quizzes. That is why a paper may show more questions than its timed set.</p>
    <h2>Repository documents</h2>
    <div class="grid cols-2">
      ${docCard('📘','PYQ repository rules','04_Previous_Year_Questions/README.md','Labels, admission rules and copyright guidance.')}
@@ -553,11 +870,7 @@ function renderPYQ(){
      ${docCard('🔬','Reconstructed / unverified','04_Previous_Year_Questions/Reconstructed_and_Unverified/README.md','Why this folder is deliberately empty.')}
      ${docCard('🗂️','Topic-wise filing','04_Previous_Year_Questions/Topic_Wise_PYQs/README.md','Taxonomy and index format for future questions.')}
      ${docCard('🔗','Source & citation log','09_Resources/Source_and_Citation_Log.md','Every official source with access date and reliability.')}
-   </div>
-   <h2>Year-wise status</h2>
-   <div class="card"><table style="width:100%;border-collapse:collapse"><thead><tr><th>Year</th><th>Verified questions</th><th>Status</th><th>File</th></tr></thead><tbody>
-   ${years.map(y=>`<tr><td>${y}</td><td>0</td><td><span class="badge unverified">Paper not verified</span></td><td><a href="#/doc/${encodeURIComponent('04_Previous_Year_Questions/'+y+'/README.md')}">Open</a></td></tr>`).join('')}
-   </tbody></table></div>`;
+   </div>`;
 }
 function renderRevision(){
   view.innerHTML=`<div class="eyebrow">15–30 minute refreshers</div><h1>Revision</h1>
@@ -581,9 +894,9 @@ function renderPlanner(){
     ${docCard('🗺️','Master study plan','08_Study_Planner/Master_Study_Plan.md','Day-by-day 1–14 Dec, mock and PYQ schedule.')}
     ${docCard('✅','Preparation checklist','08_Study_Planner/Preparation_Checklist.md','Tick a topic only after solving unfamiliar questions.')}
     ${docCard('📅','Weekly progress','08_Study_Planner/Weekly_Progress.md','Week 1, Week 2 and inter-attempt reviews.')}
-    ${docCard('📈','Mock score tracker','06_Mock_Tests/Mock_Score_Tracker.csv','CSV — open with Excel / Numbers.')}
-    ${docCard('📝','Daily study tracker','08_Study_Planner/Daily_Study_Tracker.csv','CSV — date, topic, time, attempts, accuracy.')}
-    ${docCard('🎯','Weak-area tracker','08_Study_Planner/Weak_Areas_Tracker.csv','CSV — tag concept, silly, time or guess errors.')}
+    ${docCard('📈','Mock score tracker','06_Mock_Tests/Mock_Score_Tracker.csv','View in the portal or download as CSV for Excel / Numbers.')}
+    ${docCard('📝','Daily study tracker','08_Study_Planner/Daily_Study_Tracker.csv','Date, topic, time, attempts and accuracy — view or download.')}
+    ${docCard('🎯','Weak-area tracker','08_Study_Planner/Weak_Areas_Tracker.csv','Tag concept, silly, time or guess errors — view or download.')}
     ${docCard('📄','Mock analysis method','06_Mock_Tests/Mock_Analysis_Template.md','The six-step analyse-and-fix routine.')}
    </div>`;
 }
@@ -600,22 +913,46 @@ function renderResources(){
 }
 
 /* ---------------- document reader ---------------- */
+function parseCsv(src){
+  const rows=[]; let row=[], cell='', quoted=false;
+  for(let i=0;i<src.length;i++){
+    const c=src[i];
+    if(quoted){
+      if(c==='"'){
+        if(src[i+1]==='"'){ cell+='"'; i++; } else quoted=false;
+      } else cell+=c;
+    } else if(c==='"'){ quoted=true; }
+    else if(c===','){ row.push(cell); cell=''; }
+    else if(c==='\n'){ row.push(cell); rows.push(row); row=[]; cell=''; }
+    else if(c!=='\r'){ cell+=c; }
+  }
+  if(cell.length||row.length){ row.push(cell); rows.push(row); }
+  return rows.filter(r=>r.some(c=>c.trim()!==''));
+}
+function csvToHtml(src){
+  const rows=parseCsv(src);
+  if(!rows.length) return '<p class="empty">This CSV is empty.</p>';
+  const head=rows[0], body=rows.slice(1);
+  return `<div class="table-wrap"><table class="data-table csv-table"><thead><tr>${head.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${body.map(r=>`<tr>${head.map((_,i)=>`<td>${esc(r[i]||'')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+}
 function renderDoc(path){
   if(!DOCS[path]){
     view.innerHTML=`<div class="empty">Document not found: ${esc(path)}<br><a href="#/">Back to dashboard</a></div>`; return;
   }
+  const isCsv=/\.csv$/i.test(path);
   const groups={};
   Object.keys(DOCS).sort().forEach(p=>{
     const g=p.split('/')[0]||'(root)'; (groups[g]=groups[g]||[]).push(p);
   });
   const options=Object.keys(groups).sort().map(g=>`<optgroup label="${esc(g)}">${groups[g].map(p=>`<option value="${esc(p)}" ${p===path?'selected':''}>${esc(p)}</option>`).join('')}</optgroup>`).join('');
-  view.innerHTML=`<div class="doc-toolbar">
+  view.innerHTML=`${isCsv?`<div class="eyebrow">CSV tracker</div><h1>${esc(path.split('/').pop())}</h1>`:''}
+    <div class="doc-toolbar">
       <button class="btn ghost small" id="backBtn">← Back</button>
       <select class="doc-select" id="docSelect">${options}</select>
-      <a class="btn secondary small" href="../${esc(path)}" download>Open file</a>
+      <a class="btn secondary small" href="../${esc(path)}" download>${isCsv?'Download CSV':'Open file'}</a>
     </div>
     <div class="crumb">${esc(sectionPath(path))} / ${esc(path.split('/').pop())}</div>
-    <article class="reader">${mdToHtml(DOCS[path], path)}</article>`;
+    <article class="reader">${isCsv?csvToHtml(DOCS[path]):mdToHtml(DOCS[path], path)}</article>`;
   document.getElementById('backBtn').addEventListener('click',()=>history.length>1?history.back():navigate('#/'));
   document.getElementById('docSelect').addEventListener('change',e=>navigate('#/doc/'+encodeURIComponent(e.target.value)));
 }
@@ -624,45 +961,98 @@ function renderDoc(path){
 function renderSearch(q){
   if(!q){ view.innerHTML='<div class="empty">Type something in the search box above.</div>'; return; }
   const needle=q.toLowerCase();
-  const docs=Object.keys(DOCS).filter(p=>p.toLowerCase().includes(needle)||DOCS[p].toLowerCase().includes(needle)).slice(0,25);
-  const qs=BANK.filter(x=>(x.stem+' '+x.topic).toLowerCase().includes(needle)).slice(0,25);
+  const docsAll=Object.keys(DOCS).filter(p=>p.toLowerCase().includes(needle)||DOCS[p].toLowerCase().includes(needle));
+  const qsAll=practicePool().filter(x=>((x.stem||'')+' '+x.topic+' '+(x.options||[]).join(' ')).toLowerCase().includes(needle));
+  const docs=docsAll.slice(0,25);
+  const qs=qsAll.slice(0,25);
   const hl=(s)=>esc(s).replace(new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'ig'),m=>'<mark>'+m+'</mark>');
   view.innerHTML=`<div class="eyebrow">Search results</div><h1>“${esc(q)}”</h1>
-    <h2>Study notes (${docs.length})</h2>
+    <h2>Study notes (${docsAll.length}${docsAll.length>25?' · showing 25':''})</h2>
     ${docs.map(p=>{const idx=DOCS[p].toLowerCase().indexOf(needle); const sn=DOCS[p].slice(Math.max(0,idx-70),idx+140).replace(/\n/g,' ');
       return `<div class="result"><a href="#/doc/${encodeURIComponent(p)}"><b>${hl(p)}</b></a><div class="path">${hl(sn)}…</div></div>`;}).join('')||'<div class="empty">No notes matched.</div>'}
-    <h2>Questions (${qs.length})</h2>
-    ${qs.map(x=>`<div class="result"><a href="#/practice"><span class="q-id">${x.id}</span> ${hl(x.stem.slice(0,180))}…</a><div class="path">${esc(x.topic)} · ${esc(x.difficulty)}</div></div>`).join('')||'<div class="empty">No questions matched.</div>'}`;
+    <h2>Questions (${qsAll.length}${qsAll.length>25?' · showing 25':''})</h2>
+    ${qs.map(x=>`<div class="result"><a href="#/question/${encodeURIComponent(x.id)}"><span class="q-id">${x.id}</span> ${hl((x.stem||'').slice(0,180))}…</a><div class="path">${esc(x.topic)} · ${esc(x.difficulty)}</div></div>`).join('')||'<div class="empty">No questions matched.</div>'}`;
 }
 
 /* ---------------- quiz engine ---------------- */
-let quiz=null, lastResult=null, timerHandle=null;
 function stopTimer(){ if(timerHandle){ clearInterval(timerHandle); timerHandle=null; } }
-function startQuiz(ids,label,minutes){
-  if(!ids.length) return toast('No questions available.');
+function activeRemaining(){ return quiz ? Math.max(0,Math.round((quiz.endAt-Date.now())/1000)) : 0; }
+function updateActiveBar(){
+  const bar=document.getElementById('activeBar');
+  if(!bar) return;
+  if(!quiz){ bar.hidden=true; document.body.classList.remove('has-active'); return; }
+  bar.hidden=false; document.body.classList.add('has-active');
+  const label=document.getElementById('activeLabel');
+  const timer=document.getElementById('activeTimer');
+  const info=document.getElementById('activeCount');
+  if(label) label.textContent=quiz.label;
+  if(timer) timer.textContent=fmtTime(activeRemaining());
+  if(info) info.textContent=`${Object.keys(quiz.answers||{}).length}/${quiz.ids.length} answered`;
+}
+function startGlobalTimer(){
   stopTimer();
-  quiz={ids:ids.slice(), label:label, index:0, answers:{}, flagged:{}, endAt:Date.now()+minutes*60000, remaining:minutes*60, started:Date.now()};
+  timerHandle=setInterval(tickTimer,1000);
+  tickTimer();
+}
+function startQuiz(ids,label,minutes,kind){
+  const mockMatch=(label||'').match(/^Mock\s+(\d+)/);
+  if(kind==='mock' && mockMatch && mockMeta(mockMatch[1]).archived){
+    toast('That original mock is archived; use an active PYQ/PDF set.');
+    return;
+  }
+  ids=(ids||[]).filter(id=>{ const q=BY_ID.get(id); return q && q.quiz_ready!==false; });
+  if(!ids.length) return toast('No quiz-ready questions available.');
+  stopTimer();
+  minutes=Math.max(1,Number(minutes)||Math.max(3,ids.length));
+  quiz={version:1, ids:ids.slice(), label:label, kind:kind||(/^Mock\s+\d+/.test(label)?'mock':'practice'),
+    index:0, answers:{}, flagged:{}, endAt:Date.now()+minutes*60000, remaining:minutes*60,
+    started:Date.now(), minutes:minutes};
   prog.seen=prog.seen||{}; ids.forEach(id=>prog.seen[id]=true); saveProgress();
+  saveActiveQuiz(); startGlobalTimer(); updateActiveBar();
   navigate('#/quiz');
+  toast(`Started ${label} — ${minutes} minutes.`);
 }
 function tickTimer(){
-  if(!quiz) return;
-  quiz.remaining=Math.max(0,Math.round((quiz.endAt-Date.now())/1000));
+  if(!quiz){ updateActiveBar(); return; }
+  quiz.remaining=activeRemaining();
   const el=document.getElementById('timer');
   if(el){ el.textContent=fmtTime(quiz.remaining); el.classList.toggle('danger', quiz.remaining<300); }
-  if(quiz.remaining<=0){ stopTimer(); finishQuiz(true); }
+  updateActiveBar();
+  if(quiz.remaining<=0) finishQuiz(true);
+}
+function requestSubmit(){
+  if(!quiz) return;
+  if(activeRemaining()<=0) return finishQuiz(true);
+  const answered=Object.keys(quiz.answers||{}).length;
+  const flagged=Object.values(quiz.flagged||{}).filter(Boolean).length;
+  const blank=quiz.ids.length-answered;
+  const dlg=document.getElementById('submitDialog');
+  if(dlg && dlg.open) return;
+  if(dlg && typeof dlg.showModal==='function'){
+    const summary=document.getElementById('submitSummary');
+    if(summary) summary.innerHTML=`<b>${answered}</b> answered · <b>${flagged}</b> flagged · <b>${blank}</b> blank`;
+    dlg.showModal();
+  } else if(confirm(`Submit ${quiz.label}?\n\n${answered} answered · ${flagged} flagged · ${blank} blank`)){
+    finishQuiz(false);
+  }
 }
 function renderQuiz(){
+  if(!quiz){
+    const saved=loadActiveQuiz();
+    if(saved && saved.endAt>Date.now()){ quiz=saved; startGlobalTimer(); }
+  }
   if(!quiz){ view.innerHTML='<div class="empty">No active quiz. <a href="#/mocks">Choose a mock</a> or <a href="#/practice">start a practice set</a>.</div>'; return; }
   const q=BY_ID.get(quiz.ids[quiz.index]);
   if(!q){ view.innerHTML='<div class="empty">Question unavailable.</div>'; return; }
   const n=quiz.ids.length, idx=quiz.index;
+  const remaining=activeRemaining();
+  if(remaining<=0){ finishQuiz(true); return; }
   const nav=quiz.ids.map((id,k)=>`<button class="${quiz.answers[id]!==undefined?'answered':''} ${quiz.flagged[id]?'flagged':''} ${k===idx?'current':''}" data-jump="${k}">${k+1}</button>`).join('');
   view.innerHTML=`<div class="eyebrow">Timed test · +1 / −0.25</div>
    <h1>${esc(quiz.label)}</h1>
    <div class="quiz-shell">
     <div class="quiz-card">
-      <div class="quiz-head"><div><b>Question ${idx+1} of ${n}</b> · ${esc(q.topic)} ${badge(q.difficulty)}</div><div class="timer" id="timer">${fmtTime(quiz.remaining)}</div></div>
+      <div class="quiz-head"><div><b>Question ${idx+1} of ${n}</b> · ${esc(q.topic)} ${originBadge(q)} ${badge(q.difficulty)}</div><div class="timer ${remaining<300?'danger':''}" id="timer">${fmtTime(remaining)}</div></div>
       <div class="qnav">${nav}</div>
       <div class="q-stem">${esc(q.stem)}</div>
       <div class="quiz-options">${q.options.map((o,k)=>`<button class="quiz-opt ${quiz.answers[q.id]===k?'selected':''}" data-opt="${k}">${esc(o)}</button>`).join('')}</div>
@@ -683,67 +1073,266 @@ function renderQuiz(){
    </div>`;
   view.querySelectorAll('[data-opt]').forEach(b=>b.addEventListener('click',()=>{
     quiz.answers[q.id]=+b.dataset.opt;
-    prog.answers[q.id]=q.options[+b.dataset.opt].charAt(1); saveProgress(); renderQuiz();
+    prog.answers[q.id]=q.options[+b.dataset.opt].charAt(1);
+    saveProgress(); saveActiveQuiz(); updateActiveBar(); renderQuiz();
   }));
-  view.querySelectorAll('[data-jump]').forEach(b=>b.addEventListener('click',()=>{quiz.index=+b.dataset.jump;renderQuiz();}));
-  document.getElementById('prevQ').addEventListener('click',()=>{if(quiz.index>0){quiz.index--;renderQuiz();}});
-  document.getElementById('nextQ').addEventListener('click',()=>{if(quiz.index<quiz.ids.length-1){quiz.index++;renderQuiz();}});
-  document.getElementById('flagQ').addEventListener('click',()=>{quiz.flagged[q.id]=!quiz.flagged[q.id];renderQuiz();});
-  document.getElementById('submitQ').addEventListener('click',()=>finishQuiz(false));
-  document.getElementById('submitSide').addEventListener('click',()=>finishQuiz(false));
-  stopTimer(); timerHandle=setInterval(tickTimer,1000);
+  view.querySelectorAll('[data-jump]').forEach(b=>b.addEventListener('click',()=>{quiz.index=+b.dataset.jump;saveActiveQuiz();renderQuiz();}));
+  document.getElementById('prevQ').addEventListener('click',()=>{if(quiz.index>0){quiz.index--;saveActiveQuiz();renderQuiz();}});
+  document.getElementById('nextQ').addEventListener('click',()=>{if(quiz.index<quiz.ids.length-1){quiz.index++;saveActiveQuiz();renderQuiz();}});
+  document.getElementById('flagQ').addEventListener('click',()=>{quiz.flagged[q.id]=!quiz.flagged[q.id];saveActiveQuiz();updateActiveBar();renderQuiz();});
+  document.getElementById('submitQ').addEventListener('click',requestSubmit);
+  document.getElementById('submitSide').addEventListener('click',requestSubmit);
+  updateActiveBar();
 }
-function finishQuiz(auto){
-  stopTimer(); if(!quiz) return;
+function finishQuiz(auto, opts){
+  if(!quiz) return null;
+  const dlg=document.getElementById('submitDialog');
+  if(dlg && dlg.open && dlg.close) dlg.close();
+  stopTimer();
+  const active=quiz;
+  const rows=active.ids.map(id=>{
+    const q=BY_ID.get(id); if(!q) return null;
+    const a=active.answers[id];
+    return {id:id,a:a,ok:a===q.answer};
+  }).filter(Boolean);
   let correct=0,wrong=0,blank=0;
-  const rows=[];
-  quiz.ids.forEach(id=>{
-    const q=BY_ID.get(id); if(!q) return;
-    const a=quiz.answers[id];
-    if(a===undefined){blank++; rows.push({q,a:null});}
-    else if(a===q.answer){correct++; rows.push({q,a});}
-    else {wrong++; rows.push({q,a});}
+  const sectionStats={};
+  rows.forEach(row=>{
+    const q=BY_ID.get(row.id); const sec=q.section||'Unknown';
+    sectionStats[sec]=sectionStats[sec]||{correct:0,wrong:0,blank:0};
+    if(row.a===undefined){blank++;sectionStats[sec].blank++;}
+    else if(row.ok){correct++;sectionStats[sec].correct++;}
+    else {wrong++;sectionStats[sec].wrong++;}
   });
-  const score=correct-wrong*0.25;
-  lastResult={label:quiz.label,date:new Date().toLocaleDateString('en-IN'),score:score.toFixed(2),total:quiz.ids.length,
-    correct,wrong,blank,accuracy:correct+wrong?Math.round(correct/(correct+wrong)*100):0,rows,auto};
-  prog.attempts=prog.attempts||[]; prog.attempts.push({label:lastResult.label,date:lastResult.date,score:lastResult.score,total:lastResult.total});
-  saveProgress();
-  quiz=null; navigate('#/result');
+  const score=Math.round((correct-wrong*0.25)*100)/100;
+  const attempt={
+    id:'att_'+Date.now().toString(36)+'_'+Math.random().toString(36).slice(2,7),
+    label:active.label, kind:active.kind||'practice',
+    at:new Date().toISOString(), date:new Date().toLocaleDateString('en-IN'),
+    startedAt:active.started, finishedAt:Date.now(),
+    score, total:active.ids.length, correct, wrong, blank,
+    accuracy:correct+wrong?Math.round(correct/(correct+wrong)*100):0,
+    rows, sectionStats, auto:!!auto,
+    flagged:Object.keys(active.flagged||{}).filter(id=>active.flagged[id])
+  };
+  prog.attempts=prog.attempts||[]; prog.attempts.push(attempt);
+  if(prog.attempts.length>200) prog.attempts=prog.attempts.slice(-200);
+  if(attempt.kind==='daily'){
+    const day=localDateKey(new Date(attempt.finishedAt));
+    const prev=(prog.dailyHistory||{})[day];
+    prog.dailyHistory=prog.dailyHistory||{};
+    prog.dailyHistory[day]={
+      date:day, attemptId:attempt.id, score:attempt.score, total:attempt.total, at:attempt.at,
+      best:prev?Math.max(Number(prev.best)||0,attempt.score):attempt.score
+    };
+  }
+  lastResult=attempt;
+  saveProgress(); updateProgressNote(); clearActiveQuiz(); quiz=null; updateActiveBar(); updateHistoryNav(); updateMistakeNav();
+  if(!opts || opts.navigate!==false) navigate('#/result/'+encodeURIComponent(attempt.id));
+  return attempt;
 }
-function renderResult(){
-  if(!lastResult){ view.innerHTML='<div class="empty">No results yet.</div>'; return; }
-  const r=lastResult;
+function restoreActiveQuiz(){
+  const saved=loadActiveQuiz();
+  if(!saved) return;
+  if(!Array.isArray(saved.ids) || !saved.ids.length){ clearActiveQuiz(); return; }
+  if(saved.endAt<=Date.now()){
+    quiz=saved;
+    const attempt=finishQuiz(true,{navigate:false});
+    if(attempt){
+      pendingResultId=attempt.id;
+      toast('A timed attempt was auto-submitted while the portal was closed.');
+    }
+  } else {
+    quiz=saved;
+    startGlobalTimer();
+  }
+}
+function renderResult(id){
+  let r = id ? (prog.attempts||[]).find(a=>a.id===id) : lastResult;
+  if(!r && lastResult && (!id || lastResult.id===id)) r=lastResult;
+  if(!r){
+    view.innerHTML=`<div class="empty">Result not found. <a href="#/history">Open Progress</a> or <a href="#/mocks">take a mock</a>.</div>`; return;
+  }
+  const rows=(r.rows||[]).map(row=>{
+    const q=BY_ID.get(row.id);
+    return q?{q:q,a:row.a,ok:row.ok}:null;
+  }).filter(Boolean);
+  const sectionStats=Object.assign({},r.sectionStats||{});
+  if(!Object.keys(sectionStats).length){
+    rows.forEach(row=>{
+      const sec=row.q.section||'Unknown';
+      sectionStats[sec]=sectionStats[sec]||{correct:0,wrong:0,blank:0};
+      if(row.a===undefined) sectionStats[sec].blank++;
+      else if(row.ok) sectionStats[sec].correct++;
+      else sectionStats[sec].wrong++;
+    });
+  }
+  const sectionRows=Object.keys(SECTION_LABEL).map(sec=>{
+    const agg=sectionStats[sec]; if(!agg) return null;
+    const attempted=agg.correct+agg.wrong;
+    return {sec,agg,accuracy:attempted?Math.round(agg.correct/attempted*100):0};
+  }).filter(Boolean);
+  const score=Number(r.score||0);
   view.innerHTML=`<div class="eyebrow">${r.auto?'Time up — auto submitted':'Test submitted'}</div><h1>${esc(r.label)} — Results</h1>
    <div class="card">
-    <div class="result-score">${r.score} <span style="font-size:16px;color:var(--muted)">/ ${r.total}</span></div>
+    <div class="result-score">${score.toFixed(2)} <span style="font-size:16px;color:var(--muted)">/ ${Number(r.total)||rows.length}</span></div>
     <div class="result-grid">
-      <div class="stat"><b>${r.correct}</b><span>Correct (+1)</span></div>
-      <div class="stat"><b>${r.wrong}</b><span>Wrong (−0.25)</span></div>
-      <div class="stat"><b>${r.blank}</b><span>Unattempted</span></div>
-      <div class="stat"><b>${r.accuracy}%</b><span>Accuracy</span></div>
+      <div class="stat"><b>${Number(r.correct)||0}</b><span>Correct (+1)</span></div>
+      <div class="stat"><b>${Number(r.wrong)||0}</b><span>Wrong (−0.25)</span></div>
+      <div class="stat"><b>${Number(r.blank)||0}</b><span>Unattempted</span></div>
+      <div class="stat"><b>${Number(r.accuracy)||0}%</b><span>Accuracy</span></div>
     </div>
-    <div class="btn-row"><button class="btn" id="again">Retake</button><button class="btn ghost" data-go="#/mocks">All mocks</button><button class="btn ghost" data-go="#/practice">Practice bank</button></div>
+    <div class="btn-row"><button class="btn" id="again">Retake</button><a class="btn ghost" href="#/history">Progress</a><button class="btn ghost" data-go="#/mocks">All mocks</button><button class="btn ghost" data-go="#/practice">Practice bank</button></div>
    </div>
-   <h2>Review every question</h2>
-   ${r.rows.map((row,k)=>{const q=row.q; const ok=row.a===q.answer;
-     return `<div class="q-item"><div class="q-meta"><span class="q-id">Q${k+1} · ${q.id}</span><span>${esc(q.topic)}</span>${badge(q.difficulty)}<span class="badge ${ok?'official':'unverified'}">${row.a===null?'blank':ok?'correct':'wrong'}</span></div>
+   ${sectionRows.length?`<h2>Section breakdown</h2><div class="card">${sectionRows.map(row=>`
+     <div class="bar-row"><div class="bar-label"><span>${esc(SECTION_LABEL[row.sec]||row.sec)}</span><b>${row.accuracy}%</b></div>
+     <div class="progress-track"><div class="progress-fill" style="width:${row.accuracy}%"></div></div>
+     <div class="bar-note">${row.agg.correct} correct · ${row.agg.wrong} wrong · ${row.agg.blank} blank</div></div>`).join('')}</div>`:''}
+   ${rows.length?`<h2>Review every question</h2>
+   ${rows.map((row,k)=>{const q=row.q; const ok=row.ok; const blank=row.a===undefined;
+     return `<div class="q-item"><div class="q-meta"><span class="q-id">Q${k+1} · ${q.id}</span><span>${esc(q.topic)}</span>${badge(q.difficulty)}<span class="badge ${ok?'official':'unverified'}">${blank?'blank':ok?'correct':'wrong'}</span></div>
       <div class="q-stem">${esc(q.stem)}</div>
       <ul class="opts">${q.options.map((o,i)=>`<li class="${i===q.answer?'correct':(i===row.a?'wrong':'')}">${esc(o)}</li>`).join('')}</ul>
-      <div class="answer-box"><b>Answer: ${esc(q.options[q.answer])}</b> — ${esc(q.explanation)}${q.shortcut?`<div class="shortcut">Shortcut: ${esc(q.shortcut)}</div>`:''}</div>
-     </div>`;}).join('')}`;
+      <div class="answer-box"><b>Answer: ${esc(q.options[q.answer]||'unavailable')}</b> — ${esc(q.explanation)}${q.shortcut?`<div class="shortcut">Shortcut: ${esc(q.shortcut)}</div>`:''}</div>
+     </div>`;}).join('')}`
+   :`<div class="alert" style="margin-top:20px"><b>No detailed review for this attempt.</b> It was stored by an older version of the portal. Future attempts will keep the full question review.</div>`}`;
   bindGo();
   document.getElementById('again').addEventListener('click',()=>{
-    const label=r.label;
-    if(label.startsWith('Mock ')){ const n=label.replace('Mock ',''); startQuiz(MOCKS[n]||[],label,60); }
-    else startQuiz(r.rows.map(x=>x.q.id),label,Math.max(5,r.rows.length));
+    const match=(r.label||'').match(/^Mock\s+(\d+)/);
+    if(match && MOCKS[match[1]] && !mockMeta(match[1]).archived){
+      startQuiz(MOCKS[match[1]], 'Mock '+match[1], mockMinutes(match[1]), 'mock');
+    } else if(rows.length){
+      startQuiz(rows.map(x=>x.q.id), r.label, Math.max(5,rows.length), 'practice');
+    } else {
+      toast('This legacy attempt has no stored question list to retake.');
+    }
   });
+}
+function updateHistoryNav(){
+  const el=document.getElementById('nav-history');
+  if(el) el.textContent=String((prog.attempts||[]).length);
+}
+function renderHistory(){
+  const attempts=(prog.attempts||[]).slice().reverse();
+  if(!attempts.length){
+    view.innerHTML=`<div class="empty"><h1>No attempts yet</h1><p>Take a mock or a practice set to unlock progress analysis.</p><div class="btn-row" style="justify-content:center"><a class="btn" href="#/mocks">Take a mock</a><a class="btn ghost" href="#/practice">Practice bank</a></div></div>`;
+    return;
+  }
+  const scored=attempts.filter(a=>Number.isFinite(Number(a.score)) && Number(a.total)>0);
+  const fullScored=scored.filter(a=>Number(a.total)>=60);
+  const bestFull=fullScored.length?Math.max(...fullScored.map(a=>Math.max(0,Number(a.score)/Number(a.total)*100))):null;
+  const fullCount=attempts.filter(a=>Number(a.total)>=60).length;
+  const accs=attempts.map(a=>Number(a.accuracy)).filter(n=>Number.isFinite(n));
+  const avgAcc=accs.length?Math.round(accs.reduce((x,y)=>x+y,0)/accs.length):0;
+  const {sectionAgg,topicAgg}=aggregateAttemptStats();
+  const weak=weakTopicsFrom(topicAgg);
+  const unresolvedCount=unresolvedMistakes().length;
+  const sectionRows=Object.keys(SECTION_LABEL).map(sec=>{
+    const agg=sectionAgg[sec]||{correct:0,wrong:0,blank:0,total:0};
+    const attempted=agg.correct+agg.wrong;
+    const accuracy=attempted?Math.round(agg.correct/attempted*100):0;
+    return {sec,agg,accuracy,attempted};
+  }).filter(x=>x.attempted>0);
+  view.innerHTML=`<div class="eyebrow">Your performance</div><h1>Progress</h1>
+   <p class="subtitle">Every finished attempt is stored in this browser. Export a backup regularly.</p>
+   <div class="grid cols-4" style="margin-bottom:22px">
+     <div class="stat"><b>${attempts.length}</b><span>Attempts</span></div>
+     <div class="stat"><b>${bestFull===null?'—':Math.round(bestFull)+'%'}</b><span>Best full mock</span></div>
+     <div class="stat"><b>${avgAcc}%</b><span>Average accuracy</span></div>
+     <div class="stat"><b>${fullCount}</b><span>Full-length attempts</span></div>
+   </div>
+   <div class="btn-row" style="margin-bottom:14px"><a class="btn secondary" href="#/mistakes">Mistake notebook (${unresolvedCount})</a><a class="btn ghost" href="#/mocks">Take another mock</a></div>
+   ${sectionRows.length?`<h2>Section accuracy</h2><div class="card">${sectionRows.map(row=>`
+     <div class="bar-row"><div class="bar-label"><span>${esc(SECTION_LABEL[row.sec]||row.sec)}</span><b>${row.accuracy}%</b></div>
+     <div class="progress-track"><div class="progress-fill" style="width:${row.accuracy}%"></div></div>
+     <div class="bar-note">${row.agg.correct} correct · ${row.agg.wrong} wrong · ${row.agg.blank} blank</div></div>`).join('')}</div>`:''}
+   ${weak.length?`<h2>Weakest topics</h2>
+     <div class="card"><div class="weak-list">${weak.map(w=>`<div class="weak-row"><div><b>${esc(w.topic)}</b><span>${w.answered} answered · ${w.total} in sets</span></div><div class="weak-right"><span class="badge ${w.accuracy<50?'difficult':w.accuracy<75?'moderate':'easy'}">${w.accuracy}%</span><button class="btn small ghost" data-topic="${esc(w.topic)}">Practice</button></div></div>`).join('')}</div>
+     <div class="btn-row" style="margin-top:12px"><button class="btn" id="weakSet">Practice weakest 20</button></div></div>`:''}
+   <h2>Attempt history</h2>
+   <div class="card table-wrap"><table class="data-table history-table"><thead><tr><th>Date</th><th>Test</th><th>Type</th><th>Score</th><th>Accuracy</th><th></th></tr></thead><tbody>
+   ${attempts.map(a=>`<tr><td>${esc(a.date||(a.at||'').slice(0,10))}</td><td>${esc(a.label)}</td><td><span class="badge ${a.kind==='mock'?'official':''}">${esc(a.kind||'practice')}</span></td><td>${Number(a.score||0).toFixed(2)} / ${Number(a.total)||0}</td><td>${Number(a.accuracy)||0}%</td><td><a href="#/result/${encodeURIComponent(a.id)}">Review →</a></td></tr>`).join('')}
+   </tbody></table></div>`;
+  view.querySelectorAll('[data-topic]').forEach(b=>b.addEventListener('click',()=>{
+    pf.section='All'; pf.topic=b.dataset.topic; pf.q=''; shown=30; expanded.clear(); navigate('#/practice');
+  }));
+  const weakBtn=document.getElementById('weakSet');
+  if(weakBtn) weakBtn.addEventListener('click',()=>startWeakPractice(weak.map(w=>w.topic)));
+}
+function renderMistakes(){
+  const all=mistakeEntries();
+  const unresolved=all.filter(e=>!e.isResolved);
+  const resolved=all.filter(e=>e.isResolved);
+  const list=mistakeFilter==='resolved'?resolved:(mistakeFilter==='all'?all:unresolved);
+  if(!all.length){
+    view.innerHTML=`<div class="empty"><h1>No mistakes recorded yet</h1><p>Wrong, blank and flagged questions from finished attempts appear here. Older attempts only stored a score, so they cannot be listed.</p><div class="btn-row" style="justify-content:center"><a class="btn" href="#/mocks">Take a mock</a><a class="btn ghost" href="#/practice">Practice bank</a></div></div>`;
+    return;
+  }
+  const tabs=[
+    {key:'unresolved', label:`Unresolved (${unresolved.length})`},
+    {key:'resolved', label:`Resolved (${resolved.length})`},
+    {key:'all', label:`All (${all.length})`}
+  ];
+  view.innerHTML=`<div class="eyebrow">Review loop</div><h1>Mistake Notebook</h1>
+   <p class="subtitle">Wrong, blank and flagged questions from your finished attempts. Mark a question resolved only when you can explain the mistake.</p>
+   <div class="grid cols-3" style="margin-bottom:18px">
+     <div class="stat"><b>${unresolved.length}</b><span>Unresolved</span></div>
+     <div class="stat"><b>${resolved.length}</b><span>Resolved</span></div>
+     <div class="stat"><b>${all.length}</b><span>Unique questions</span></div>
+   </div>
+   <div class="btn-row" style="margin-bottom:12px">
+     ${tabs.map(t=>`<button class="btn small ${mistakeFilter===t.key?'':'ghost'}" data-mfilter="${t.key}">${t.label}</button>`).join('')}
+   </div>
+   <div class="btn-row" style="margin-bottom:14px">
+     <button class="btn" id="retryMistakes" ${unresolved.length?'':'disabled'}>Retry unresolved (${Math.min(20,unresolved.length)})</button>
+     <a class="btn ghost" href="#/history">Progress</a>
+   </div>
+   ${list.length?list.map(e=>{
+     const reasons=[
+       e.wrong?`<span class="badge difficult">wrong ×${e.wrong}</span>`:'',
+       e.blank?`<span class="badge moderate">blank ×${e.blank}</span>`:'',
+       e.flagged?`<span class="badge memory">flagged ×${e.flagged}</span>`:''
+     ].join('');
+     return `<div class="mistake-row ${e.isResolved?'resolved':''}">
+       <div class="q-meta"><span class="q-id">${esc(e.id)}</span><span>${esc(SECTION_LABEL[e.q.section]||e.q.section)}</span><span>${esc(e.q.topic)}</span>${originBadge(e.q)}${badge(e.q.difficulty)}${reasons}</div>
+       <div class="q-stem">${esc((e.q.stem||'').slice(0,260))}${(e.q.stem||'').length>260?'…':''}</div>
+       <div class="mistake-foot"><span>Last seen: <b>${esc(e.lastLabel)}</b> · ${formatWhen(e.lastAt)}</span>
+         <div class="btn-row"><a class="btn small ghost" href="#/question/${encodeURIComponent(e.id)}">Review</a>
+         <button class="btn small ${e.isResolved?'ghost':'secondary'}" data-resolve="${esc(e.id)}">${e.isResolved?'Unresolve':'Mark resolved'}</button></div></div>
+     </div>`;
+   }).join(''):`<div class="empty">${mistakeFilter==='resolved'?'No resolved questions yet.':'Nothing in this filter.'}</div>`}`;
+  view.querySelectorAll('[data-mfilter]').forEach(b=>b.addEventListener('click',()=>{
+    mistakeFilter=b.dataset.mfilter; renderMistakes();
+  }));
+  view.querySelectorAll('[data-resolve]').forEach(b=>b.addEventListener('click',()=>{
+    const id=b.dataset.resolve;
+    if(prog.resolved[id]) delete prog.resolved[id];
+    else prog.resolved[id]=new Date().toISOString();
+    saveProgress(); updateMistakeNav(); renderMistakes();
+    toast(prog.resolved[id]?'Marked resolved.':'Returned to unresolved.');
+  }));
+  const retry=document.getElementById('retryMistakes');
+  if(retry) retry.addEventListener('click',()=>{
+    const ids=unresolved.slice(0,20).map(e=>e.id);
+    if(!ids.length) return toast('No unresolved mistakes.');
+    startQuiz(ids,'Mistakes · '+ids.length+' Q',Math.max(5,ids.length),'practice');
+  });
+}
+function startWeakPractice(topics){
+  const set=new Set(topics);
+  const pool=practicePool().filter(q=>set.has(q.topic));
+  const unseen=pool.filter(q=>!prog.answers[q.id]);
+  const seen=pool.filter(q=>prog.answers[q.id]);
+  const shuffle=arr=>{for(let i=arr.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[arr[i],arr[j]]=[arr[j],arr[i]];}return arr;};
+  const ids=shuffle(unseen).concat(shuffle(seen)).slice(0,20).map(q=>q.id);
+  if(ids.length<2) return toast('Not enough questions in those topics yet. Try another set first.');
+  startQuiz(ids,'Weak areas · '+ids.length+' Q',ids.length,'practice');
 }
 
 /* ---------------- boot ---------------- */
 document.getElementById('nav-material').textContent=String(Object.keys(DOCS).length);
-document.getElementById('nav-mocks').textContent=String(Object.keys(MOCKS).length);
-document.getElementById('nav-practice').textContent=BANK.length.toLocaleString();
+document.getElementById('nav-mocks').textContent=String(activeMockIds().length);
+document.getElementById('nav-practice').textContent=count('uniquePractice',practicePool().length).toLocaleString();
 document.getElementById('sideCountdown').textContent=daysLeft();
 document.getElementById('examPill').textContent=daysLeft();
 document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('sidebar').classList.toggle('open'));
@@ -771,10 +1360,33 @@ importFile.addEventListener('change',()=>{
   importFile.value='';
 });
 document.getElementById('resetProgress').addEventListener('click',()=>{
-  if(!confirm('Clear all quiz attempts and question progress stored in this browser?')) return;
-  prog={seen:{},answers:{},flagged:{},attempts:[]}; saveProgress(); applyTheme(); updateProgressNote(); toast('Progress reset.'); route();
+  if(!confirm('Clear all quiz attempts, question progress and any active attempt stored in this browser?')) return;
+  stopTimer(); quiz=null; lastResult=null; pendingResultId=null; clearActiveQuiz();
+  prog={schemaVersion:SCHEMA_VERSION,seen:{},answers:{},flagged:{},attempts:[],resolved:{},dailyHistory:{}};
+  saveProgress(); applyTheme(); updateProgressNote(); updateHistoryNav(); updateMistakeNav(); updateActiveBar(); toast('Progress reset.'); route();
 });
+document.getElementById('activeResume').addEventListener('click',()=>navigate('#/quiz'));
+document.getElementById('activeSubmit').addEventListener('click',requestSubmit);
+document.getElementById('cancelSubmit').addEventListener('click',()=>{
+  const dlg=document.getElementById('submitDialog');
+  if(dlg && dlg.close) dlg.close();
+});
+document.getElementById('confirmSubmit').addEventListener('click',()=>{
+  const dlg=document.getElementById('submitDialog');
+  if(dlg && dlg.close) dlg.close();
+  finishQuiz(false);
+});
+window.addEventListener('beforeunload',e=>{
+  if(quiz){ e.preventDefault(); e.returnValue=''; }
+});
+const startHash=location.hash;
 applyTheme();
 updateProgressNote();
+updateHistoryNav();
+updateMistakeNav();
+restoreActiveQuiz();
 route();
+if(pendingResultId && (startHash==='' || startHash==='#/' || startHash==='#/quiz')){
+  navigate('#/result/'+encodeURIComponent(pendingResultId));
+}
 })();
