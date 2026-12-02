@@ -297,12 +297,13 @@ def main() -> int:
         mock_no = meta.get("mock")
         if not mock_no:
             continue
-        prefix = meta.get("id_prefix") or f"TIME{mock_no}"
-        # Re-import from the source JSON so corrections propagate without
-        # leaving stale TIME questions behind.
-        bank = [q for q in bank if not q.get("id", "").startswith(prefix)]
-        bank.extend(source["questions"])
+        # Re-import from the source JSON so corrections propagate. Remove the
+        # exact IDs this source previously owned; using a broad prefix here can
+        # collide with a later TIME test (e.g. TIME vs TIME39).
         ids = source.get("ids") or [q["id"] for q in source["questions"]]
+        old_ids = set(ids)
+        bank = [q for q in bank if q.get("id", "") not in old_ids]
+        bank.extend(source["questions"])
         mocks[str(mock_no)] = list(ids)
         time_sources.append(source)
 
