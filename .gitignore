@@ -1,0 +1,10 @@
+# Local browser/scraping artifacts
+.playwright-mcp/
+.time-scrape/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store

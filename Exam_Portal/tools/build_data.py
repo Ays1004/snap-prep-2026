@@ -15,11 +15,14 @@ Run from anywhere:
 """
 from __future__ import annotations
 
+import glob
 import json
 import os
 import re
 from collections import Counter, defaultdict
 from datetime import datetime
+
+from math_text import math_to_text
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
@@ -101,6 +104,8 @@ def origin_for(qid: str) -> str:
         return "third-party-mock"
     if qid.startswith("AT"):
         return "pdf-attached"
+    if qid.startswith("TIME"):
+        return "time-mock"
     return "unknown"
 
 
@@ -176,7 +181,7 @@ def canonical_sort_key(q: dict) -> tuple:
     )
 
 
-def mock_config() -> dict[str, dict]:
+def mock_config(time_sources: list[dict] | None = None) -> dict[str, dict]:
     cfg: dict[str, dict] = {}
     for n in range(1, 21):
         cfg[str(n)] = {
@@ -256,6 +261,25 @@ def mock_config() -> dict[str, dict]:
             "memory": memory,
             "verified": False,
         }
+
+    for source in time_sources or []:
+        meta = source.get("meta", {})
+        mock_no = meta.get("mock")
+        if not mock_no:
+            continue
+        cfg[str(mock_no)] = {
+            "title": meta.get("title", f"TIME Mock Test {mock_no}"),
+            "group": "time",
+            "badge": "TIME",
+            "pattern": meta.get("pattern", "SNAP 2026 · 4 sections"),
+            "year": meta.get("year", 2026),
+            "source": meta.get("source", "TIME"),
+            "sourceUrl": meta.get("url"),
+            "note": meta.get("note", "Third-party TIME mock; answers from TIME solutions."),
+            "memory": False,
+            "verified": False,
+            "flags": meta.get("flags", ["TIME Mock Test"]),
+        }
     return cfg
 
 
@@ -264,8 +288,30 @@ def main() -> int:
     mocks = load_js(BANK_PATH, "SNAP_MOCKS")
     docs = load_js(DOCS_PATH, "SNAP_DOCS")
 
+    time_sources = []
+    for path in sorted(glob.glob(os.path.join(PORTAL, "data", "time_*.json"))):
+        source = json.load(open(path, encoding="utf-8"))
+        if not source.get("questions") or not source.get("meta"):
+            continue
+        meta = source["meta"]
+        mock_no = meta.get("mock")
+        if not mock_no:
+            continue
+        prefix = meta.get("id_prefix") or f"TIME{mock_no}"
+        # Re-import from the source JSON so corrections propagate without
+        # leaving stale TIME questions behind.
+        bank = [q for q in bank if not q.get("id", "").startswith(prefix)]
+        bank.extend(source["questions"])
+        ids = source.get("ids") or [q["id"] for q in source["questions"]]
+        mocks[str(mock_no)] = list(ids)
+        time_sources.append(source)
+
     for q in bank:
         strip_generated_fields(q)
+        q["stem"] = math_to_text(q.get("stem", ""))
+        q["options"] = [math_to_text(o) for o in (q.get("options") or [])]
+        q["explanation"] = math_to_text(q.get("explanation", ""))
+        q["shortcut"] = math_to_text(q.get("shortcut", ""))
         q["origin"] = origin_for(q.get("id", ""))
 
     at32_fixed = fix_at32_sections(bank)
@@ -296,11 +342,13 @@ def main() -> int:
     for mock_no in list(mocks):
         mocks[mock_no] = [qid for qid in mocks[mock_no] if by_id.get(qid, {}).get("quiz_ready")]
 
-    cfg = mock_config()
+    cfg = mock_config(time_sources)
     mock_meta = {}
-    for n in range(1, 38):
+    for n in sorted(int(key) for key in mocks):
         ids = mocks.get(str(n), [])
-        base = cfg[str(n)]
+        base = cfg.get(str(n))
+        if not base:
+            continue
         questions = len(ids)
         minutes = min(60, max(3, questions))
         mock_meta[str(n)] = {

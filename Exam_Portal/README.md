@@ -15,29 +15,29 @@ An **offline, self-contained website** that turns the study workspace into a cli
 | Area | What you can do |
 |---|---|
 | **Dashboard** | Today’s focus: daily 10-question drill, weakest topic and mistake notebook, plus generated stats, next-attempt countdown and progress |
-| **Study Material** | Browse all **268 documents** (265 Markdown + 3 CSV) by workspace folder, filter within a folder and open any file in the reader |
-| **Mock Tests** | **17 active timed sets**: 5 verified PYQ sets (Apti4All), 4 third-party PDF mocks and 8 attached PDF sets. The 20 original mock papers are archived because they do not match the current exam difficulty; their documents remain in Study Material. Every active set has a paper, key, solutions, analysis sheet and a timed quiz with −0.25 marking |
-| **Practice Bank** | **2,458 unique practice questions** with section/topic/difficulty filters, show/hide answers and 20-question timed sets. Paper-only and duplicate copies are hidden automatically |
+| **Study Material** | Browse all **272 documents** (269 Markdown + 3 CSV) by workspace folder, filter within a folder and open any file in the reader |
+| **Mock Tests** | **18 active timed sets**: 1 TIME mock (OMET1002701), 5 verified PYQ sets (Apti4All), 4 third-party PDF mocks and 8 attached PDF sets. The 20 original mock papers are archived because they do not match the current exam difficulty; their documents remain in Study Material. Every active set has a paper, key, solutions, analysis sheet and a timed quiz with −0.25 marking |
+| **Practice Bank** | **2,518 unique practice questions** with section/topic/difficulty filters, show/hide answers and 20-question timed sets. Paper-only and duplicate copies are hidden automatically |
 | **Mistakes** | Wrong, blank and flagged questions collected across attempts; mark resolved, filter and retry unresolved questions |
 | **Progress** | Attempt history, best full-mock score, average accuracy, section accuracy, weakest topics and one-click weak-area practice |
 | **Previous Year Qs** | Honest provenance table: **0 official SIU papers**, **184 verified third-party PYQs**, plus labelled PDF/memory-based sources |
 | **Revision** | All 6 revision documents, section revision maps and the full formula sheet |
 | **Study Planner** | 14-day master plan, checklist, CSV trackers and mock analysis method |
 | **Resources** | Official sources, books, free resources and citation log |
-| **Search** | Search across all 268 documents and 2,458 unique practice questions, with deep links to question pages |
+| **Search** | Search across all 272 documents and 2,518 unique practice questions, with deep links to question pages |
 
 ## Current data
 
 <!-- PORTAL_STATS:START -->
 | Item | Count |
 |---|---:|
-| Questions in the runtime bank | **2,616** |
-| Quiz-ready questions | **2,568** |
-| Unique practice questions | **2,458** |
+| Questions in the runtime bank | **2,676** |
+| Quiz-ready questions | **2,628** |
+| Unique practice questions | **2,518** |
 | Paper-only source questions (hidden from quizzes) | **48** |
 | Duplicate copies (hidden from practice) | **116** |
-| Active timed mock/PDF sets | **17** (20 original mocks archived) |
-| Documents (Markdown + CSV) | **268** (265 Markdown + 3 CSV) |
+| Active timed mock/PDF sets | **18** (20 original mocks archived) |
+| Documents (Markdown + CSV) | **272** (269 Markdown + 3 CSV) |
 | Full 11-part topic notes | **49** |
 | Verified third-party PYQs | **184** |
 | Official SIU PYQs | **0** |
@@ -68,8 +68,8 @@ Exam_Portal/
 │   ├── styles.css
 │   └── app.js
 ├── data/
-│   ├── questions.js        ← 2,616 normalized questions + 37 mock sets (20 archived)
-│   ├── docs.js             ← 268 documents (Markdown + CSV)
+│   ├── questions.js        ← 2,676 normalized questions + 38 mock sets (20 archived)
+│   ├── docs.js             ← 272 documents (Markdown + CSV)
 │   └── meta.js             ← generated counts, provenance and mock metadata
 ├── tools/
 │   ├── build.py            ← rebuild docs + questions + meta, then validate
@@ -90,6 +90,16 @@ That runs `build_docs.py`, `build_data.py` and `validate_data.py`. Use `python3 
 
 `validate_data.py` should report **0 errors**. Warnings are expected for the two five-option PYQ items and the duplicate-stem report.
 
+## Agent skill
+
+Future TIME test imports are documented in:
+
+```text
+.opencode/skills/time-test-extractor/SKILL.md
+```
+
+It covers the authenticated-browser capture, solution-image OCR, answer extraction, math cleanup and the `data/time_*.json` → `Mock_<NN>` import contract.
+
 ## Important notes
 
 - The portal displays the **same** material as the workspace — it does not replace the Markdown files.
@@ -98,6 +108,7 @@ That runs `build_docs.py`, `build_data.py` and `validate_data.py`. Use `python3 
 - **Paper-only questions:** 48 PDF-derived items have no printed options or answer key. They remain visible in their paper documents but are excluded from practice and timed sets. That is why a paper can show more questions than its timed set.
 - **Duplicate copies:** 116 exact-stem copies remain in the data so mock papers keep their original IDs, but they are hidden from the practice listing.
 - **Archived mocks:** the 20 original mock papers (Mocks 1–20) are no longer shown as timed tests because their difficulty does not match the current exam. Their questions remain in the practice bank and their documents remain in Study Material.
+- **TIME mock:** Mock 38 is **TIME Mock Test · OMET1002701**, imported from the user's TIME account on 3 Dec 2026. It follows the SNAP 2026 pattern; questions are transcribed from TIME and answers come from TIME's solution images. It is a third-party mock, not an official SIU paper. The 5 image-based questions are stored in `assets/time/`.
 - The exam pattern shown is the **official SNAP 2026** four-section structure: General English 10, Analytical & Logical Reasoning 20, Quantitative–DI–DS 20, Ethics/Morality/Values 10; 60 questions, 60 minutes; +1 correct, −0.25 wrong.
 
 ---

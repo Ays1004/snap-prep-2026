@@ -13,8 +13,8 @@ This document is the handover/context file for agents and future maintainers. Re
 `Exam_Portal/` is a **zero-install, offline single-page application** for SNAP 2026 preparation. It turns the surrounding `~/Desktop/SNAP` study workspace into a clickable portal:
 
 - Browse study notes and mock papers in an in-app Markdown/CSV reader.
-- Take 17 active timed mock/PDF sets plus custom practice sets, all with negative marking. The 20 original mock papers are archived from the timed catalog because their difficulty does not match the current exam.
-- Practice from a 2,616-question bank with filters.
+- Take 18 active timed mock/PDF sets plus custom practice sets, all with negative marking. The 20 original mock papers are archived from the timed catalog because their difficulty does not match the current exam.
+- Practice from a 2,676-question bank with filters.
 - Review every finished attempt, see section accuracy and weakest topics.
 - Keep progress in the browser and export/import it as JSON.
 - Work entirely from `file://` — no server, build step, network or dependencies at runtime.
@@ -269,7 +269,7 @@ window.SNAP_DOCS = {
 
 - Includes `.md` and `.csv` files outside `Exam_Portal/`.
 - Excludes `.git`, `node_modules`, hidden directories and the portal itself.
-- 268 entries currently: 265 Markdown + 3 CSV.
+- 272 entries currently: 269 Markdown + 3 CSV.
 - `renderDoc()` detects `.csv` and renders a table; Markdown uses `mdToHtml()`.
 
 ### 5.4 Meta counts
@@ -278,16 +278,16 @@ window.SNAP_DOCS = {
 
 ```js
 {
-  bank: 2616,
-  quizReady: 2568,
-  uniquePractice: 2458,
+  bank: 2676,
+  quizReady: 2628,
+  uniquePractice: 2518,
   paperOnly: 48,
   duplicateCopies: 116,
   duplicateGroups: 112,
-  mocks: 37,
-  activeMocks: 17,
+  mocks: 38,
+  activeMocks: 18,
   archivedMocks: 20,
-  docs: 268,
+  docs: 272,
   csvDocuments: 3,
   topicNotes: 49,
   original: 1846,
@@ -296,8 +296,8 @@ window.SNAP_DOCS = {
   memoryBased: 76,
   bySection: { English, LR, Quant, Ethics },
   byDifficulty: { Easy, Moderate, Difficult },
-  byOrigin: { original, pyq-apti4all, pdf-cracku, pdf-attached, third-party-mock },
-  byMockGroup: { original, pdf, verified-pyq, attached }
+  byOrigin: { original, pyq-apti4all, pdf-cracku, pdf-attached, third-party-mock, time-mock },
+  byMockGroup: { original, pdf, verified-pyq, attached, time }
 }
 ```
 
@@ -534,13 +534,13 @@ If today's drill is complete, the dashboard links to its result and offers a ret
 - blockquotes
 - `<details>` / `<summary>` passthrough
 - inline code, bold, italic, links
-- LaTeX-ish `$...$` conversion via `texReadable()`
+- LaTeX-ish conversion via `texReadable()` for `$...$`, `\(...\)`, `\[...\]`
 
 Limitations:
 - nested lists are not supported,
 - table alignment is ignored,
 - heading anchors are not generated,
-- `texReadable()` handles common commands but not `\tfrac`, `\dfrac`, matrices, integrals, etc.,
+- `texReadable()` converts `\frac`, `\dfrac`, `\tfrac`, `\sqrt`, `\overline`, Greek letters and common operators; matrices, integrals and advanced LaTeX are still unsupported,
 - internal `#anchor` fragments are stripped,
 - raw HTML is trusted local content.
 
@@ -620,31 +620,32 @@ They historically patched `app.js`/README and appended to generated JS. The curr
 
 | Item | Count |
 |---|---:|
-| Runtime bank | 2,616 |
-| Quiz-ready | 2,568 |
-| Unique practice | 2,458 |
+| Runtime bank | 2,676 |
+| Quiz-ready | 2,628 |
+| Unique practice | 2,518 |
 | Paper-only | 48 |
 | Duplicate copies | 116 (112 groups) |
-| Active mock/PDF sets | 17 |
+| Active mock/PDF sets | 18 |
 | Archived original mocks | 20 |
-| Documents | 268 (265 Markdown + 3 CSV) |
+| Documents | 272 (269 Markdown + 3 CSV) |
 | Full topic notes | 49 |
 | Original questions | 1,846 |
 | Apti4All verified PYQs | 184 |
 | Official SIU PYQs | 0 |
 | Memory-based questions | 76 |
 
-Sections: English 544, LR 912, Quant 948, Ethics 212.  
-Difficulty: Easy 728, Moderate 1,296, Difficult 592.
+Sections: English 554, LR 932, Quant 968, Ethics 222.  
+Difficulty: Easy 733, Moderate 1,351, Difficult 592.
 
 ### 10.2 Mock groups
 
+- **TIME mock (38):** TIME OMET1002701 on the SNAP 2026 four-section pattern, 60 questions / 60 minutes. Questions transcribed from the user's TIME account; answers from TIME's solution images. Third-party, not official SIU. Five questions have figures under `assets/time/`.
 - **Archived original SNAP 2026 (1–20):** 20 × 60 questions, 60 minutes. Retained in data and documents, but hidden from the timed-test catalog because they do not match the current exam difficulty. Question IDs remain available to old attempts and the practice bank.
 - **Verified PYQ (25–29):** Apti4All; 2024, 2022 and 2023 memory-based sets; 60/60/31/18/15 quiz questions; legacy three-section pattern.
 - **Third-party PDF (21–24):** Cracku 2022–24 and the SIBM Pune mock; 60/58/55/56 quiz questions; unverified.
 - **Attached PDF (30–37):** 2020–2025 PDFs; 55/53/44/55/55/3/32/6 quiz questions; unverified/memory-based.
 
-The mock catalog shows the 17 active sets. Partial sets use one minute per question in the timed runner; full 60-question papers use 60 minutes.
+The mock catalog shows the 18 active sets. Partial sets use one minute per question in the timed runner; full 60-question papers use 60 minutes.
 
 ### 10.3 Provenance rules
 
@@ -759,11 +760,27 @@ Use `SNAP_META.counts` and `SNAP_META.mocks`; do not type numbers into templates
 - CSV trackers render as tables and download.
 - Search finds documents/questions; question results open detail pages.
 - Practice bank hides paper-only/duplicate questions.
-- Mock catalog shows 17 active sets; Mocks 1–20 are absent from the catalog but their documents remain in Study Material.
+- Mock catalog shows 18 active sets; Mocks 1–20 are absent from the catalog but their documents remain in Study Material.
 - Mock 35 shows 3 quiz questions / 3 minutes; Mock 27 shows 31 / 31.
 - Dashboard shows Daily drill, weakest topic and Mistake notebook; Mistakes nav count updates after resolving.
 - Mobile 390px: sidebar, quiz, active bar, tables.
 - Dark mode: badges, progress bars, dialog, active bar.
+
+---
+
+## 13.5 TIME extraction skill
+
+A project skill for future TIME imports lives at:
+
+```text
+.opencode/skills/time-test-extractor/SKILL.md
+```
+
+It documents the authenticated-browser workflow, the `get-test-details` and
+`report/solutions` endpoints, solution-image OCR, math cleanup, and the
+`data/time_*.json` → `Mock_<NN>` import contract. Start there before scraping
+another TIME test; it exists so the next agent does not rediscover the API or
+recreate the fraction/OCR handling.
 
 ---
 
@@ -801,6 +818,11 @@ When adding these, preserve the no-dependency/offline design and the provenance 
 
 ## 16. Change log
 
+- **3 Dec 2026** — imported **TIME Mock Test · OMET1002701** as Mock 38:
+  - 60 questions across the four SNAP sections, 60 minutes;
+  - answers and explanations from TIME solution images;
+  - five figure-based questions stored under `Exam_Portal/assets/time/`;
+  - new `TIME` provenance badge and mock group; source JSON at `data/time_omet1002701.json`.
 - **3 Dec 2026** — Final 10-day coach:
   - mistake notebook derived from attempt rows, with resolve/unresolve, filters and retry;
   - stable date-seeded 10-question daily drill, completion history and streak;
@@ -812,7 +834,7 @@ When adding these, preserve the no-dependency/offline design and the provenance 
   - normalized question bank with `quiz_ready`, `origin`, `duplicate_of`, `warnings`;
   - fixed AT32 sections/topics;
   - generated `meta.js` and computed counts;
-  - 268 docs including 3 CSV trackers;
+  - 272 docs including 3 CSV trackers;
   - data-driven mock catalog and corrected PYQ provenance page;
   - active-attempt persistence, global timer, resume bar, submit dialog;
   - permanent attempt history, section/topic analytics, weakest-20 practice;

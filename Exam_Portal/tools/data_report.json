@@ -1,16 +1,16 @@
 {
-  "builtAt": "2026-12-03T02:46:47+05:30",
+  "builtAt": "2026-12-03T03:27:51+05:30",
   "counts": {
-    "bank": 2616,
-    "quizReady": 2568,
-    "uniquePractice": 2458,
+    "bank": 2676,
+    "quizReady": 2628,
+    "uniquePractice": 2518,
     "paperOnly": 48,
     "duplicateCopies": 116,
     "duplicateGroups": 112,
-    "mocks": 37,
-    "activeMocks": 17,
+    "mocks": 38,
+    "activeMocks": 18,
     "archivedMocks": 20,
-    "docs": 268,
+    "docs": 272,
     "csvDocuments": 3,
     "topicNotes": 49,
     "original": 1846,
@@ -18,28 +18,30 @@
     "officialPyq": 0,
     "memoryBased": 76,
     "bySection": {
-      "English": 544,
-      "Ethics": 212,
-      "LR": 912,
-      "Quant": 948
+      "English": 554,
+      "Ethics": 222,
+      "LR": 932,
+      "Quant": 968
     },
     "byDifficulty": {
-      "Easy": 728,
+      "Easy": 733,
       "Difficult": 592,
-      "Moderate": 1296
+      "Moderate": 1351
     },
     "byOrigin": {
       "original": 1846,
       "pdf-cracku": 180,
       "third-party-mock": 59,
       "pyq-apti4all": 184,
-      "pdf-attached": 347
+      "pdf-attached": 347,
+      "time-mock": 60
     },
     "byMockGroup": {
       "original": 1200,
       "pdf": 229,
       "verified-pyq": 184,
-      "attached": 303
+      "attached": 303,
+      "time": 60
     }
   },
   "at32_sections_fixed": 0,
@@ -588,6 +590,7 @@
     "34": 55,
     "35": 3,
     "36": 32,
-    "37": 6
+    "37": 6,
+    "38": 60
   }
 }

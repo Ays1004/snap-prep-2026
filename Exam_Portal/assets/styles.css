@@ -114,6 +114,7 @@ p{margin:0 0 12px}
 .q-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-bottom:8px}
 .q-id{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--brand);font-weight:700}
 .q-stem{white-space:pre-wrap;font-size:14px;margin-bottom:10px}
+.q-image{display:block;max-width:100%;height:auto;margin:10px 0;padding:6px;background:#fff;border:1px solid var(--line);border-radius:8px}
 .opts{margin:8px 0 0;padding-left:0;list-style:none}
 .opts li{padding:5px 8px;border-radius:7px;font-size:13px}
 .opts li.correct{background:#dcfce7;color:#166534;font-weight:600}
@@ -199,6 +200,7 @@ p{margin:0 0 12px}
 .badge.pdf{background:#e0f2fe;color:#0369a1}
 .badge.memory{background:#fef3c7;color:#b45309}
 .badge.mock{background:#f1f5f9;color:#475569}
+.badge.time{background:#fce7f3;color:#be185d}
 .badge.original{background:var(--brand-soft);color:var(--brand)}
 .bar-row{margin:14px 0}
 .bar-label{display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px}
@@ -234,6 +236,7 @@ body.dark .badge.pyq{background:#064e3b;color:#a7f3d0}
 body.dark .badge.pdf{background:#0c4a6e;color:#bae6fd}
 body.dark .badge.memory{background:#78350f;color:#fde68a}
 body.dark .badge.mock{background:#334155;color:#cbd5e1}
+body.dark .badge.time{background:#831843;color:#fbcfe8}
 body.dark .badge.original{background:#312e81;color:#c7d2fe}
 body.dark .active-bar{background:#1e293b}
 body.dark .dialog{background:#1e293b}

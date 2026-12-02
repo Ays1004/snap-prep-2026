@@ -58,6 +58,8 @@ def origin_for(qid: str) -> str:
         return "third-party-mock"
     if qid.startswith("AT"):
         return "pdf-attached"
+    if qid.startswith("TIME"):
+        return "time-mock"
     return "unknown"
 
 

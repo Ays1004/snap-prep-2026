@@ -23,6 +23,7 @@ const QKEY = 'snapPortal.activeQuiz.v1';
 const SCHEMA_VERSION = 2;
 
 const MOCK_GROUP_INFO = [
+  {key:'time', title:'TIME mock tests', desc:'Imported from TIME (time4education.com) on 3 Dec 2026. Third-party mocks on the SNAP pattern; answers come from TIME solutions. Labelled TIME Mock Test.'},
   {key:'verified-pyq', title:'Verified PYQ sets — Apti4All', desc:'Real previous-year questions imported from the named Apti4All archive. The 2023 sets are memory-based. These follow the older three-section pattern — use them for practice, not as 2026 simulations.'},
   {key:'pdf', title:'Third-party PDF mocks', desc:'Papers transcribed from third-party PDFs. Unverified, and not official SIU papers. The SIBM Pune set is a mock, not a PYQ.'},
   {key:'attached', title:'Attached PDF sets (30–37)', desc:'Eight PDFs added on 30 Nov 2026. These are third-party or memory-based; questions without printed options are paper-only and excluded from timed sets.'}
@@ -31,7 +32,8 @@ const ORIGIN_INFO = {
   'pyq-apti4all':{label:'PYQ', cls:'pyq'},
   'pdf-cracku':{label:'PDF PYQ', cls:'pdf'},
   'pdf-attached':{label:'PDF', cls:'pdf'},
-  'third-party-mock':{label:'MOCK', cls:'mock'}
+  'third-party-mock':{label:'MOCK', cls:'mock'},
+  'time-mock':{label:'TIME', cls:'time'}
 };
 
 function obj(o){ return (o && typeof o==='object' && !Array.isArray(o)) ? o : {}; }
@@ -165,6 +167,10 @@ function originBadge(q){
   const info=ORIGIN_INFO[q.origin];
   if(!info) return '';
   return `<span class="badge ${info.cls}">${info.label}</span>`;
+}
+function questionImage(q){
+  if(!q || !q.image) return '';
+  return `<img class="q-image" src="${esc(q.image)}" alt="Question figure" loading="lazy">`;
 }
 function mockMeta(n){
   const key=String(n);
@@ -353,21 +359,87 @@ function formatWhen(at){
 }
 
 /* ---------------- markdown (lightweight, offline) ---------------- */
-function texReadable(s){
-  return s.replace(/\$([^$]+)\$/g, (m, inner)=>{
-    let x=inner;
-    x=x.replace(/\\times/g,'×').replace(/\\div/g,'÷').replace(/\\pm/g,'±').replace(/\\cdot/g,'·')
-       .replace(/\\Rightarrow/g,'⇒').replace(/\\iff/g,'⇔').replace(/\\ne/g,'≠')
-       .replace(/\\le/g,'≤').replace(/\\ge/g,'≥').replace(/\\pi/g,'π')
-       .replace(/\\frac\{([^}]*)\}\{([^}]*)\}/g,'($1/$2)')
-       .replace(/\\sqrt\{([^}]*)\}/g,'√($1)')
-       .replace(/\\text\{([^}]*)\}/g,'$1')
-       .replace(/\\alpha/g,'α').replace(/\\beta/g,'β').replace(/\\Sigma/g,'Σ').replace(/\\Delta/g,'Δ')
-       .replace(/\\circ/g,'°').replace(/\\%\{?\}?/g,'%')
-       .replace(/\\left|\\right/g,'').replace(/\\([{}])/g,'$1').replace(/\\,/g,' ');
+function mathToText(input){
+  const s=String(input||'');
+  const C={
+    times:'×',div:'÷',pm:'±',cdot:'·',approx:'≈',ne:'≠',le:'≤',ge:'≥',
+    pi:'π',theta:'θ',alpha:'α',beta:'β',Sigma:'Σ',Delta:'Δ',circ:'°',
+    log:'log',sin:'sin',cos:'cos',tan:'tan',cot:'cot',sec:'sec',csc:'csc',
+    Rightarrow:'⇒',iff:'⇔',quad:' ',qquad:'  '
+  };
+  const E={'%':'%','$':'$','_':'_','&':'&','#':'#','{':'{','}':'}',' ':' ',',':' ',';':' ','!':' '};
+  const readGroup=(str,i)=>{
+    while(i<str.length && /\s/.test(str[i])) i++;
+    if(i>=str.length || str[i]!=='{') return ['',i];
+    let depth=0,start=i+1;
+    for(let j=i;j<str.length;j++){
+      if(str[j]==='{') depth++;
+      else if(str[j]==='}'){ depth--; if(depth===0) return [str.slice(start,j),j+1]; }
+    }
+    return [str.slice(start),str.length];
+  };
+  const readBracket=(str,i)=>{
+    while(i<str.length && /\s/.test(str[i])) i++;
+    if(i>=str.length || str[i]!=='[') return ['',i];
+    const end=str.indexOf(']',i+1);
+    return end<0?['',i]:[str.slice(i+1,end),end+1];
+  };
+  const wrapFrac=x=>{
+    x=String(x||'').trim();
+    if(!x) return '';
+    if(/[+\-=\/]/.test(x) && !(x.startsWith('(')&&x.endsWith(')'))) return '('+x+')';
     return x;
-  });
+  };
+  const fmtFrac=(num,den)=>{
+    num=wrapFrac(num); den=wrapFrac(den);
+    return den?num+'/'+den:num;
+  };
+  let out='', i=0;
+  while(i<s.length){
+    if(s.startsWith('\\frac',i)||s.startsWith('\\dfrac',i)||s.startsWith('\\tfrac',i)){
+      const cmdLen=s.startsWith('\\frac',i)?5:6;
+      let j=i+cmdLen;
+      let g=readGroup(s,j); const num=g[0]; j=g[1];
+      g=readGroup(s,j); const den=g[0]; j=g[1];
+      out+=fmtFrac(mathToText(num),mathToText(den)); i=j; continue;
+    }
+    if(s.startsWith('\\sqrt',i)){
+      let j=i+5, index='';
+      if(s[j]==='['){ const b=readBracket(s,j); index=b[0]; j=b[1]; }
+      const g=readGroup(s,j); const body=mathToText(g[0]); j=g[1];
+      out+=index?('√['+index+']('+body+')'):('√('+body+')'); i=j; continue;
+    }
+    if(s.startsWith('\\overline',i)){
+      const g=readGroup(s,i+9); const body=mathToText(g[0]);
+      out+=[...body].map(ch=>ch+'\u0305').join(''); i=g[1]; continue;
+    }
+    const word=s.slice(i).match(/^\\([a-zA-Z]+)/);
+    if(word && ['\\text','\\mathrm','\\mathbf','\\operatorname'].includes(word[0])){
+      const g=readGroup(s,i+word[0].length);
+      out+=mathToText(g[0]); i=g[1]; continue;
+    }
+    if(s.startsWith('\\left',i)||s.startsWith('\\right',i)){
+      i+=s.startsWith('\\left',i)?5:6; continue;
+    }
+    if(s.startsWith('\\(',i)||s.startsWith('\\)',i)||s.startsWith('\\[',i)||s.startsWith('\\]',i)){
+      i+=2; continue;
+    }
+    if(s[i]==='\\'){
+      if(s[i+1]==='\\'){ out+='\n'; i+=2; continue; }
+      if(word){
+        const cmd=word[1]; i+=word[0].length;
+        if(C[cmd]!==undefined) out+=C[cmd];
+        continue;
+      }
+      if(i+1<s.length){ const c=s[i+1]; out+=(E[c]!==undefined?E[c]:c); i+=2; continue; }
+      i++; continue;
+    }
+    if(s[i]==='$'){ i++; continue; }
+    out+=s[i]; i++;
+  }
+  return out.replace(/[{}]/g,'').replace(/\u00a0/g,' ').replace(/[ \t]{2,}/g,' ');
 }
+function texReadable(s){ return mathToText(s); }
 function inline(s, base){
   let out = texReadable(s);
   out = out.replace(/`([^`]+)`/g, '<code>$1</code>');
@@ -792,6 +864,7 @@ function qItem(q){
   return `<div class="q-item" data-id="${q.id}">
     <div class="q-meta"><span class="q-id">${q.id}</span><span>${esc(q.topic)}</span>${originBadge(q)}${badge(q.difficulty)}<span>~${q.time}s</span>${seen?'<span class="badge official">seen</span>':''}</div>
     <div class="q-stem">${esc(q.stem)}</div>
+    ${questionImage(q)}
     <ul class="opts">${q.options.map((o,k)=>`<li>${esc(o)}</li>`).join('')}</ul>
     <div class="btn-row" style="margin-top:10px"><button class="btn small secondary" data-answer="${q.id}">${open?'Hide answer':'Show answer'}</button></div>
     ${open?`<div class="answer-box"><b>${answer?'Answer ('+esc(answer.charAt(1))+')':'Answer not available'}</b>${answer?' — '+esc(q.explanation):' — this source item has no printed answer/options and is shown for reference only.'}${q.shortcut?`<div class="shortcut">Shortcut: ${esc(q.shortcut)}</div>`:''}</div>`:''}
@@ -814,6 +887,7 @@ function renderQuestion(id){
     <div class="q-item">
       <div class="q-meta"><span class="q-id">${esc(q.id)}</span><span>${esc(SECTION_LABEL[q.section]||q.section)}</span><span>${esc(q.topic)}</span>${originBadge(q)}${badge(q.difficulty)}<span>~${q.time}s</span></div>
       <div class="q-stem">${esc(q.stem)}</div>
+      ${questionImage(q)}
       <ul class="opts">${q.options.map((o,i)=>`<li class="${i===q.answer?'correct':''}">${esc(o)}</li>`).join('')}</ul>
       <div class="answer-box"><b>${answer?'Answer ('+esc(answer.charAt(1))+')':'Answer not available'}</b>${answer?' — '+esc(q.explanation):' — this source item has no printed answer/options and is shown for reference only.'}${q.shortcut?`<div class="shortcut">Shortcut: ${esc(q.shortcut)}</div>`:''}</div>
       <div class="btn-row" style="margin-top:12px">
@@ -1055,6 +1129,7 @@ function renderQuiz(){
       <div class="quiz-head"><div><b>Question ${idx+1} of ${n}</b> · ${esc(q.topic)} ${originBadge(q)} ${badge(q.difficulty)}</div><div class="timer ${remaining<300?'danger':''}" id="timer">${fmtTime(remaining)}</div></div>
       <div class="qnav">${nav}</div>
       <div class="q-stem">${esc(q.stem)}</div>
+      ${questionImage(q)}
       <div class="quiz-options">${q.options.map((o,k)=>`<button class="quiz-opt ${quiz.answers[q.id]===k?'selected':''}" data-opt="${k}">${esc(o)}</button>`).join('')}</div>
       <div class="btn-row">
         <button class="btn ghost small" id="prevQ" ${idx===0?'disabled':''}>← Previous</button>
@@ -1192,6 +1267,7 @@ function renderResult(id){
    ${rows.map((row,k)=>{const q=row.q; const ok=row.ok; const blank=row.a===undefined;
      return `<div class="q-item"><div class="q-meta"><span class="q-id">Q${k+1} · ${q.id}</span><span>${esc(q.topic)}</span>${badge(q.difficulty)}<span class="badge ${ok?'official':'unverified'}">${blank?'blank':ok?'correct':'wrong'}</span></div>
       <div class="q-stem">${esc(q.stem)}</div>
+      ${questionImage(q)}
       <ul class="opts">${q.options.map((o,i)=>`<li class="${i===q.answer?'correct':(i===row.a?'wrong':'')}">${esc(o)}</li>`).join('')}</ul>
       <div class="answer-box"><b>Answer: ${esc(q.options[q.answer]||'unavailable')}</b> — ${esc(q.explanation)}${q.shortcut?`<div class="shortcut">Shortcut: ${esc(q.shortcut)}</div>`:''}</div>
      </div>`;}).join('')}`
