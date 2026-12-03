@@ -31,6 +31,8 @@ BANK_PATH = os.path.join(PORTAL, "data", "questions.js")
 DOCS_PATH = os.path.join(PORTAL, "data", "docs.js")
 META_PATH = os.path.join(PORTAL, "data", "meta.js")
 REPORT_PATH = os.path.join(HERE, "data_report.json")
+ARCHIVE_PATH = os.path.join(PORTAL, "data", "archived_original_mocks.json")
+CLEANUP_PATH = os.path.join(PORTAL, "data", "bank_cleanup.json")
 
 PLACEHOLDERS = ("[no options printed", "[image-based")
 VALID_SECTIONS = {"English", "LR", "Quant", "Ethics"}
@@ -307,6 +309,59 @@ def main() -> int:
         mocks[str(mock_no)] = list(ids)
         time_sources.append(source)
 
+    # The 20 original mocks are archived as documents only. Their 1,200
+    # questions are removed from the runtime bank so practice does not serve
+    # retired, off-difficulty material.
+    archived_ids = set()
+    archived_mock_numbers = []
+    if os.path.exists(ARCHIVE_PATH):
+        archive = json.load(open(ARCHIVE_PATH, encoding="utf-8"))
+        archived_ids = set(archive.get("ids", []))
+        archived_mock_numbers = list(archive.get("mocks", []))
+        for mock_no in archived_mock_numbers:
+            mocks.pop(str(mock_no), None)
+    if archived_ids:
+        bank = [q for q in bank if q.get("id") not in archived_ids]
+
+    # Remove broken non-TIME PDF-derived items from the runtime bank. The
+    # manifest keeps the removal idempotent and prevents a source rebuild from
+    # silently reintroducing an item that has no options or answer key. A
+    # five-option item is normalized to four when the fifth option is not the
+    # answer; otherwise it is removed. TIME questions are never modified here.
+    cleanup = {}
+    if os.path.exists(CLEANUP_PATH):
+        cleanup = json.load(open(CLEANUP_PATH, encoding="utf-8"))
+    removed_manifest = set(cleanup.get("removed_broken_pdf", {}))
+    trimmed_manifest = set(cleanup.get("five_option_trimmed", []))
+    bank_ids = {q.get("id") for q in bank}
+    removed_ids = set(removed_manifest)
+    trimmed_ids = trimmed_manifest & bank_ids
+    for q in bank:
+        qid = q.get("id", "")
+        if qid.startswith("TIME"):
+            continue
+        if qid in removed_manifest:
+            continue
+        opts = q.get("options") or []
+        ans = q.get("answer")
+        valid_answer = (isinstance(ans, int) and not isinstance(ans, bool) and 0 <= ans <= 3)
+        was_five = len(opts) == 5 and valid_answer
+        if was_five:
+            q["options"] = opts[:4]
+            opts = q["options"]
+        if (was_five or qid in trimmed_manifest) and len(opts) == 4 and valid_answer:
+            q["warnings"] = ["five-option-trimmed"]
+            trimmed_ids.add(qid)
+        if (len(opts) != 4 or not valid_answer
+                or any(any(p in str(o).lower() for p in PLACEHOLDERS) for o in opts)
+                or not (q.get("stem") or "").strip()):
+            removed_ids.add(qid)
+    trimmed_ids -= removed_ids
+    if removed_ids:
+        bank = [q for q in bank if q.get("id") not in removed_ids]
+        for mock_no in list(mocks):
+            mocks[mock_no] = [qid for qid in mocks[mock_no] if qid not in removed_ids]
+
     for q in bank:
         strip_generated_fields(q)
         q["stem"] = math_to_text(q.get("stem", ""))
@@ -320,7 +375,9 @@ def main() -> int:
     by_id = {q["id"]: q for q in bank}
     for q in bank:
         q["quiz_ready"] = quiz_ready(q)
-        if q["quiz_ready"] and len(q["options"]) == 5:
+        if q["id"] in trimmed_ids:
+            q["warnings"] = ["five-option-trimmed"]
+        elif q["quiz_ready"] and len(q["options"]) == 5:
             q["warnings"] = ["five-option"]
 
     # Mark duplicate copies for the practice listing. They stay in the bank
@@ -384,6 +441,9 @@ def main() -> int:
             "mocks": len(mock_meta),
             "activeMocks": sum(1 for m in mock_meta.values() if not m.get("archived")),
             "archivedMocks": sum(1 for m in mock_meta.values() if m.get("archived")),
+            "archivedOriginalMocks": len(archived_mock_numbers),
+            "archivedOriginalQuestions": len(archived_ids),
+            "brokenPdfRemoved": len(removed_ids),
             "docs": len(docs),
             "csvDocuments": sum(1 for p in docs if p.lower().endswith(".csv")),
             "topicNotes": sum(1 for t in docs.values() if "## 1. Concept" in t),
@@ -423,6 +483,10 @@ def main() -> int:
         "builtAt": meta["builtAt"],
         "counts": meta["counts"],
         "at32_sections_fixed": at32_fixed,
+        "archived_mock_questions_removed": len(archived_ids),
+        "broken_pdf_questions_removed": len(removed_ids),
+        "broken_pdf_removed_ids": sorted(removed_ids),
+        "five_option_trimmed": sorted(trimmed_ids),
         "paper_only_ids": [q["id"] for q in bank if not q["quiz_ready"]],
         "five_option_ids": [q["id"] for q in bank if q.get("warnings")],
         "duplicate_groups": {k: [q["id"] for q in v] for k, v in duplicate_groups.items()},

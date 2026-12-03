@@ -22,6 +22,8 @@ PORTAL = os.path.join(ROOT, "Exam_Portal")
 BANK_PATH = os.path.join(PORTAL, "data", "questions.js")
 DOCS_PATH = os.path.join(PORTAL, "data", "docs.js")
 APP_PATH = os.path.join(PORTAL, "assets", "app.js")
+ARCHIVE_PATH = os.path.join(PORTAL, "data", "archived_original_mocks.json")
+CLEANUP_PATH = os.path.join(PORTAL, "data", "bank_cleanup.json")
 
 VALID_SECTIONS = {"English", "LR", "Quant", "Ethics"}
 SECTION_LABELS = {
@@ -32,6 +34,7 @@ SECTION_LABELS = {
 }
 VALID_DIFFICULTIES = {"Easy", "Moderate", "Difficult"}
 PLACEHOLDERS = ("[no options printed", "[image-based")
+RAW_LATEX = re.compile(r"\\[a-zA-Z]+|\$[^$]+\$|\\\(|\\\)")
 
 
 def load_js(path: str, var: str):
@@ -89,9 +92,24 @@ def main() -> int:
     bank = load_js(BANK_PATH, "SNAP_BANK")
     mocks = load_js(BANK_PATH, "SNAP_MOCKS")
     docs = load_js(DOCS_PATH, "SNAP_DOCS")
+    archived_ids = set()
+    if os.path.exists(ARCHIVE_PATH):
+        with open(ARCHIVE_PATH, encoding="utf-8") as fh:
+            archived_ids = set(json.load(fh).get("ids", []))
+    removed_broken_ids = set()
+    trimmed_ids = set()
+    if os.path.exists(CLEANUP_PATH):
+        with open(CLEANUP_PATH, encoding="utf-8") as fh:
+            cleanup = json.load(fh)
+        removed_broken_ids = set(cleanup.get("removed_broken_pdf", {}))
+        trimmed_ids = set(cleanup.get("five_option_trimmed", []))
 
     errors: list[str] = []
     warnings: list[str] = []
+    if not os.path.exists(ARCHIVE_PATH):
+        warnings.append("archived_original_mocks.json missing; archived mock IDs were not checked")
+    if not os.path.exists(CLEANUP_PATH):
+        warnings.append("bank_cleanup.json missing; broken-PDF removals were not checked")
     by_id = {}
     duplicate_ids = []
     duplicate_groups = defaultdict(list)
@@ -119,6 +137,37 @@ def main() -> int:
             errors.append(f"{qid}: invalid section {section!r}")
         if q.get("difficulty") not in VALID_DIFFICULTIES:
             warnings.append(f"{qid}: unusual difficulty {q.get('difficulty')!r}")
+        if qid in archived_ids:
+            errors.append(f"{qid}: archived original-mock question still in bank")
+        if not qid.startswith("TIME"):
+            opts = q.get("options")
+            ans = q.get("answer")
+            if qid in removed_broken_ids:
+                errors.append(f"{qid}: broken PDF item still in bank")
+            if qid in trimmed_ids:
+                if not isinstance(opts, list) or len(opts) != 4:
+                    errors.append(f"{qid}: trimmed five-option item does not have four options")
+                if "five-option-trimmed" not in (q.get("warnings") or []):
+                    warnings.append(f"{qid}: trimmed five-option item is missing its warning label")
+            if not isinstance(opts, list) or len(opts) != 4:
+                count = len(opts) if isinstance(opts, list) else "no"
+                errors.append(f"{qid}: non-TIME item has {count} options (expected 4)")
+            if (not isinstance(ans, int) or isinstance(ans, bool)
+                    or not isinstance(opts, list) or not (0 <= ans < len(opts))):
+                errors.append(f"{qid}: non-TIME item has invalid answer index {ans!r}")
+            if isinstance(opts, list) and any(not isinstance(o, str) or not o.strip() for o in opts):
+                errors.append(f"{qid}: non-TIME item has blank/non-string option")
+            if isinstance(opts, list) and any(any(p in str(o).lower() for p in PLACEHOLDERS) for o in opts):
+                errors.append(f"{qid}: non-TIME item has placeholder option")
+            if not (q.get("stem") or "").strip():
+                errors.append(f"{qid}: non-TIME item has empty stem")
+            text = " ".join(
+                [q.get("stem", "")]
+                + [str(o) for o in (opts or [])]
+                + [str(q.get("explanation", ""))]
+            )
+            if RAW_LATEX.search(text):
+                warnings.append(f"{qid}: raw LaTeX remains")
         if is_quiz_ready(q):
             opts = q["options"]
             if len(opts) != 4:
@@ -152,10 +201,18 @@ def main() -> int:
             f"{len(duplicate_groups)} duplicate stem groups covering {duplicate_questions} questions "
             f"({duplicate_copies} extra copies)"
         )
+    for q in bank:
+        dup = q.get("duplicate_of")
+        if dup and dup not in by_id:
+            errors.append(f"{q.get('id')}: duplicate_of target missing ({dup})")
 
     missing_mock_ids = []
     for mock_no, ids in sorted(mocks.items(), key=lambda kv: int(kv[0])):
         for qid in ids:
+            if qid in archived_ids:
+                errors.append(f"Mock {mock_no}: references archived question {qid}")
+            if qid in removed_broken_ids:
+                errors.append(f"Mock {mock_no}: references removed broken PDF question {qid}")
             if qid not in by_id:
                 missing_mock_ids.append((mock_no, qid))
             elif not is_quiz_ready(by_id[qid]):
@@ -231,6 +288,9 @@ def main() -> int:
             "duplicate_questions": duplicate_questions,
             "duplicate_copies": duplicate_copies,
             "five_option": len(five_option),
+            "archived_original_ids": len(archived_ids),
+            "removed_broken_pdf": len(removed_broken_ids),
+            "five_option_trimmed": len(trimmed_ids),
         },
         "sections": dict(section_counts),
         "difficulties": dict(difficulty_counts),

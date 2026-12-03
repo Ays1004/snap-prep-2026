@@ -32,7 +32,7 @@ def main() -> int:
         ("Unique practice questions", f"**{c['uniquePractice']:,}**"),
         ("Paper-only source questions (hidden from quizzes)", f"**{c['paperOnly']:,}**"),
         ("Duplicate copies (hidden from practice)", f"**{c['duplicateCopies']:,}**"),
-        ("Active timed mock/PDF sets", f"**{c.get('activeMocks', c['mocks'])}** ({c.get('archivedMocks', 0)} original mocks archived)"),
+        ("Active timed mock/PDF sets", f"**{c.get('activeMocks', c['mocks'])}**"),
         ("Documents (Markdown + CSV)", f"**{c['docs']}** ({c['docs'] - c['csvDocuments']} Markdown + {c['csvDocuments']} CSV)"),
         ("Full 11-part topic notes", f"**{c['topicNotes']}**"),
         ("Verified third-party PYQs", f"**{c['verifiedPyq']}**"),

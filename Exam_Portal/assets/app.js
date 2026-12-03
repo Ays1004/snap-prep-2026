@@ -26,7 +26,7 @@ const MOCK_GROUP_INFO = [
   {key:'time', title:'TIME mock tests', desc:'Imported from TIME (time4education.com) on 3 Dec 2026. Third-party mocks on the SNAP pattern; answers come from TIME solutions. Labelled TIME Mock Test.'},
   {key:'verified-pyq', title:'Verified PYQ sets — Apti4All', desc:'Real previous-year questions imported from the named Apti4All archive. The 2023 sets are memory-based. These follow the older three-section pattern — use them for practice, not as 2026 simulations.'},
   {key:'pdf', title:'Third-party PDF mocks', desc:'Papers transcribed from third-party PDFs. Unverified, and not official SIU papers. The SIBM Pune set is a mock, not a PYQ.'},
-  {key:'attached', title:'Attached PDF sets (30–37)', desc:'Eight PDFs added on 30 Nov 2026. These are third-party or memory-based; questions without printed options are paper-only and excluded from timed sets.'}
+  {key:'attached', title:'Attached PDF sets (30–37)', desc:'Eight PDFs added on 30 Nov 2026. These are third-party or memory-based; questions without printed options or answers are removed from the runtime bank.'}
 ];
 const ORIGIN_INFO = {
   'pyq-apti4all':{label:'PYQ', cls:'pyq'},
@@ -630,7 +630,7 @@ function renderDashboard(){
     <h2>Jump in</h2>
     <div class="grid cols-3">
       ${card('📖','Study Material','Browse every study note by subject folder — Quant, LR, English, Ethics and more.','#/material','Browse notes')}
-      ${card('📝','Mock Tests',`${mockCount} timed PYQ/PDF sets. The 20 original mock papers are archived because they do not match the current exam difficulty.`,'#/mocks','Open mocks')}
+      ${card('📝','Mock Tests',`${mockCount} timed PYQ/PDF sets. The 20 original mock papers are kept as documents only because they do not match the current exam difficulty.`,'#/mocks','Open mocks')}
       ${card('🧠','Practice Bank',`${uniquePractice.toLocaleString()} unique practice questions with filters and timed sets.`,'#/practice','Browse questions')}
       ${card('🗂️','Previous Year Qs',`${verifiedPyq} verified third-party PYQs, labelled by source and confidence. No fabricated official papers.`,'#/pyq','Inspect PYQs')}
       ${card('⚡','Revision','Formula sheets, vocabulary and 15-minute daily revision plans.','#/revision','Revise now')}
@@ -641,10 +641,10 @@ function renderDashboard(){
     <div class="grid cols-2">
       <div class="card"><h3>Questions answered</h3><p>${answeredCount} of ${uniquePractice.toLocaleString()} unique practice questions answered in this browser.</p>
         <div class="progress-track"><div class="progress-fill" style="width:${answeredPct}%"></div></div>
-        ${paperOnly||duplicateCopies?`<p class="small-copy">${paperOnly} paper-only and ${duplicateCopies} duplicate copies are excluded from practice to keep sets clean.</p>`:''}
+        ${paperOnly||duplicateCopies?`<p class="small-copy">${paperOnly?`${paperOnly} paper-only questions · `:''}${duplicateCopies} duplicate copies are excluded from practice to keep sets clean.</p>`:''}
         <div class="btn-row"><a class="btn small secondary" href="#/history">View progress →</a></div>
       </div>
-      <div class="card"><h3>Last attempt</h3><p>${last? `${esc(last.label)} — ${esc(last.score)} / ${esc(last.total)} on ${esc(last.date)}`:'No attempt recorded yet. Start with Mock 01 or a 20-question practice set.'}</p>
+      <div class="card"><h3>Last attempt</h3><p>${last? `${esc(last.label)} — ${esc(last.score)} / ${esc(last.total)} on ${esc(last.date)}`:'No attempt recorded yet. Start with Mock 21 or a 20-question practice set.'}</p>
         <div class="btn-row">${last?`<a class="btn small secondary" href="#/result/${encodeURIComponent(last.id)}">Review last attempt</a>`:''}<button class="btn small" data-go="#/mocks">Take a mock</button><button class="btn small ghost" data-go="#/practice">Quick practice</button></div>
       </div>
     </div>`;
@@ -781,7 +781,7 @@ function renderMocks(){
   }).filter(group=>group.items.length);
   const total=activeMockIds().length;
   view.innerHTML=`<div class="eyebrow">Full-length tests</div><h1>Mock Tests</h1>
-    <p class="subtitle">${total} timed sets: verified PYQ and third-party PDF sets. The 20 original mock papers are archived because they do not match the current exam difficulty; their documents remain in Study Material for reference.</p>
+    <p class="subtitle">${total} timed sets: verified PYQ and third-party PDF sets. The 20 original mock papers are kept as documents only; their questions were removed from the runtime bank because they do not match the current exam difficulty.</p>
     ${groups.map(group=>`${group.hideHeader?'':`<h2>${esc(group.title)} <span class="badge">${group.items.length}</span></h2>
       <p class="subtitle">${esc(group.desc)}</p>`}
       <div class="grid cols-2">${group.items.map(mockCard).join('')}</div>`).join('')}
@@ -838,7 +838,7 @@ function renderPractice(){
   const hiddenDupes=count('duplicateCopies',0);
   view.innerHTML=`<div class="eyebrow">Practice question bank</div><h1>Practice Bank</h1>
    <p class="subtitle">${pool.length.toLocaleString()} unique practice questions with answers, explanations and shortcuts. Filter, browse, or start a timed set.</p>
-   ${hiddenPaper||hiddenDupes?`<div class="alert small-alert"><b>Clean sets:</b> ${hiddenPaper} paper-only questions (no printed options/answer) and ${hiddenDupes} duplicate copies are hidden from practice. They remain available in their mock papers.</div>`:''}
+   ${hiddenPaper||hiddenDupes?`<div class="alert small-alert"><b>Clean sets:</b> ${hiddenPaper?`${hiddenPaper} paper-only questions (no printed options/answer)`:''}${hiddenPaper&&hiddenDupes?' and ':''}${hiddenDupes?`${hiddenDupes} duplicate copies`:''} are excluded from practice to keep sets clean.</div>`:''}
    <div class="filters">
      <select id="fSection">${sections.map(s=>`<option ${pf.section===s?'selected':''} value="${s}">${s==='All'?'All sections':SECTION_LABEL[s]||s}</option>`).join('')}</select>
      <select id="fTopic">${topics.map(t=>`<option ${pf.topic===t?'selected':''} value="${esc(t)}">${t==='All'?'All topics':esc(t)}</option>`).join('')}</select>
@@ -1237,6 +1237,7 @@ function renderResult(id){
     const q=BY_ID.get(row.id);
     return q?{q:q,a:row.a,ok:row.ok}:null;
   }).filter(Boolean);
+  const removedRows=(r.rows||[]).length-rows.length;
   const sectionStats=Object.assign({},r.sectionStats||{});
   if(!Object.keys(sectionStats).length){
     rows.forEach(row=>{
@@ -1264,6 +1265,7 @@ function renderResult(id){
     </div>
     <div class="btn-row"><button class="btn" id="again">Retake</button><a class="btn ghost" href="#/history">Progress</a><button class="btn ghost" data-go="#/mocks">All mocks</button><button class="btn ghost" data-go="#/practice">Practice bank</button></div>
    </div>
+   ${removedRows?`<div class="alert small-alert" style="margin-top:14px"><b>${removedRows} question${removedRows===1?' was':'s were'} removed from the bank.</b> This attempt was taken before the cleanup, so those items no longer appear in the review. The recorded score is unchanged.</div>`:''}
    ${sectionRows.length?`<h2>Section breakdown</h2><div class="card">${sectionRows.map(row=>`
      <div class="bar-row"><div class="bar-label"><span>${esc(SECTION_LABEL[row.sec]||row.sec)}</span><b>${row.accuracy}%</b></div>
      <div class="progress-track"><div class="progress-fill" style="width:${row.accuracy}%"></div></div>
@@ -1276,7 +1278,7 @@ function renderResult(id){
       <ul class="opts">${q.options.map((o,i)=>`<li class="${i===q.answer?'correct':(i===row.a?'wrong':'')}">${esc(o)}${optionImage(q,i)}</li>`).join('')}</ul>
       <div class="answer-box"><b>Answer: ${esc(q.options[q.answer]||'unavailable')}</b> — ${esc(q.explanation)}${q.shortcut?`<div class="shortcut">Shortcut: ${esc(q.shortcut)}</div>`:''}</div>
      </div>`;}).join('')}`
-   :`<div class="alert" style="margin-top:20px"><b>No detailed review for this attempt.</b> It was stored by an older version of the portal. Future attempts will keep the full question review.</div>`}`;
+   :`<div class="alert" style="margin-top:20px"><b>${removedRows?'No questions available for review.':'No detailed review for this attempt.'}</b> ${removedRows?'All questions in this attempt were removed from the runtime bank.':'It was stored by an older version of the portal. Future attempts will keep the full question review.'}</div>`}`;
   bindGo();
   document.getElementById('again').addEventListener('click',()=>{
     const match=(r.label||'').match(/^Mock\s+(\d+)/);

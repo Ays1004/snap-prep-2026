@@ -1,0 +1,296 @@
+{
+  "removed_broken_pdf": {
+    "PY23Q46": {
+      "reason": "image-based options",
+      "section": "Quant",
+      "source": "06_Mock_Tests/PYQ_PDFs/snap-2023-question-paper-by-cracku.pdf",
+      "stem": "A card is drawn from a pack of 100 cards numbered 1 to 100. Find the probability of drawing a number which is square? k4 k41 k + 3 k31"
+    },
+    "PY23Q47": {
+      "reason": "image-based options",
+      "section": "Quant",
+      "source": "06_Mock_Tests/PYQ_PDFs/snap-2023-question-paper-by-cracku.pdf",
+      "stem": "5 red, 4 blue and 3 green balls are kept in bag. Two balls are drawn at random from the bag. What is the probability that none of the two balls drawn is red in color?"
+    },
+    "PY24Q43": {
+      "reason": "image-based options",
+      "section": "Quant",
+      "source": "06_Mock_Tests/PYQ_PDFs/snap-2024-question-paper-by-cracku.pdf",
+      "stem": "If one of the roots of is half of the other root, then which of the following conditions must be true?"
+    },
+    "PY24Q49": {
+      "reason": "image-based options",
+      "section": "Quant",
+      "source": "06_Mock_Tests/PYQ_PDFs/snap-2024-question-paper-by-cracku.pdf",
+      "stem": "If cosec(30°) + cot(60°) = y. What is the value of y?"
+    },
+    "PY24Q50": {
+      "reason": "image-based options",
+      "section": "Quant",
+      "source": "06_Mock_Tests/PYQ_PDFs/snap-2024-question-paper-by-cracku.pdf",
+      "stem": "If , , then find the the value of ."
+    },
+    "PY24Q53": {
+      "reason": "image-based options",
+      "section": "Quant",
+      "source": "06_Mock_Tests/PYQ_PDFs/snap-2024-question-paper-by-cracku.pdf",
+      "stem": "An arithmetic progression is such that the 12th term is 42. What should the common difference be, such that the product of the first, second and 33rd terms is maximum?"
+    },
+    "PY24Q55": {
+      "reason": "image-based options",
+      "section": "Quant",
+      "source": "06_Mock_Tests/PYQ_PDFs/snap-2024-question-paper-by-cracku.pdf",
+      "stem": "In a bag, there are 6 red balls, 3 green balls and 7 blue balls. One ball is picked up randomly. What is the probability that it is neither red nor blue?"
+    },
+    "PYSML21": {
+      "reason": "image-based options",
+      "section": "LR",
+      "source": "06_Mock_Tests/PYQ_PDFs/snap-mock-test-by-sibm-pune.pdf",
+      "stem": "Seven friends A, B, C, D, E, F, and G are sitting in a straight line facing North. C sits third to the right of G. G sits at one of the extreme ends of the line. A is an immediate "
+    },
+    "PYSML23": {
+      "reason": "image-based options",
+      "section": "LR",
+      "source": "06_Mock_Tests/PYQ_PDFs/snap-mock-test-by-sibm-pune.pdf",
+      "stem": "Seven friends A, B, C, D, E, F, and G are sitting in a straight line facing North. C sits third to the right of G. G sits at one of the extreme ends of the line. A is an immediate "
+    },
+    "PYSMQ50": {
+      "reason": "image-based options",
+      "section": "Quant",
+      "source": "06_Mock_Tests/PYQ_PDFs/snap-mock-test-by-sibm-pune.pdf",
+      "stem": "Two dice are thrown. What is the probability of getting a sum of 9?"
+    },
+    "AT30Q26": {
+      "reason": "no printed options",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2020_Solutions.pdf",
+      "stem": "Which of the following is a factor of x4 + 4x2 + 3?"
+    },
+    "AT30Q29": {
+      "reason": "no printed options",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2020_Solutions.pdf",
+      "stem": "What is the value of sin 45◦+ tan 45◦?"
+    },
+    "AT30Q30": {
+      "reason": "no printed options",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2020_Solutions.pdf",
+      "stem": "What is the value of sin 42◦"
+    },
+    "AT31L20": {
+      "reason": "no printed options",
+      "section": "LR",
+      "source": "Desktop/SNAP_Attachments/SNAP_2022_Solutions.pdf",
+      "stem": "Look at this series: 2, 1, 1"
+    },
+    "AT31Q54": {
+      "reason": "missing answer",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2022_Solutions.pdf",
+      "stem": "Tickets numbered 1 to 20 are mixed up and one ticket is drawn at random. What is the"
+    },
+    "AT32E04": {
+      "reason": "missing answer",
+      "section": "English",
+      "source": "Desktop/SNAP_Attachments/SNAP_2023_Solutions.pdf",
+      "stem": "Which of the following sentences cannot be converted into passive voice?"
+    },
+    "AT32E25": {
+      "reason": "missing answer",
+      "section": "LR",
+      "source": "Desktop/SNAP_Attachments/SNAP_2023_Solutions.pdf",
+      "stem": "At what time between 3:00 and 4:00 will the minute hand and hour hand of a clock be"
+    },
+    "AT32E26": {
+      "reason": "missing answer",
+      "section": "LR",
+      "source": "Desktop/SNAP_Attachments/SNAP_2023_Solutions.pdf",
+      "stem": "Five friends — Alex, Blake, Casey, Drew, and Erin — are sitting in a row facing north."
+    },
+    "AT32E28": {
+      "reason": "missing answer",
+      "section": "LR",
+      "source": "Desktop/SNAP_Attachments/SNAP_2023_Solutions.pdf",
+      "stem": "Consider the following alphanumeric series with powers:"
+    },
+    "AT32E29": {
+      "reason": "no printed options",
+      "section": "LR",
+      "source": "Desktop/SNAP_Attachments/SNAP_2023_Solutions.pdf",
+      "stem": "Given the statements: 1. All cats are animals. 2. Some animals are playful."
+    },
+    "AT32E30": {
+      "reason": "no printed options",
+      "section": "LR",
+      "source": "Desktop/SNAP_Attachments/SNAP_2023_Solutions.pdf",
+      "stem": "Given the statements: 1. All smartphones are devices. 2. Some devices are expensive."
+    },
+    "AT32E31": {
+      "reason": "missing answer",
+      "section": "LR",
+      "source": "Desktop/SNAP_Attachments/SNAP_2023_Solutions.pdf",
+      "stem": "Consider the following information:"
+    },
+    "AT32E40": {
+      "reason": "missing answer",
+      "section": "LR",
+      "source": "Desktop/SNAP_Attachments/SNAP_2023_Solutions.pdf",
+      "stem": "The mean of 50 observations is 28. Later it was found that the value 70 had been"
+    },
+    "AT32E43": {
+      "reason": "no printed options; missing answer",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2023_Solutions.pdf",
+      "stem": "A shopkeeper marked a watch 25% above its cost price, sold it with a 15% discount,"
+    },
+    "AT32E44": {
+      "reason": "no printed options; missing answer",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2023_Solutions.pdf",
+      "stem": "A trader marked up shirts by 40%, offered a 20% discount during a sale, and sold each"
+    },
+    "AT32E48": {
+      "reason": "no printed options; missing answer",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2023_Solutions.pdf",
+      "stem": "The mean of 50 observations was 36. It was found later that an observation 48 was"
+    },
+    "AT32E55": {
+      "reason": "no printed options; missing answer",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2023_Solutions.pdf",
+      "stem": "What is the sum of an infinite geometric series with first term equal to 1 and common"
+    },
+    "AT32E57": {
+      "reason": "no printed options; missing answer",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2023_Solutions.pdf",
+      "stem": "Write 8 2x+3 in the form 2 y and express the relation between x and y."
+    },
+    "AT32E58": {
+      "reason": "no printed options; missing answer",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2023_Solutions.pdf",
+      "stem": "If a and b are whole numbers such that ab = 121, find the value of (a −1)b + 1."
+    },
+    "AT32E59": {
+      "reason": "no printed options; missing answer",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2023_Solutions.pdf",
+      "stem": "The base area of a cylinder is 154 cm2 and the height is 5 cm. Find the volume of the"
+    },
+    "AT34Q18": {
+      "reason": "no printed options",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2024_Solutions.pdf",
+      "stem": "Find the value of: log 87600 + log 23100 −8 = ?"
+    },
+    "AT33Q18": {
+      "reason": "no printed options",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2024_Question_Paper.pdf",
+      "stem": "Find the value of: log 87600 + log 23100 −8 = ?"
+    },
+    "AT35E01": {
+      "reason": "no printed options; missing answer",
+      "section": "English",
+      "source": "Desktop/SNAP_Attachments/SNAP_2025_Memory_based_Questions_with_Solutions.pdf",
+      "stem": "If TACITURN : GARRULOUS, then INSOLVENT :"
+    },
+    "AT35E05": {
+      "reason": "no printed options; missing answer",
+      "section": "English",
+      "source": "Desktop/SNAP_Attachments/SNAP_2025_Memory_based_Questions_with_Solutions.pdf",
+      "stem": "What was the day on 15th August, 1947?"
+    },
+    "AT35E06": {
+      "reason": "no printed options; missing answer",
+      "section": "English",
+      "source": "Desktop/SNAP_Attachments/SNAP_2025_Memory_based_Questions_with_Solutions.pdf",
+      "stem": "Which year matched the calendar of 2007?"
+    },
+    "AT35E07": {
+      "reason": "no printed options; missing answer",
+      "section": "English",
+      "source": "Desktop/SNAP_Attachments/SNAP_2025_Memory_based_Questions_with_Solutions.pdf",
+      "stem": "If a clock gets slow by 5 minutes every hour, and it was correct at 6 AM on"
+    },
+    "AT35E08": {
+      "reason": "no printed options; missing answer",
+      "section": "English",
+      "source": "Desktop/SNAP_Attachments/SNAP_2025_Memory_based_Questions_with_Solutions.pdf",
+      "stem": "Find the missing number: 5, 7, 13, 25, 45,"
+    },
+    "AT35Q09": {
+      "reason": "no printed options; missing answer",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2025_Memory_based_Questions_with_Solutions.pdf",
+      "stem": "Find the unit digit of 1! + 2! + 3! + · · · + 100!."
+    },
+    "AT35Q10": {
+      "reason": "no printed options; missing answer",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2025_Memory_based_Questions_with_Solutions.pdf",
+      "stem": "If a man covers one-third distance at speeds 10 km/h, 20 km/h, and 60 km/h,"
+    },
+    "AT35Q11": {
+      "reason": "no printed options; missing answer",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2025_Memory_based_Questions_with_Solutions.pdf",
+      "stem": "If the HCF of two numbers is 15 and their product is 1800, find the LCM."
+    },
+    "AT35Q12": {
+      "reason": "no printed options; missing answer",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2025_Memory_based_Questions_with_Solutions.pdf",
+      "stem": "Two dice (one red and one blue) are thrown. Find the probability that the sum"
+    },
+    "AT36Q13": {
+      "reason": "no printed options",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2025_Slot1_Question_Paper_Solutions.pdf",
+      "stem": "Find log5(125) + log2(1/16)"
+    },
+    "AT36Q31": {
+      "reason": "no printed options; missing answer",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2025_Slot1_Question_Paper_Solutions.pdf",
+      "stem": "Statements:"
+    },
+    "AT36Q32": {
+      "reason": "no printed options; missing answer",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2025_Slot1_Question_Paper_Solutions.pdf",
+      "stem": "If Tanθ + Cotθ = 4, find Tan2θ + Cot2θ."
+    },
+    "AT36Q33": {
+      "reason": "no printed options; missing answer",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2025_Slot1_Question_Paper_Solutions.pdf",
+      "stem": "What is the Reflex angle between two hands of a clock at 10:25?"
+    },
+    "AT36Q34": {
+      "reason": "no printed options; missing answer",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2025_Slot1_Question_Paper_Solutions.pdf",
+      "stem": "The sides of a triangle are 13, 14, 15. Find the area."
+    },
+    "AT36Q36": {
+      "reason": "no printed options; missing answer",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2025_Slot1_Question_Paper_Solutions.pdf",
+      "stem": "Difference between SI and CI for 2 year @ 10% is Rs. 150. Find the principal."
+    },
+    "AT36Q38": {
+      "reason": "no printed options; missing answer",
+      "section": "Quant",
+      "source": "Desktop/SNAP_Attachments/SNAP_2025_Slot1_Question_Paper_Solutions.pdf",
+      "stem": "A Train, going at speed of 72 km/h, passes a station (160 meter long) in 18"
+    }
+  },
+  "five_option_trimmed": [
+    "PY22E08",
+    "AP112007"
+  ]
+}

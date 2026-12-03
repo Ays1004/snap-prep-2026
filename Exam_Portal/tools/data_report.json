@@ -1,43 +1,45 @@
 {
-  "builtAt": "2026-12-03T10:09:14+05:30",
+  "builtAt": "2026-12-04T03:13:33+05:30",
   "counts": {
-    "bank": 2856,
-    "quizReady": 2808,
-    "uniquePractice": 2698,
-    "paperOnly": 48,
-    "duplicateCopies": 116,
-    "duplicateGroups": 112,
-    "mocks": 41,
+    "bank": 1608,
+    "quizReady": 1608,
+    "uniquePractice": 1498,
+    "paperOnly": 0,
+    "duplicateCopies": 110,
+    "duplicateGroups": 106,
+    "mocks": 21,
     "activeMocks": 21,
-    "archivedMocks": 20,
+    "archivedMocks": 0,
+    "archivedOriginalMocks": 20,
+    "archivedOriginalQuestions": 1200,
+    "brokenPdfRemoved": 48,
     "docs": 284,
     "csvDocuments": 3,
     "topicNotes": 49,
-    "original": 1846,
+    "original": 646,
     "verifiedPyq": 184,
     "officialPyq": 0,
-    "memoryBased": 76,
+    "memoryBased": 67,
     "bySection": {
-      "English": 584,
-      "Ethics": 252,
-      "LR": 992,
-      "Quant": 1028
+      "English": 378,
+      "Ethics": 52,
+      "LR": 582,
+      "Quant": 596
     },
     "byDifficulty": {
-      "Easy": 748,
-      "Difficult": 592,
-      "Moderate": 1516
+      "Easy": 471,
+      "Difficult": 253,
+      "Moderate": 884
     },
     "byOrigin": {
-      "original": 1846,
-      "pdf-cracku": 180,
-      "third-party-mock": 59,
+      "original": 646,
+      "pdf-cracku": 173,
+      "third-party-mock": 56,
       "pyq-apti4all": 184,
-      "pdf-attached": 347,
+      "pdf-attached": 309,
       "time-mock": 240
     },
     "byMockGroup": {
-      "original": 1200,
       "pdf": 229,
       "verified-pyq": 184,
       "attached": 303,
@@ -45,17 +47,9 @@
     }
   },
   "at32_sections_fixed": 0,
-  "paper_only_ids": [
-    "PY23Q46",
-    "PY23Q47",
-    "PY24Q43",
-    "PY24Q49",
-    "PY24Q50",
-    "PY24Q53",
-    "PY24Q55",
-    "PYSML21",
-    "PYSML23",
-    "PYSMQ50",
+  "archived_mock_questions_removed": 1200,
+  "broken_pdf_questions_removed": 48,
+  "broken_pdf_removed_ids": [
     "AT30Q26",
     "AT30Q29",
     "AT30Q30",
@@ -76,8 +70,8 @@
     "AT32E57",
     "AT32E58",
     "AT32E59",
-    "AT34Q18",
     "AT33Q18",
+    "AT34Q18",
     "AT35E01",
     "AT35E05",
     "AT35E06",
@@ -93,8 +87,23 @@
     "AT36Q33",
     "AT36Q34",
     "AT36Q36",
-    "AT36Q38"
+    "AT36Q38",
+    "PY23Q46",
+    "PY23Q47",
+    "PY24Q43",
+    "PY24Q49",
+    "PY24Q50",
+    "PY24Q53",
+    "PY24Q55",
+    "PYSML21",
+    "PYSML23",
+    "PYSMQ50"
   ],
+  "five_option_trimmed": [
+    "AP112007",
+    "PY22E08"
+  ],
+  "paper_only_ids": [],
   "five_option_ids": [
     "PY22E08",
     "AP112007"
@@ -262,10 +271,6 @@
       "PY24Q48",
       "AP112082"
     ],
-    "if cosec 30 cot 60 y what is the value of y": [
-      "PY24Q49",
-      "AP112083"
-    ],
     "krishna s piggy bank contains coins in the denominations of rs 1 rs 2 rs 5 in the ratio of 3 4 5 respectively if the total value of all the coins combined is rs 1296 what is the number of rs 2 coins in the piggy bank": [
       "PY24Q51",
       "AP112085"
@@ -274,17 +279,9 @@
       "PY24Q52",
       "AP112086"
     ],
-    "an arithmetic progression is such that the 12th term is 42 what should the common difference be such that the product of the first second and 33rd terms is maximum": [
-      "PY24Q53",
-      "AP112087"
-    ],
     "in a carom tournament in school all the kids played against each other exactly once the number of games involving a girl and a boy is 150 and the number of games involving two girls is 60 less than the number of games involving two boys find the total strength of the school": [
       "PY24Q54",
       "AP112088"
-    ],
-    "in a bag there are 6 red balls 3 green balls and 7 blue balls one ball is picked up randomly what is the probability that it is neither red nor blue": [
-      "PY24Q55",
-      "AP112089"
     ],
     "a reduction of 20 in the price of rice enables a customer to purchase 4kg more for rs 120 then find original price of rice per kg": [
       "PY24Q56",
@@ -379,10 +376,6 @@
     "x y z 850 if x is reduced by 100 y by 25 and z by 50 then": [
       "AT34Q17",
       "AT33Q17"
-    ],
-    "find the value of log 87600 log 23100 8": [
-      "AT34Q18",
-      "AT33Q18"
     ],
     "average monthly expenditure for january june is 3200 he spends 3000 july": [
       "AT34Q19",
@@ -540,40 +533,12 @@
       "AT34L57",
       "AT33L57"
     ],
-    "what was the day on 15th august 1947": [
-      "AT35E05",
-      "AT37Q01"
-    ],
     "the sum of first n terms of an a p is sn n2 4n find the 10th term": [
       "AT36Q01",
       "AT36Q09"
-    ],
-    "if tan cot 4 find tan2 cot2": [
-      "AT36Q02",
-      "AT36Q32"
     ]
   },
   "mock_sizes": {
-    "1": 60,
-    "2": 60,
-    "3": 60,
-    "4": 60,
-    "5": 60,
-    "6": 60,
-    "7": 60,
-    "8": 60,
-    "9": 60,
-    "10": 60,
-    "11": 60,
-    "12": 60,
-    "13": 60,
-    "14": 60,
-    "15": 60,
-    "16": 60,
-    "17": 60,
-    "18": 60,
-    "19": 60,
-    "20": 60,
     "21": 60,
     "22": 58,
     "23": 55,
