@@ -188,6 +188,10 @@ function mockMeta(n){
   };
   return Object.assign(fallback, MOCK_META[key]||{}, {questions:ids.length, minutes:(MOCK_META[key]&&MOCK_META[key].minutes)||fallback.minutes});
 }
+function mockAttempted(n){
+  const re=new RegExp('^Mock\\s+0?'+Number(n)+'\\b');
+  return (prog.attempts||[]).some(a=>re.test(String(a.label||'')));
+}
 function mockMinutes(n){ return mockMeta(n).minutes; }
 function mockDoc(n, name){ return mockMeta(n).docBase+name; }
 function activeMockIds(){ return Object.keys(MOCKS).filter(n=>!mockMeta(n).archived && mockMeta(n).group!=='original'); }
@@ -751,10 +755,12 @@ function renderMaterial(prefix){
   });
 }
 
+let mockStatusFilter = 'all';
+
 function mockCard(n){
   const meta=mockMeta(n);
   const ids=MOCKS[String(n)]||[];
-  const done=(prog.attempts||[]).some(a=>a.label===`Mock ${n}`);
+  const done=mockAttempted(n);
   const badgeClass=(meta.badge||'PDF').toLowerCase();
   const source=meta.sourceUrl
     ? `<a class="btn small ghost" href="${esc(meta.sourceUrl)}" target="_blank" rel="noopener">Source ↗</a>`
@@ -773,19 +779,39 @@ function mockCard(n){
   </div>`;
 }
 function renderMocks(){
+  const allIds=activeMockIds();
+  const total=allIds.length;
+  const attemptedCount=allIds.filter(mockAttempted).length;
   const groups=MOCK_GROUP_INFO.map(group=>{
     const items=Object.keys(MOCKS)
       .filter(n=>!mockMeta(n).archived && mockMeta(n).group===group.key)
+      .filter(n=>{
+        if(mockStatusFilter==='attempted') return mockAttempted(n);
+        if(mockStatusFilter==='unattempted') return !mockAttempted(n);
+        return true;
+      })
       .sort((a,b)=>(+a)-(+b));
     return Object.assign({},group,{items});
   }).filter(group=>group.items.length);
-  const total=activeMockIds().length;
+  const visible=groups.reduce((n,g)=>n+g.items.length,0);
+  const scope=visible===total?`${total} timed sets`:`${visible} of ${total} timed sets`;
   view.innerHTML=`<div class="eyebrow">Full-length tests</div><h1>Mock Tests</h1>
-    <p class="subtitle">${total} timed sets: verified PYQ and third-party PDF sets. The 20 original mock papers are kept as documents only; their questions were removed from the runtime bank because they do not match the current exam difficulty.</p>
-    ${groups.map(group=>`${group.hideHeader?'':`<h2>${esc(group.title)} <span class="badge">${group.items.length}</span></h2>
+    <p class="subtitle">${scope}: verified PYQ and third-party PDF sets. The 20 original mock papers are kept as documents only; their questions were removed from the runtime bank because they do not match the current exam difficulty.</p>
+    <div class="filters">
+      <select id="fMockStatus">
+        <option value="all" ${mockStatusFilter==='all'?'selected':''}>All mocks (${total})</option>
+        <option value="unattempted" ${mockStatusFilter==='unattempted'?'selected':''}>Unattempted (${total-attemptedCount})</option>
+        <option value="attempted" ${mockStatusFilter==='attempted'?'selected':''}>Attempted (${attemptedCount})</option>
+      </select>
+    </div>
+    ${groups.length?groups.map(group=>`${group.hideHeader?'':`<h2>${esc(group.title)} <span class="badge">${group.items.length}</span></h2>
       <p class="subtitle">${esc(group.desc)}</p>`}
-      <div class="grid cols-2">${group.items.map(mockCard).join('')}</div>`).join('')}
+      <div class="grid cols-2">${group.items.map(mockCard).join('')}</div>`).join(''):'<div class="empty">No mocks match this filter.</div>'}
     <div class="alert">The <b>Take timed quiz</b> button runs the questions with negative marking (−0.25 per wrong answer). Partial sets use one minute per question; full papers use 60 minutes. Use the document links to read or print the paper.</div>`;
+  document.getElementById('fMockStatus').addEventListener('change',e=>{
+    mockStatusFilter=e.target.value;
+    renderMocks();
+  });
   view.querySelectorAll('[data-quiz]').forEach(b=>b.addEventListener('click',()=>{
     const n=b.dataset.quiz;
     const meta=mockMeta(n);

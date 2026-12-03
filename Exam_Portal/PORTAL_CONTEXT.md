@@ -769,6 +769,7 @@ Use `SNAP_META.counts` and `SNAP_META.mocks`; do not type numbers into templates
 - Search finds documents/questions; question results open detail pages.
 - Practice bank hides duplicate copies; broken paper-only items were removed from the bank.
 - Mock catalog shows 21 active sets; Mocks 1–20 are absent from the catalog but their documents remain in Study Material.
+- Mock catalog filters by all / attempted / unattempted; attempted falls back to attempt labels such as `Mock 21`.
 - Mock 35 shows 3 quiz questions / 3 minutes; Mock 27 shows 31 / 31.
 - Dashboard shows Daily drill, weakest topic and Mistake notebook; Mistakes nav count updates after resolving.
 - Mobile 390px: sidebar, quiz, active bar, tables.
@@ -831,6 +832,7 @@ When adding these, preserve the no-dependency/offline design and the provenance 
   - removed 48 broken non-TIME PDF items with no printed options/answer key;
   - normalized the two five-option items (`PY22E08`, `AP112007`) to four options;
   - all 1,608 remaining questions are quiz-ready and TIME mocks 38–41 are unchanged;
+  - added an all / attempted / unattempted filter to the mock catalog;
   - added `data/archived_original_mocks.json`, `data/bank_cleanup.json` and stricter non-TIME validation.
 - **3 Dec 2026** — imported **TIME Mock Test · OMET1002701** as Mock 38:
   - 60 questions across the four SNAP sections, 60 minutes;

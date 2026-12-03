@@ -16,7 +16,7 @@ An **offline, self-contained website** that turns the study workspace into a cli
 |---|---|
 | **Dashboard** | Today’s focus: daily 10-question drill, weakest topic and mistake notebook, plus generated stats, next-attempt countdown and progress |
 | **Study Material** | Browse all **284 documents** (281 Markdown + 3 CSV) by workspace folder, filter within a folder and open any file in the reader |
-| **Mock Tests** | **21 active timed sets**: 4 TIME mocks (OMET1002701–OMET1002704), 5 verified PYQ sets (Apti4All), 4 third-party PDF mocks and 8 attached PDF sets. The 20 original mock papers are kept as documents only because they do not match the current exam difficulty; their questions were removed from the runtime bank. Every active set has a paper, key, solutions, analysis sheet and a timed quiz with −0.25 marking |
+| **Mock Tests** | **21 active timed sets**: 4 TIME mocks (OMET1002701–OMET1002704), 5 verified PYQ sets (Apti4All), 4 third-party PDF mocks and 8 attached PDF sets. Filter the catalog by all / attempted / unattempted. The 20 original mock papers are kept as documents only because they do not match the current exam difficulty; their questions were removed from the runtime bank. Every active set has a paper, key, solutions, analysis sheet and a timed quiz with −0.25 marking |
 | **Practice Bank** | **1,498 unique practice questions** with section/topic/difficulty filters, show/hide answers and 20-question timed sets. Duplicate copies are hidden automatically |
 | **Mistakes** | Wrong, blank and flagged questions collected across attempts; mark resolved, filter and retry unresolved questions |
 | **Progress** | Attempt history, best full-mock score, average accuracy, section accuracy, weakest topics and one-click weak-area practice |
