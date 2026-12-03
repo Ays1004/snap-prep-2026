@@ -172,6 +172,11 @@ function questionImage(q){
   if(!q || !q.image) return '';
   return `<img class="q-image" src="${esc(q.image)}" alt="Question figure" loading="lazy">`;
 }
+function optionImage(q,k){
+  const imgs=q && q.option_images;
+  if(!Array.isArray(imgs) || !imgs[k]) return '';
+  return `<img class="option-image" src="${esc(imgs[k])}" alt="Option ${String.fromCharCode(65+k)} diagram" loading="lazy">`;
+}
 function mockMeta(n){
   const key=String(n);
   const ids=MOCKS[key]||[];
@@ -865,7 +870,7 @@ function qItem(q){
     <div class="q-meta"><span class="q-id">${q.id}</span><span>${esc(q.topic)}</span>${originBadge(q)}${badge(q.difficulty)}<span>~${q.time}s</span>${seen?'<span class="badge official">seen</span>':''}</div>
     <div class="q-stem">${esc(q.stem)}</div>
     ${questionImage(q)}
-    <ul class="opts">${q.options.map((o,k)=>`<li>${esc(o)}</li>`).join('')}</ul>
+    <ul class="opts">${q.options.map((o,k)=>`<li>${esc(o)}${optionImage(q,k)}</li>`).join('')}</ul>
     <div class="btn-row" style="margin-top:10px"><button class="btn small secondary" data-answer="${q.id}">${open?'Hide answer':'Show answer'}</button></div>
     ${open?`<div class="answer-box"><b>${answer?'Answer ('+esc(answer.charAt(1))+')':'Answer not available'}</b>${answer?' — '+esc(q.explanation):' — this source item has no printed answer/options and is shown for reference only.'}${q.shortcut?`<div class="shortcut">Shortcut: ${esc(q.shortcut)}</div>`:''}</div>`:''}
   </div>`;
@@ -888,7 +893,7 @@ function renderQuestion(id){
       <div class="q-meta"><span class="q-id">${esc(q.id)}</span><span>${esc(SECTION_LABEL[q.section]||q.section)}</span><span>${esc(q.topic)}</span>${originBadge(q)}${badge(q.difficulty)}<span>~${q.time}s</span></div>
       <div class="q-stem">${esc(q.stem)}</div>
       ${questionImage(q)}
-      <ul class="opts">${q.options.map((o,i)=>`<li class="${i===q.answer?'correct':''}">${esc(o)}</li>`).join('')}</ul>
+      <ul class="opts">${q.options.map((o,i)=>`<li class="${i===q.answer?'correct':''}">${esc(o)}${optionImage(q,i)}</li>`).join('')}</ul>
       <div class="answer-box"><b>${answer?'Answer ('+esc(answer.charAt(1))+')':'Answer not available'}</b>${answer?' — '+esc(q.explanation):' — this source item has no printed answer/options and is shown for reference only.'}${q.shortcut?`<div class="shortcut">Shortcut: ${esc(q.shortcut)}</div>`:''}</div>
       <div class="btn-row" style="margin-top:12px">
         ${q.quiz_ready!==false && !q.duplicate_of?'<button class="btn small" id="practiceTopic">Practice this topic</button>':''}
@@ -1130,7 +1135,7 @@ function renderQuiz(){
       <div class="qnav">${nav}</div>
       <div class="q-stem">${esc(q.stem)}</div>
       ${questionImage(q)}
-      <div class="quiz-options">${q.options.map((o,k)=>`<button class="quiz-opt ${quiz.answers[q.id]===k?'selected':''}" data-opt="${k}">${esc(o)}</button>`).join('')}</div>
+      <div class="quiz-options">${q.options.map((o,k)=>`<button class="quiz-opt ${quiz.answers[q.id]===k?'selected':''}" data-opt="${k}">${esc(o)}${optionImage(q,k)}</button>`).join('')}</div>
       <div class="btn-row">
         <button class="btn ghost small" id="prevQ" ${idx===0?'disabled':''}>← Previous</button>
         <button class="btn ghost small" id="flagQ">${quiz.flagged[q.id]?'⚑ Flag removed':'⚑ Flag for review'}</button>
@@ -1268,7 +1273,7 @@ function renderResult(id){
      return `<div class="q-item"><div class="q-meta"><span class="q-id">Q${k+1} · ${q.id}</span><span>${esc(q.topic)}</span>${badge(q.difficulty)}<span class="badge ${ok?'official':'unverified'}">${blank?'blank':ok?'correct':'wrong'}</span></div>
       <div class="q-stem">${esc(q.stem)}</div>
       ${questionImage(q)}
-      <ul class="opts">${q.options.map((o,i)=>`<li class="${i===q.answer?'correct':(i===row.a?'wrong':'')}">${esc(o)}</li>`).join('')}</ul>
+      <ul class="opts">${q.options.map((o,i)=>`<li class="${i===q.answer?'correct':(i===row.a?'wrong':'')}">${esc(o)}${optionImage(q,i)}</li>`).join('')}</ul>
       <div class="answer-box"><b>Answer: ${esc(q.options[q.answer]||'unavailable')}</b> — ${esc(q.explanation)}${q.shortcut?`<div class="shortcut">Shortcut: ${esc(q.shortcut)}</div>`:''}</div>
      </div>`;}).join('')}`
    :`<div class="alert" style="margin-top:20px"><b>No detailed review for this attempt.</b> It was stored by an older version of the portal. Future attempts will keep the full question review.</div>`}`;

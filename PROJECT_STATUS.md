@@ -30,11 +30,11 @@
 | Original mock questions | **1,200** (20 × 60) |
 | Total original questions with answers & solutions | **1,850** (650 practice + 1,200 mock) |
 | Verified PYQs imported from Apti4All | **184** (2022: 60 · 2023: 64 · 2024: 60) |
-| Questions bundled in the portal | **2,736** (2,688 quiz-ready; 2,578 unique practice after duplicate/paper-only filtering) |
+| Questions bundled in the portal | **2,856** (2,808 quiz-ready; 2,698 unique practice after duplicate/paper-only filtering) |
 | Teaching notes with full 11-part structure | **49** (23 Quant · 11 LR · 10 English · 5 Ethics) |
-| Markdown files in workspace | **279** |
-| Portal documents | **276** (273 Markdown + 3 CSV) |
-| Total files | **321** |
+| Markdown files in workspace | **287** |
+| Portal documents | **284** (281 Markdown + 3 CSV) |
+| Total files | **349** |
 
 ## Known limitations (final)
 1. Web search integration returned HTTP 402; research used direct official-site fetches and the official bulletin PDF.
@@ -44,8 +44,8 @@
 5. Difficulty labels and topic priorities are working estimates for study ordering, not official exam metadata.
 
 ## Add-on completed after handover
-- `Exam_Portal/` — a self-contained offline website (HTML/CSS/JS) with dashboard, in-app Markdown/CSV reader, **19 active timed sets**, question filters, global search, resumable attempts, attempt history, progress export/import and browser-based progress tracking. The 20 original mock papers are archived from the timed-test catalog because they do not match the current exam difficulty.
-- Current portal data (generated 3 Dec 2026): **2,736 questions** in the runtime bank, **2,688 quiz-ready**, **2,578 unique practice questions**, **19 active + 20 archived mock/PDF sets**, **276 documents** (273 Markdown + 3 CSV), **49 full topic notes**, **184 verified third-party PYQs**, **120 TIME mock questions** and **0 official SIU PYQs**. See `Exam_Portal/README.md` and `Exam_Portal/PORTAL_CONTEXT.md`.
+- `Exam_Portal/` — a self-contained offline website (HTML/CSS/JS) with dashboard, in-app Markdown/CSV reader, **21 active timed sets**, question filters, global search, resumable attempts, attempt history, progress export/import and browser-based progress tracking. The 20 original mock papers are archived from the timed-test catalog because they do not match the current exam difficulty.
+- Current portal data (generated 3 Dec 2026): **2,856 questions** in the runtime bank, **2,808 quiz-ready**, **2,698 unique practice questions**, **21 active + 20 archived mock/PDF sets**, **284 documents** (281 Markdown + 3 CSV), **49 full topic notes**, **184 verified third-party PYQs**, **240 TIME mock questions** and **0 official SIU PYQs**. See `Exam_Portal/README.md` and `Exam_Portal/PORTAL_CONTEXT.md`.
 - Open `Exam_Portal/index.html` in any browser. Generated data is rebuilt with `Exam_Portal/tools/build_docs.py`, `build_data.py` and checked with `validate_data.py`.
 
 **Status: READY FOR USE.**

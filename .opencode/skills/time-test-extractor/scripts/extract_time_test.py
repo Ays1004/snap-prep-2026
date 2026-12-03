@@ -58,12 +58,12 @@ def strip_html(s: str) -> str:
     return re.sub(r"\n\s*\n+", "\n\n", s).strip()
 
 
-def extract_images(html_text: str, qno: int, image_dir: Path, prefix: str) -> tuple[str, list[str]]:
+def extract_images(html_text: str, qno: int, image_dir: Path, prefix: str, label: str = "") -> tuple[str, list[str]]:
     found = re.findall(r'<img[^>]*src="data:image/(png|jpeg|jpg);base64,([^"]+)"', html_text or "")
     paths = []
     for i, (ext, data) in enumerate(found, 1):
         suffix = f"_{i}" if len(found) > 1 else ""
-        name = f"{prefix}_q{qno:02d}{suffix}.{ext}"
+        name = f"{prefix}_q{qno:02d}{label}{suffix}.{ext}"
         image_dir.mkdir(parents=True, exist_ok=True)
         (image_dir / name).write_bytes(base64.b64decode(data))
         paths.append(f"assets/time/{name}")
@@ -185,7 +185,12 @@ def main() -> int:
             passage = "\n".join(strip_html(p.get("passage", "")) for p in q.get("passage_desc", []))
             question_text = strip_html(stem_html)
             stem = strip_html(passage + "\n" + stem_html) or "Refer to the image for this question."
-            options = [strip_html(q.get(f"opt{i}", "")) for i in range(1, 5)]
+            options, option_images = [], []
+            for i in range(1, 5):
+                opt_html, opt_imgs = extract_images(q.get(f"opt{i}", ""), n, image_dir, prefix, f"_opt{chr(64+i)}")
+                text = strip_html(opt_html)
+                options.append(text or (f"See option {chr(64+i)} diagram" if opt_imgs else ""))
+                option_images.append(opt_imgs[0] if opt_imgs else None)
             if len(options) != 4 or any(not o for o in options):
                 raise SystemExit(f"Q{n} has invalid options: {options}")
             explanation = re.sub(r"[ \t]+", " ", ocr.get(n, "")).strip()
@@ -215,6 +220,8 @@ def main() -> int:
                 "memory_based": False,
                 "image": images[0] if images else None,
             }
+            if any(option_images):
+                qobj["option_images"] = option_images
             if len(images) > 1:
                 qobj["images"] = images
             questions.append(qobj)
@@ -245,7 +252,12 @@ def main() -> int:
     )
 
     def opts(q):
-        return "\n".join(f"- {o}" for o in q["options"])
+        lines = []
+        opt_imgs = q.get("option_images") or []
+        for i, o in enumerate(q["options"]):
+            suffix = f" [View diagram](../../Exam_Portal/{opt_imgs[i]})" if i < len(opt_imgs) and opt_imgs[i] else ""
+            lines.append(f"- {o}{suffix}")
+        return "\n".join(lines)
 
     def img(q):
         return f"\n[View question image](../../Exam_Portal/{q['image']})\n" if q.get("image") else ""

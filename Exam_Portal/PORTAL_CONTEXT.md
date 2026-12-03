@@ -13,8 +13,8 @@ This document is the handover/context file for agents and future maintainers. Re
 `Exam_Portal/` is a **zero-install, offline single-page application** for SNAP 2026 preparation. It turns the surrounding `~/Desktop/SNAP` study workspace into a clickable portal:
 
 - Browse study notes and mock papers in an in-app Markdown/CSV reader.
-- Take 19 active timed mock/PDF sets plus custom practice sets, all with negative marking. The 20 original mock papers are archived from the timed catalog because their difficulty does not match the current exam.
-- Practice from a 2,736-question bank with filters.
+- Take 21 active timed mock/PDF sets plus custom practice sets, all with negative marking. The 20 original mock papers are archived from the timed catalog because their difficulty does not match the current exam.
+- Practice from a 2,856-question bank with filters.
 - Review every finished attempt, see section accuracy and weakest topics.
 - Keep progress in the browser and export/import it as JSON.
 - Work entirely from `file://` — no server, build step, network or dependencies at runtime.
@@ -269,7 +269,7 @@ window.SNAP_DOCS = {
 
 - Includes `.md` and `.csv` files outside `Exam_Portal/`.
 - Excludes `.git`, `node_modules`, hidden directories and the portal itself.
-- 276 entries currently: 273 Markdown + 3 CSV.
+- 284 entries currently: 281 Markdown + 3 CSV.
 - `renderDoc()` detects `.csv` and renders a table; Markdown uses `mdToHtml()`.
 
 ### 5.4 Meta counts
@@ -278,16 +278,16 @@ window.SNAP_DOCS = {
 
 ```js
 {
-  bank: 2736,
-  quizReady: 2688,
-  uniquePractice: 2578,
+  bank: 2856,
+  quizReady: 2808,
+  uniquePractice: 2698,
   paperOnly: 48,
   duplicateCopies: 116,
   duplicateGroups: 112,
   mocks: 38,
-  activeMocks: 19,
+  activeMocks: 21,
   archivedMocks: 20,
-  docs: 276,
+  docs: 284,
   csvDocuments: 3,
   topicNotes: 49,
   original: 1846,
@@ -620,32 +620,32 @@ They historically patched `app.js`/README and appended to generated JS. The curr
 
 | Item | Count |
 |---|---:|
-| Runtime bank | 2,736 |
-| Quiz-ready | 2,688 |
-| Unique practice | 2,578 |
+| Runtime bank | 2,856 |
+| Quiz-ready | 2,808 |
+| Unique practice | 2,698 |
 | Paper-only | 48 |
 | Duplicate copies | 116 (112 groups) |
-| Active mock/PDF sets | 19 |
+| Active mock/PDF sets | 21 |
 | Archived original mocks | 20 |
-| Documents | 276 (273 Markdown + 3 CSV) |
+| Documents | 284 (281 Markdown + 3 CSV) |
 | Full topic notes | 49 |
 | Original questions | 1,846 |
 | Apti4All verified PYQs | 184 |
 | Official SIU PYQs | 0 |
 | Memory-based questions | 76 |
 
-Sections: English 564, LR 952, Quant 988, Ethics 232.  
-Difficulty: Easy 738, Moderate 1,406, Difficult 592.
+Sections: English 584, LR 992, Quant 1,028, Ethics 252.  
+Difficulty: Easy 748, Moderate 1,516, Difficult 592.
 
 ### 10.2 Mock groups
 
-- **TIME mocks (38–39):** OMET1002701 and OMET1002702 on the SNAP 2026 four-section pattern, 60 questions / 60 minutes each. Questions transcribed from the user's TIME account; answers from TIME's solution images. Third-party, not official SIU. Nine questions have figures under `assets/time/`.
+- **TIME mocks (38–41):** OMET1002701–OMET1002704 on the SNAP 2026 four-section pattern, 60 questions / 60 minutes each. Questions transcribed from the user's TIME account; answers from TIME's solution images. Third-party, not official SIU. Twenty-seven figure files live under `assets/time/`; diagram options are rendered in the quiz.
 - **Archived original SNAP 2026 (1–20):** 20 × 60 questions, 60 minutes. Retained in data and documents, but hidden from the timed-test catalog because they do not match the current exam difficulty. Question IDs remain available to old attempts and the practice bank.
 - **Verified PYQ (25–29):** Apti4All; 2024, 2022 and 2023 memory-based sets; 60/60/31/18/15 quiz questions; legacy three-section pattern.
 - **Third-party PDF (21–24):** Cracku 2022–24 and the SIBM Pune mock; 60/58/55/56 quiz questions; unverified.
 - **Attached PDF (30–37):** 2020–2025 PDFs; 55/53/44/55/55/3/32/6 quiz questions; unverified/memory-based.
 
-The mock catalog shows the 19 active sets. Partial sets use one minute per question in the timed runner; full 60-question papers use 60 minutes.
+The mock catalog shows the 21 active sets. Partial sets use one minute per question in the timed runner; full 60-question papers use 60 minutes.
 
 ### 10.3 Provenance rules
 
@@ -760,7 +760,7 @@ Use `SNAP_META.counts` and `SNAP_META.mocks`; do not type numbers into templates
 - CSV trackers render as tables and download.
 - Search finds documents/questions; question results open detail pages.
 - Practice bank hides paper-only/duplicate questions.
-- Mock catalog shows 19 active sets; Mocks 1–20 are absent from the catalog but their documents remain in Study Material.
+- Mock catalog shows 21 active sets; Mocks 1–20 are absent from the catalog but their documents remain in Study Material.
 - Mock 35 shows 3 quiz questions / 3 minutes; Mock 27 shows 31 / 31.
 - Dashboard shows Daily drill, weakest topic and Mistake notebook; Mistakes nav count updates after resolving.
 - Mobile 390px: sidebar, quiz, active bar, tables.
@@ -834,7 +834,7 @@ When adding these, preserve the no-dependency/offline design and the provenance 
   - normalized question bank with `quiz_ready`, `origin`, `duplicate_of`, `warnings`;
   - fixed AT32 sections/topics;
   - generated `meta.js` and computed counts;
-  - 276 docs including 3 CSV trackers;
+  - 284 docs including 3 CSV trackers;
   - data-driven mock catalog and corrected PYQ provenance page;
   - active-attempt persistence, global timer, resume bar, submit dialog;
   - permanent attempt history, section/topic analytics, weakest-20 practice;
