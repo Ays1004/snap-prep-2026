@@ -1,18 +1,19 @@
 {
-  "builtAt": "2026-12-04T03:13:33+05:30",
+  "builtAt": "2026-12-04T11:20:29+05:30",
   "counts": {
     "bank": 1608,
     "quizReady": 1608,
-    "uniquePractice": 1498,
+    "uniquePractice": 1468,
     "paperOnly": 0,
-    "duplicateCopies": 110,
-    "duplicateGroups": 106,
+    "duplicateCopies": 140,
+    "duplicateGroups": 137,
     "mocks": 21,
     "activeMocks": 21,
     "archivedMocks": 0,
     "archivedOriginalMocks": 20,
     "archivedOriginalQuestions": 1200,
     "brokenPdfRemoved": 48,
+    "questionRepairs": 279,
     "docs": 284,
     "csvDocuments": 3,
     "topicNotes": 49,
@@ -103,6 +104,288 @@
     "AP112007",
     "PY22E08"
   ],
+  "question_repairs_applied": [
+    "AP112011",
+    "AP112012",
+    "AP112014",
+    "AP112022",
+    "AP112023",
+    "AP112024",
+    "AP112025",
+    "AP112026",
+    "AP112039",
+    "AP112040",
+    "AP112041",
+    "AP112042",
+    "AP112043",
+    "AP112044",
+    "AP112045",
+    "AP112046",
+    "AP112050",
+    "AP112051",
+    "AP112052",
+    "AP112053",
+    "AP112054",
+    "AP112055",
+    "AP112056",
+    "AP112057",
+    "AP112065",
+    "AP112066",
+    "AP112067",
+    "AP112068",
+    "AP112069",
+    "AP112070",
+    "AP112071",
+    "AP112072",
+    "AP112073",
+    "AP112074",
+    "AP112104",
+    "AP112105",
+    "AP112106",
+    "AP112107",
+    "AP112108",
+    "AP112109",
+    "AP112112",
+    "AP112114",
+    "AP112115",
+    "AP112118",
+    "AP14463",
+    "AP14490",
+    "AP14496",
+    "AP14504",
+    "AP14521",
+    "AT30E04",
+    "AT30E05",
+    "AT30E06",
+    "AT30E07",
+    "AT30E08",
+    "AT30E09",
+    "AT30E11",
+    "AT30E12",
+    "AT30L37",
+    "AT30L38",
+    "AT30L39",
+    "AT30L41",
+    "AT30L42",
+    "AT30L44",
+    "AT30L45",
+    "AT30L46",
+    "AT30L47",
+    "AT30L50",
+    "AT30L51",
+    "AT30L52",
+    "AT30L53",
+    "AT30L54",
+    "AT30L57",
+    "AT30L58",
+    "AT30Q17",
+    "AT30Q18",
+    "AT30Q19",
+    "AT30Q20",
+    "AT30Q21",
+    "AT30Q22",
+    "AT30Q23",
+    "AT30Q24",
+    "AT30Q27",
+    "AT30Q28",
+    "AT30Q32",
+    "AT30Q33",
+    "AT30Q34",
+    "AT30Q35",
+    "AT31E01",
+    "AT31E02",
+    "AT31E04",
+    "AT31E05",
+    "AT31E06",
+    "AT31E12",
+    "AT31E13",
+    "AT31E14",
+    "AT31E15",
+    "AT31L16",
+    "AT31L17",
+    "AT31L18",
+    "AT31L19",
+    "AT31L22",
+    "AT31L23",
+    "AT31L24",
+    "AT31L25",
+    "AT31L26",
+    "AT31L29",
+    "AT31L30",
+    "AT31L31",
+    "AT31L32",
+    "AT31L35",
+    "AT31L36",
+    "AT31L37",
+    "AT31L38",
+    "AT31L39",
+    "AT31Q42",
+    "AT31Q43",
+    "AT31Q44",
+    "AT31Q45",
+    "AT31Q46",
+    "AT31Q47",
+    "AT31Q48",
+    "AT31Q50",
+    "AT31Q51",
+    "AT31Q52",
+    "AT31Q53",
+    "AT31Q55",
+    "AT31Q56",
+    "AT31Q57",
+    "AT31Q58",
+    "AT31Q59",
+    "AT32E01",
+    "AT32E02",
+    "AT32E03",
+    "AT32E06",
+    "AT32E08",
+    "AT32E09",
+    "AT32E10",
+    "AT32E11",
+    "AT32E12",
+    "AT32E13",
+    "AT32E15",
+    "AT32E16",
+    "AT32E17",
+    "AT32E18",
+    "AT32E19",
+    "AT32E20",
+    "AT32E21",
+    "AT32E22",
+    "AT32E27",
+    "AT32E32",
+    "AT32E33",
+    "AT32E36",
+    "AT32E37",
+    "AT32E38",
+    "AT32E39",
+    "AT32E42",
+    "AT32E45",
+    "AT32E46",
+    "AT32E47",
+    "AT32E49",
+    "AT32E50",
+    "AT32E51",
+    "AT32E52",
+    "AT32E53",
+    "AT32E54",
+    "AT32E56",
+    "AT33E01",
+    "AT33E04",
+    "AT33E10",
+    "AT33E12",
+    "AT33E13",
+    "AT33E14",
+    "AT33L39",
+    "AT33L40",
+    "AT33L42",
+    "AT33L43",
+    "AT33L44",
+    "AT33L45",
+    "AT33L46",
+    "AT33L47",
+    "AT33L48",
+    "AT33L49",
+    "AT33L50",
+    "AT33L51",
+    "AT33L52",
+    "AT33L53",
+    "AT33L55",
+    "AT33L57",
+    "AT33Q16",
+    "AT33Q17",
+    "AT33Q19",
+    "AT33Q20",
+    "AT33Q21",
+    "AT33Q23",
+    "AT33Q24",
+    "AT33Q25",
+    "AT33Q26",
+    "AT33Q27",
+    "AT33Q28",
+    "AT33Q29",
+    "AT33Q30",
+    "AT33Q31",
+    "AT33Q32",
+    "AT33Q33",
+    "AT33Q34",
+    "AT33Q35",
+    "AT34E01",
+    "AT34E04",
+    "AT34E10",
+    "AT34E12",
+    "AT34E13",
+    "AT34E14",
+    "AT34L37",
+    "AT34L38",
+    "AT34L39",
+    "AT34L40",
+    "AT34L42",
+    "AT34L43",
+    "AT34L44",
+    "AT34L45",
+    "AT34L46",
+    "AT34L47",
+    "AT34L48",
+    "AT34L49",
+    "AT34L50",
+    "AT34L51",
+    "AT34L52",
+    "AT34L53",
+    "AT34L55",
+    "AT34L57",
+    "AT34Q16",
+    "AT34Q17",
+    "AT34Q19",
+    "AT34Q20",
+    "AT34Q21",
+    "AT34Q23",
+    "AT34Q24",
+    "AT34Q25",
+    "AT34Q26",
+    "AT34Q27",
+    "AT34Q28",
+    "AT34Q29",
+    "AT34Q30",
+    "AT34Q31",
+    "AT34Q32",
+    "AT34Q33",
+    "AT34Q34",
+    "AT34Q35",
+    "AT35E02",
+    "AT35E03",
+    "AT35E04",
+    "AT36Q03",
+    "AT36Q04",
+    "AT36Q05",
+    "AT36Q06",
+    "AT36Q07",
+    "AT36Q10",
+    "AT36Q11",
+    "AT36Q15",
+    "AT36Q16",
+    "AT36Q17",
+    "AT36Q18",
+    "AT36Q19",
+    "AT36Q24",
+    "AT36Q25",
+    "AT36Q27",
+    "AT36Q28",
+    "AT36Q30",
+    "AT36Q37",
+    "AT36Q39",
+    "AT37Q04",
+    "AT37Q06",
+    "PY22Q51",
+    "PY22Q57",
+    "PY23Q45",
+    "PY23Q57",
+    "PY24E13",
+    "PY24L33",
+    "PY24Q41"
+  ],
+  "question_repairs_missing": [],
   "paper_only_ids": [],
   "five_option_ids": [
     "PY22E08",
@@ -133,6 +416,14 @@
       "PY22E07",
       "AP112006"
     ],
+    "identify the source of the phrase given below de facto": [
+      "PY22E12",
+      "AP112011"
+    ],
+    "fill in the blanks with the most appropriate word from the options given my boss let me time off work": [
+      "PY22E13",
+      "AP112012"
+    ],
     "fill in the blanks with the appropriate words the government has ruled out the possibility of including the petroleum products gst": [
       "PY22E14",
       "AP112013"
@@ -145,6 +436,22 @@
       "PY22L17",
       "AP112036"
     ],
+    "statement over consumption of coke has been linked to many unpleasant side effects including hair loss which of the following if true does the most to weaken the author s claim": [
+      "PY22L21",
+      "AP112040"
+    ],
+    "in each of the following questions a statement is followed by two courses of action a course of action is taken for redressal follow up etc read the statement carefully and choose the correct answer accordingly statement the residents of anna colony are complaining about the menace caused by the excessive number of street dogs conclusion i the city corporation should cull the street dogs conclusion ii the city corporation must neuter the street dogs and relocate them to animal shelters": [
+      "PY22L24",
+      "AP112043"
+    ],
+    "a machine codes eat as 100 and cat as 60 which of the following words will be coded as 40320": [
+      "PY22L25",
+      "AP112044"
+    ],
+    "pointing to a photograph monica female said the man in the photograph is the only son of my father s only brother s daughter how is monica related to the person in the photograph": [
+      "PY22L27",
+      "AP112046"
+    ],
     "read the information carefully and answer the given questions a k p d r s and t are members of a family such that 1 a is the husband of t 2 k is the son of r 3 p is the daughter of a 4 d is the wife of s who is the brother of p 5 r is married to p how is k related to s": [
       "PY22L28",
       "AP112047"
@@ -156,6 +463,34 @@
     "what should come in place of question mark in the following number series 1 2 7 14 23": [
       "PY22L30",
       "AP112049"
+    ],
+    "a series is given with one term missing select the correct alternative from the given ones that will complete the series sb uz wx": [
+      "PY22L32",
+      "AP112051"
+    ],
+    "in each of the following questions find the odd word letters number pair from the given alternatives": [
+      "PY22L33",
+      "AP112052"
+    ],
+    "in the question two statements are given followed by two conclusions i and ii you have to consider the statements to be true even if it seems to be at variance from commonly known facts you have to decide which of the given conclusions if any follows from the given statements statement 1 all circles are rectangles statement 2 no circle is triangle conclusion i some rectangles being triangles is a possibility conclusion ii all triangles are rectangles": [
+      "PY22L34",
+      "AP112053"
+    ],
+    "it has been 25 days since sofu first met her friend kitto kitto had promised to meet her today but when sofu called he said they could only meet on a wednesday 10 days from now on which day of the week did they first meet": [
+      "PY22L35",
+      "AP112054"
+    ],
+    "question in a village there are three types of people knights knaves and jokers knights always tell the truth knaves always lie and jokers can either tell the truth or lie you encounter three villagers a b and c each of them belongs to one of the three types they make the following statements a b is a knight b c is a knave c a and b are of the same type determine the types of a b and c": [
+      "PY22L36",
+      "AP112055"
+    ],
+    "at what time between 3 and 4 o clock will the hands of a clock be together": [
+      "PY22L37",
+      "AP112056"
+    ],
+    "find the time shown by the clock if the hour hand is between 8 and 9 and the minute hand is pointing in the exact opposite direction of the hour hand": [
+      "PY22L38",
+      "AP112057"
     ],
     "a machine rearranges word and numbers as shown in the steps below input goose fun everyone 18 36 25 ail 66 step 1 ail goose fun everyone 18 36 25 66 step 2 ail 66 goose fun everyone 18 36 25 step 3 ail 66 everyone goose fun 18 36 25 step 4 ail 66 everyone 36 goose fun 18 25 step 5 ail 66 everyone 36 fun goose 18 25 last step ail 66 everyone 36 fun 25 goose 18 using this information answer the questions below cat 80 disc 12 44 33 too much if the above is the step 3 what will be step 6": [
       "PY22L40",
@@ -180,6 +515,26 @@
     "find the number of ways of arranging the letters of the word important such that imp are always together in any order": [
       "PY22Q46",
       "AP112020"
+    ],
+    "the sum of all natural numbers less than 201 which are divisible by either 5 or 6 but not by both is": [
+      "PY22Q48",
+      "AP112022"
+    ],
+    "in a college consisting of 200 students 112 students took the maths olympiad 160 students took the physics olympiad and 128 students took the chemistry olympiad if each student in the college takes at least one of the three exams what is the minimum number of students who took all the three exams": [
+      "PY22Q49",
+      "AP112023"
+    ],
+    "if the radius and height of a solid cone are increased by 10 and 20 respectively by what percentage the volume of the cone is increased": [
+      "PY22Q50",
+      "AP112024"
+    ],
+    "the area of a circle is 616 m a rectangle has length equal to the circle s diameter and width equal to the circle s radius what is the area of the rectangle": [
+      "PY22Q51",
+      "AP112025"
+    ],
+    "in the given diagram abcd is a square of area 300 sq cm if triangle abe is an equilateral triangle what is the radius of the circle shown in the figure": [
+      "PY22Q52",
+      "AP112026"
     ],
     "the revenue and the operating expenses as a percentage of revenue of five companies a b c d and e is given in the following table the revenue is given in crores profit revenue operating expenses what is the average profit of companies a and e in crores": [
       "PY22Q54",
@@ -209,6 +564,42 @@
       "PY24E05",
       "AP112064"
     ],
+    "identify the figure of speech in the below given sentence i am feeling awfully good today": [
+      "PY24E06",
+      "AP112065"
+    ],
+    "select the antonym of diffidence": [
+      "PY24E07",
+      "AP112066"
+    ],
+    "select the option which best captures the meaning of the compound word given below thoroughfare": [
+      "PY24E08",
+      "AP112067"
+    ],
+    "identify the correct phrasal verb from the list given below in the given sentence the team continued to slack off on their responsibilities causing the manager to on them": [
+      "PY24E09",
+      "AP112068"
+    ],
+    "select the word with the correct spelling": [
+      "PY24E10",
+      "AP112069"
+    ],
+    "identify the origin source of the given word below check": [
+      "PY24E11",
+      "AP112070"
+    ],
+    "which of the following statements are grammatically correct a looking around the class only a few hands were raised in response b i was under the impression that the firm was being managed by the engineer from china c being the first born she has always had a lot of responsibility on her shoulders": [
+      "PY24E12",
+      "AP112071"
+    ],
+    "the mba 1 is hardly a prerequisite for success but it 2 certainly helps 3 and it has been getting more important 4 in recent years most 5 mba programs equip their graduates to understand how 6 to deal with many of the important questions that their organizations will need to tackle 7 over time and 8 that they will face in their careers the above italicized numbered words will be correctly represented by the following parts of speech": [
+      "PY24E14",
+      "AP112073"
+    ],
+    "four sentences are given below these sentences when rearranged in proper order form a logical and meaningful paragraph rearrange the sentences and choose the correct order as the answer a one of the most prominent and romantic characters in the history of the oriental world is cyrus the great b the territory over which cyrus bore rule extended nearly three thousand miles from east to west and fifteen hundred miles from north to south c he was the founder and organizer of the greatest empire the world has seen d even with such a big empire it is a matter of regret that so little is really known of the persian hero both in the matter of events and also of exact dates": [
+      "PY24E15",
+      "AP112074"
+    ],
     "each of the following questions has a series of numbers which follow a definite pattern except for one number identify the incorrect term of the series 4 18 48 100 180 295": [
       "PY24L16",
       "AP112095"
@@ -229,19 +620,43 @@
       "PY24L24",
       "AP112103"
     ],
+    "if danger is written as rdeagn in a certain code then how would parallel be written in that code": [
+      "PY24L25",
+      "AP112104"
+    ],
+    "rohit is the son of rajesh s father s brother s how is rohit related to rajesh": [
+      "PY24L26",
+      "AP112105"
+    ],
+    "pointing to a photograph mukesh said this man s father is the father in law of my sister s husband s mother in law how is the man in the photograph related to mukesh": [
+      "PY24L27",
+      "AP112106"
+    ],
+    "at what time between 4 and 5 o clock will the minute and hour hands be together": [
+      "PY24L28",
+      "AP112107"
+    ],
+    "if 1st july 1977 was a friday then 1st july 1970 was a": [
+      "PY24L29",
+      "AP112108"
+    ],
+    "a watch gains 7 seconds in 4 minutes and is correctly set at 10 00 am what time will it show at 11 00 pm on the same day": [
+      "PY24L30",
+      "AP112109"
+    ],
     "in each of the questions given below which one of the five answer figures on the right should come after the problem figures on the left if the sequence were continued": [
       "PY24L31",
       "PY24L32",
       "AP112110",
       "AP112111"
     ],
+    "an operator is defined by a b a b given 2 5 32 what is the value of 4 1 2": [
+      "PY24L33",
+      "AP112112"
+    ],
     "directions for the following five questions study the following information carefully and answer the given questions in a certain code language make your trip interesting is written as de la pa ni your trip be customized is written as ha ni ta de customized trip always good is written as ta fa ka ni and good make me happy is written as ka ro pa na which of the following represents good trip always interesting": [
       "PY24L34",
       "AP112113"
-    ],
-    "a statement is given followed by two assumptions numbered i and ii consider the statement to be true even if it is at variance with commonly known facts you have to decide which of the assumptions if any follow from the given statement statement after the reserve bank of india s adoption of a flexible inflation targeting framework from august 2016 the rules of monetary policy have changed in india with the central bank becoming even more focused on anchoring inflation and inflation expectations than ever before assumptions i there was a perceived need or rationale for the rbi to shift its monetary policy framework in 2016 suggesting that the previous rules may have been inadequate ii monetary policy can be adjusted and adapted to changing economic conditions and goals such as inflation targeting": [
-      "PY24L35",
-      "AP112114"
     ],
     "in the given questions below few statements are given and are followed by two courses of action numbered i and ii on the basis of the information given you have to assume everything in the statement to be true and then decide which of the suggested courses of action logically follow s for pursuing statement a large number of people from city x are admitted in hospitals and are diagnosed to be suffering from malaria courses of action i the municipal authority of the city x should take immediate steps to carry out extensive fumigation ii city x should be vacated immediately": [
       "PY24L37",
@@ -250,6 +665,10 @@
     "in the question below a statement is given followed by two arguments choose the most appropriate option statement companies serious about more harmonious relationships with the contractual workforce should offer them a pathway to up skill and be employed as permanent workers over time argument i building a good relationship with the contractual workforce will help both the companies and the employees to progress ii the policy of offering contractual workers permanent status is likely to face opposition from existing permanent staff": [
       "PY24L38",
       "AP112117"
+    ],
+    "in the following question two statements numbered i and ii are given there may be cause and effect relationship between the two statements these two statements may be the effect of the same cause or independent causes these statements may be independent causes without having any relationship i the country has seen no major breakthrough in medical research in the past few years ii the government two years back had banned patents and royalties on medicines": [
+      "PY24L39",
+      "AP112118"
     ],
     "the question given below consists of some statements you need to decide which of the statements is are the cause of the situation or effect of the situation and accordingly choose your answer from the alternative given below each question statements i a new covid variant named omicron is spreading rapidly in the country lots of new cases are being reported in a short period of time ii the central government is in a dilemma on whether to proceed with a lockdown or not": [
       "PY24L40",
@@ -303,21 +722,16 @@
       "PY24Q60",
       "AP112094"
     ],
-    "in the following question choose the word which is the exact opposite of the given": [
-      "AT31E04",
-      "AT34E04",
-      "AT33E04"
-    ],
     "find the correctly spelt word": [
       "AT31E11",
       "AT34E11",
       "AT33E11"
     ],
-    "arrange the following words in lexicographical dictionary order from highest to": [
-      "AT32E32",
-      "AT32E33"
+    "two statements are given identify the cause effect relationship if any i the prices of petrol and diesel in the domestic market have remained unchanged for the past few months ii the crude oil prices in the international market have gone up substantially in the last few months": [
+      "AT31L22",
+      "AT31L23"
     ],
-    "in the question below each passage consists of six sentences the first s1 and sixth": [
+    "in the question below each passage consists of six sentences the first s1 and sixth s6 sentences are fixed the middle four sentences p q r s are jumbled find the proper order of the four sentences s1 the library is a place where knowledge is preserved and shared with all p students and researchers often visit to find useful information for their studies q it houses thousands of books journals and digital resources on various subjects r the peaceful environment helps visitors focus and absorb knowledge effectively s librarians play a crucial role in organizing and maintaining these resources s6 thus the library serves as a treasure trove of wisdom for generations": [
       "AT34E01",
       "AT33E01"
     ],
@@ -328,6 +742,10 @@
     "hit the nail on the head": [
       "AT34E03",
       "AT33E03"
+    ],
+    "in the following question choose the word which is the exact opposite of the given word ardent": [
+      "AT34E04",
+      "AT33E04"
     ],
     "she said i have completed my assignment on time": [
       "AT34E05",
@@ -349,19 +767,19 @@
       "AT34E09",
       "AT33E09"
     ],
-    "in the following question choose the word which best expresses the meaning of the": [
+    "in the following question choose the word which best expresses the meaning of the given word benevolent": [
       "AT34E10",
       "AT33E10"
     ],
-    "the manager s decision to fire the employee was seen as a": [
+    "the manager s decision to fire the employee was seen as a act of revenge rather than a professional choice": [
       "AT34E12",
       "AT33E12"
     ],
-    "despite his repeated failures the entrepreneur remained": [
+    "despite his repeated failures the entrepreneur remained in his pursuit of success": [
       "AT34E13",
       "AT33E13"
     ],
-    "choose the pair that best expresses the same relationship as florist": [
+    "choose the pair that best expresses the same relationship as florist flowers": [
       "AT34E14",
       "AT33E14"
     ],
@@ -369,23 +787,23 @@
       "AT34E15",
       "AT33E15"
     ],
-    "on a certain principal ci and si at a certain rate of interest for 2 years is 16560": [
+    "on a certain principal ci and si at a certain rate of interest for 2 years is 16560 and 14400 respectively find the principal and rate of interest per annum": [
       "AT34Q16",
       "AT33Q16"
     ],
-    "x y z 850 if x is reduced by 100 y by 25 and z by 50 then": [
+    "x y z 850 if x is reduced by 100 y by 25 and z by 50 then x 100 y 25 1 2 and y 25 z 50 5 6 find the original value of x y": [
       "AT34Q17",
       "AT33Q17"
     ],
-    "average monthly expenditure for january june is 3200 he spends 3000 july": [
+    "average monthly expenditure for january june is 3200 he spends 3000 july 3600 aug 3900 sept 4200 oct if november s expenditure is 50 of december s and the average for the entire year is 3200 find november s expenditure": [
       "AT34Q19",
       "AT33Q19"
     ],
-    "ram and shyam are 10 km apart they both see a hot air balloon making angles of": [
+    "ram and shyam are 10 km apart they both see a hot air balloon making angles of elevation 60 and 30 respectively what is the height at which the balloon could be flying": [
       "AT34Q20",
       "AT33Q20"
     ],
-    "a manufacturer makes 1500 articles at the cost of 120 paisa per article he fixes the": [
+    "a manufacturer makes 1500 articles at the cost of 120 paisa per article he fixes the selling price such that if only 1200 articles are sold he makes 80 profit on the total outlay however 240 articles get spoilt and he sells the remaining stock at this price find the actual profit percentage on total outlay": [
       "AT34Q21",
       "AT33Q21"
     ],
@@ -393,55 +811,51 @@
       "AT34Q22",
       "AT33Q22"
     ],
-    "in a box there are 3 red marbles 3 blue marbles and 7 green marbles if 2 marbles": [
+    "in a box there are 3 red marbles 3 blue marbles and 7 green marbles if 2 marbles are picked randomly find the probability of picking two non green marbles": [
       "AT34Q23",
       "AT33Q23"
     ],
-    "45000 is deposited at compound interest for 4 years the rates are 6 1st year": [
+    "45000 is deposited at compound interest for 4 years the rates are 6 1st year then increase by 1 each year so 7 8 9 find the approximate amount at the end of 4 years": [
       "AT34Q24",
       "AT33Q24"
     ],
-    "a shopkeeper marks 30 above cost and allows a 15 discount he also uses a": [
+    "a shopkeeper marks 30 above cost and allows a 15 discount he also uses a faulty balance sells 1 kg but delivers only 800 g find his actual profit percentage": [
       "AT34Q25",
       "AT33Q25"
     ],
-    "ritu wants to make a trapezium such that ab is parallel to cd abc 90 and": [
+    "ritu wants to make a trapezium such that ab is parallel to cd abc 90 and bad 45 lengths cd 5 cm and bc 4 cm find the area of the trapezium": [
       "AT34Q26",
       "AT33Q26"
     ],
-    "if 100 fewer students had applied and 50 fewer were selected the ratio": [
+    "if 100 fewer students had applied and 50 fewer were selected the ratio selected unselected would be 7 4 in reality the ratio selected unselected was 3 2 how many students had applied": [
       "AT34Q27",
       "AT33Q27"
     ],
-    "find the smallest number between 2000 and 3000 that is exactly divisible by 21 24": [
+    "find the smallest number between 2000 and 3000 that is exactly divisible by 21 24 and 28": [
       "AT34Q28",
       "AT33Q28"
     ],
-    "based on the given pattern find the next term of the given series 5 6 16 57 244": [
+    "based on the given pattern find the next term of the given series 5 6 16 57 244 1245": [
       "AT34Q29",
       "AT33Q29"
     ],
-    "there are 3 different types of rice weighing 435 493 and 551 kg respectively the": [
+    "there are 3 different types of rice weighing 435 493 and 551 kg respectively the rice is packed in bags so that no two types are mixed and all bags are of equal size find the least number of bags": [
       "AT34Q30",
       "AT33Q30"
     ],
-    "776 is divided among 300 students boys and girls each boy gets 2 40 and each": [
+    "776 is divided among 300 students boys and girls each boy gets 2 40 and each girl gets 2 80 find the number of girls": [
       "AT34Q31",
       "AT33Q31"
     ],
-    "find": [
-      "AT34Q32",
-      "AT33Q32"
-    ],
-    "below is the export and import data of a company which year has the lowest": [
+    "below is the export and import data of a company which year has the lowest percentage fall in imports from the previous year": [
       "AT34Q33",
       "AT33Q33"
     ],
-    "two oranges three bananas and four apples cost 15 three oranges two bananas": [
+    "two oranges three bananas and four apples cost 15 three oranges two bananas and one apple cost 10 how much will i pay for 3 oranges 3 bananas and 3 apples": [
       "AT34Q34",
       "AT33Q34"
     ],
-    "two equal glasses filled with mixtures of alcohol and water in the proportions of": [
+    "two equal glasses filled with mixtures of alcohol and water in the proportions of 2 1 and 1 1 respectively were emptied into a third glass what is the proportion of alcohol and water in the third glass": [
       "AT34Q35",
       "AT33Q35"
     ],
@@ -449,19 +863,11 @@
       "AT34L36",
       "AT33L36"
     ],
-    "three thieves m b and v each make one statement only one statement is true": [
-      "AT34L37",
-      "AT33L37"
-    ],
-    "a clock is correct on monday at 3 00 am but gains 2 minutes per hour what time": [
-      "AT34L38",
-      "AT33L38"
-    ],
-    "find the missing code": [
+    "find the missing code l1 1o2 2 j2 2q3 3 f4 4u5 5 d5 5w6 6": [
       "AT34L39",
       "AT33L39"
     ],
-    "a introduces b she is the wife of the grandson of the father of my father what is": [
+    "a introduces b she is the wife of the grandson of the father of my father what is b s relation to a": [
       "AT34L40",
       "AT33L40"
     ],
@@ -469,51 +875,51 @@
       "AT34L41",
       "AT33L41"
     ],
-    "find the correct number that will complete the series 14 26 36 44 50": [
+    "find the correct number that will complete the series 14 26 36 44 50 56": [
       "AT34L42",
       "AT33L42"
     ],
-    "statement company has made it compulsory to mark online attendance using": [
+    "statement company has made it compulsory to mark online attendance using facial recognition software notice in an office assumptions 1 notice will be read": [
       "AT34L43",
       "AT33L43"
     ],
-    "earthquake happened in the ocean due to the earthquake tsunami waves": [
+    "earthquake happened in the ocean due to the earthquake tsunami waves occurred due to the tsunami there were 192 deaths and loss of 7 million usd of property identify the effects": [
       "AT34L44",
       "AT33L44"
     ],
-    "statements some m are l all h are w some w are m": [
+    "statements some m are l all h are w some w are m conclusions i all m are w ii some h are l iii some w are h": [
       "AT34L45",
       "AT33L45"
     ],
-    "how is mrs mohan related to sumit": [
+    "how is mrs mohan related to sumit adhir mishra has three children urmila raghu and sumit sumit married roma the eldest daughter of mr and mrs mohan": [
       "AT34L46",
       "AT33L46"
     ],
-    "what is the surname of sohan": [
+    "what is the surname of sohan sohan and shivendar are sons of sumit and roma sumit s father is adhir mishra": [
       "AT34L47",
       "AT33L47"
     ],
-    "raj travelled from a point x straight to y at a distance of 80 m he turned right": [
+    "raj travelled from a point x straight to y at a distance of 80 m he turned right and walked 50 m then again turned right and walked 70 m finally he turned right and walked 50 m how far is he from the starting point": [
       "AT34L48",
       "AT33L48"
     ],
-    "if they are arranged in descending order of their ages who will be in the third": [
+    "if they are arranged in descending order of their ages who will be in the third position": [
       "AT34L49",
       "AT33L49"
     ],
-    "if they are arranged in ascending order of their height who will be in the fourth": [
+    "if they are arranged in ascending order of their height who will be in the fourth position": [
       "AT34L50",
       "AT33L50"
     ],
-    "if it is possible to make a meaningful word with the second the fifth and the eighth": [
+    "if it is possible to make a meaningful word with the second the fifth and the eighth letters of the word caretaker which of the following will be the first letter of that word if no such word can be made give x as answer if more than one such word can be made give m as the answer": [
       "AT34L51",
       "AT33L51"
     ],
-    "which among the following regions represent the graduates or teachers but not": [
+    "which among the following regions represent the graduates or teachers but not politicians": [
       "AT34L52",
       "AT33L52"
     ],
-    "which among the following regions represent the graduate politicians but not the": [
+    "which among the following regions represent the graduate politicians but not the members of parliament": [
       "AT34L53",
       "AT33L53"
     ],
@@ -521,7 +927,7 @@
       "AT34L54",
       "AT33L54"
     ],
-    "there are four trees lemon coconut mango and neem each at a different": [
+    "there are four trees lemon coconut mango and neem each at a different corner of a rectangular plot a well is located at one corner and a cabin at another corner lemon and coconut trees are on either side of the gate which is located at the centre of side opposite to the side extremes of which the well and cabin are located the mango tree is not at the corner where the cabin is located which of the following pairs can be diagonally opposite to each other in the plot": [
       "AT34L55",
       "AT33L55"
     ],
@@ -529,7 +935,7 @@
       "AT34L56",
       "AT33L56"
     ],
-    "select the combination of numbers so that letters arranged accordingly will form a": [
+    "select the combination of numbers so that letters arranged accordingly will form a meaningful word": [
       "AT34L57",
       "AT33L57"
     ],

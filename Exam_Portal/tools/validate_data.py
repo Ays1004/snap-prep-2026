@@ -24,6 +24,7 @@ DOCS_PATH = os.path.join(PORTAL, "data", "docs.js")
 APP_PATH = os.path.join(PORTAL, "assets", "app.js")
 ARCHIVE_PATH = os.path.join(PORTAL, "data", "archived_original_mocks.json")
 CLEANUP_PATH = os.path.join(PORTAL, "data", "bank_cleanup.json")
+REPAIRS_PATH = os.path.join(PORTAL, "data", "question_repairs.json")
 
 VALID_SECTIONS = {"English", "LR", "Quant", "Ethics"}
 SECTION_LABELS = {
@@ -103,6 +104,10 @@ def main() -> int:
             cleanup = json.load(fh)
         removed_broken_ids = set(cleanup.get("removed_broken_pdf", {}))
         trimmed_ids = set(cleanup.get("five_option_trimmed", []))
+    repair_ids = set()
+    if os.path.exists(REPAIRS_PATH):
+        with open(REPAIRS_PATH, encoding="utf-8") as fh:
+            repair_ids = set(json.load(fh))
 
     errors: list[str] = []
     warnings: list[str] = []
@@ -110,6 +115,14 @@ def main() -> int:
         warnings.append("archived_original_mocks.json missing; archived mock IDs were not checked")
     if not os.path.exists(CLEANUP_PATH):
         warnings.append("bank_cleanup.json missing; broken-PDF removals were not checked")
+    if not os.path.exists(REPAIRS_PATH):
+        warnings.append("question_repairs.json missing; curated stem repairs were not checked")
+    time_repairs = sorted(qid for qid in repair_ids if qid.startswith("TIME"))
+    if time_repairs:
+        errors.append(f"TIME questions present in question_repairs.json: {time_repairs[:5]}")
+    missing_repairs = sorted(qid for qid in repair_ids if qid not in {q.get("id") for q in bank})
+    if missing_repairs:
+        errors.append(f"Repairs target missing question IDs: {missing_repairs[:5]}")
     by_id = {}
     duplicate_ids = []
     duplicate_groups = defaultdict(list)
@@ -291,6 +304,7 @@ def main() -> int:
             "archived_original_ids": len(archived_ids),
             "removed_broken_pdf": len(removed_broken_ids),
             "five_option_trimmed": len(trimmed_ids),
+            "question_repairs": len(repair_ids),
         },
         "sections": dict(section_counts),
         "difficulties": dict(difficulty_counts),

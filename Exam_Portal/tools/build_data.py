@@ -33,6 +33,7 @@ META_PATH = os.path.join(PORTAL, "data", "meta.js")
 REPORT_PATH = os.path.join(HERE, "data_report.json")
 ARCHIVE_PATH = os.path.join(PORTAL, "data", "archived_original_mocks.json")
 CLEANUP_PATH = os.path.join(PORTAL, "data", "bank_cleanup.json")
+REPAIRS_PATH = os.path.join(PORTAL, "data", "question_repairs.json")
 
 PLACEHOLDERS = ("[no options printed", "[image-based")
 VALID_SECTIONS = {"English", "LR", "Quant", "Ethics"}
@@ -362,6 +363,27 @@ def main() -> int:
         for mock_no in list(mocks):
             mocks[mock_no] = [qid for qid in mocks[mock_no] if qid not in removed_ids]
 
+    # Apply curated stem/option/explanation repairs. These are source-checked
+    # reconstructions for PDF items whose first line was truncated, plus a few
+    # questions whose source printed the sentence in fragments. Never apply a
+    # repair to a TIME question.
+    repairs = {}
+    if os.path.exists(REPAIRS_PATH):
+        repairs = json.load(open(REPAIRS_PATH, encoding="utf-8"))
+    applied_repairs = []
+    for q in bank:
+        qid = q.get("id", "")
+        if qid.startswith("TIME"):
+            continue
+        repair = repairs.get(qid)
+        if not repair:
+            continue
+        for key in ("stem", "options", "answer", "explanation", "shortcut"):
+            if key in repair:
+                q[key] = repair[key]
+        applied_repairs.append(qid)
+    missing_repairs = sorted(set(repairs) - {q.get("id") for q in bank})
+
     for q in bank:
         strip_generated_fields(q)
         q["stem"] = math_to_text(q.get("stem", ""))
@@ -444,6 +466,7 @@ def main() -> int:
             "archivedOriginalMocks": len(archived_mock_numbers),
             "archivedOriginalQuestions": len(archived_ids),
             "brokenPdfRemoved": len(removed_ids),
+            "questionRepairs": len(applied_repairs),
             "docs": len(docs),
             "csvDocuments": sum(1 for p in docs if p.lower().endswith(".csv")),
             "topicNotes": sum(1 for t in docs.values() if "## 1. Concept" in t),
@@ -487,6 +510,8 @@ def main() -> int:
         "broken_pdf_questions_removed": len(removed_ids),
         "broken_pdf_removed_ids": sorted(removed_ids),
         "five_option_trimmed": sorted(trimmed_ids),
+        "question_repairs_applied": sorted(applied_repairs),
+        "question_repairs_missing": missing_repairs,
         "paper_only_ids": [q["id"] for q in bank if not q["quiz_ready"]],
         "five_option_ids": [q["id"] for q in bank if q.get("warnings")],
         "duplicate_groups": {k: [q["id"] for q in v] for k, v in duplicate_groups.items()},

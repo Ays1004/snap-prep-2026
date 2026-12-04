@@ -71,6 +71,7 @@ SNAP/
 │   │   ├── questions.js        generated bank + mock ID map
 │   │   ├── docs.js             generated Markdown/CSV content
 │   │   ├── meta.js             generated counts, provenance, mock metadata
+│   │   ├── question_repairs.json  curated non-TIME stem/option repairs
 │   │   ├── archived_original_mocks.json  retired Mocks 1–20 ID manifest
 │   │   └── bank_cleanup.json   removed broken PDFs + trimmed five-option IDs
 │   ├── tools/
@@ -282,16 +283,17 @@ window.SNAP_DOCS = {
 {
   bank: 1608,
   quizReady: 1608,
-  uniquePractice: 1498,
+  uniquePractice: 1468,
   paperOnly: 0,
-  duplicateCopies: 110,
-  duplicateGroups: 106,
+  duplicateCopies: 140,
+  duplicateGroups: 137,
   mocks: 21,
   activeMocks: 21,
   archivedMocks: 0,
   archivedOriginalMocks: 20,
   archivedOriginalQuestions: 1200,
   brokenPdfRemoved: 48,
+  questionRepairs: 279,
   docs: 284,
   csvDocuments: 3,
   topicNotes: 49,
@@ -603,10 +605,10 @@ The orchestrator runs `build_docs.py` → `build_data.py` → `update_readme.py`
 `validate_data.py`:
 - checks unique IDs, sections, answers/options, placeholders, mock references, mock docs and static `#/doc/` links,
 - reports duplicate groups and five-option items,
-- rejects archived original-mock IDs and broken non-TIME items still present in the bank,
+- rejects archived original-mock IDs, broken non-TIME items, TIME repair targets and repairs pointing at missing IDs,
 - exits 1 on errors, 0 on warnings only.
 
-Expected current result: **0 errors**, one warning for 106 duplicate stem groups (110 extra copies); no paper-only or five-option items remain.
+Expected current result: **0 errors**, one warning for 137 duplicate stem groups (140 extra copies); no paper-only or five-option items remain.
 
 ### 9.2 Source PDF builders
 
@@ -628,13 +630,14 @@ They historically patched `app.js`/README and appended to generated JS. The curr
 |---|---:|
 | Runtime bank | 1,608 |
 | Quiz-ready | 1,608 |
-| Unique practice | 1,498 |
+| Unique practice | 1,468 |
 | Paper-only | 0 |
-| Duplicate copies | 110 (106 groups) |
+| Duplicate copies | 140 (137 groups) |
 | Active mock/PDF sets | 21 |
 | Archived original mocks | 20 (documents only) |
 | Archived original questions removed | 1,200 |
 | Broken PDF items removed | 48 |
+| Question repairs applied | 279 |
 | Documents | 284 (281 Markdown + 3 CSV) |
 | Full topic notes | 49 |
 | Original questions | 646 |
@@ -671,8 +674,8 @@ The UI must never call a third-party set “official”. The PYQ page and mock b
 
 1. **The 20 original mocks (1–20) are documents only.** Their 1,200 questions were removed from the runtime bank, so they are absent from the timed-test catalog and practice pool. Old attempts that reference removed IDs skip those rows; the result page reports how many were removed.
 2. **The two five-option items** (`PY22E08`, `AP112007`) were normalized to four options where the fifth option was not the answer. No five-option items remain.
-3. **48 broken PDF questions** had no printed options or answer key. They remain in their paper documents but were removed from the runtime bank. Do not “fix” them by inventing options.
-4. **110 duplicate copies** are retained for mock integrity and hidden from practice. If you remove them, check every mock reference first.
+3. **48 broken PDF questions** had no printed options or answer key. They remain in their paper documents but were removed from the runtime bank. Do not “fix” them by inventing options. Separately, **279 non-TIME PDF stems** were reconstructed from their source PDFs or completed with relevant context where the printed sentence was fragmented; TIME questions were not modified.
+4. **140 duplicate copies** are retained for mock integrity and hidden from practice. If you remove them, check every mock reference first.
 5. **AT32 has 59 questions**, not 60; one Quant item is missing from the source extraction. Section counts are 15 English / 25 LR / 19 Quant.
 6. **Some PDF mocks are short** (Mock 35 has 3 quiz questions). The UI labels the actual count and proportional time; don’t describe them as full-length papers.
 7. **The Markdown parser is intentionally lightweight.** Do not assume full CommonMark or KaTeX support.
@@ -750,6 +753,7 @@ Use `SNAP_META.counts` and `SNAP_META.mocks`; do not type numbers into templates
 - Close the tab past the deadline → reopen → auto-submitted attempt appears in Progress.
 - Submit with blanks → dialog/confirm shows answered/flagged/blank counts.
 - Refresh a result page → review and section breakdown still available.
+- Result analysis filters by attempted / unattempted / correct / incorrect / flagged; counts match and original question numbers are preserved.
 - Retake a mock and a practice set.
 - Start the daily drill → same 10 IDs after reload → complete it → dashboard shows completed/streak.
 
@@ -832,8 +836,10 @@ When adding these, preserve the no-dependency/offline design and the provenance 
   - removed 48 broken non-TIME PDF items with no printed options/answer key;
   - normalized the two five-option items (`PY22E08`, `AP112007`) to four options;
   - all 1,608 remaining questions are quiz-ready and TIME mocks 38–41 are unchanged;
+  - reconstructed 279 truncated non-TIME PDF stems from their source PDFs and added missing fill-in-the-blank context where the source was fragmented;
   - added an all / attempted / unattempted filter to the mock catalog;
-  - added `data/archived_original_mocks.json`, `data/bank_cleanup.json` and stricter non-TIME validation.
+  - added a five-way exam analysis filter: attempted, unattempted, correct, incorrect and flagged;
+  - added `data/question_repairs.json`, `data/archived_original_mocks.json`, `data/bank_cleanup.json` and stricter non-TIME validation.
 - **3 Dec 2026** — imported **TIME Mock Test · OMET1002701** as Mock 38:
   - 60 questions across the four SNAP sections, 60 minutes;
   - answers and explanations from TIME solution images;

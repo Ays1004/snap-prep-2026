@@ -1,0 +1,887 @@
+{
+  "AT30E04": {
+    "stem": "Identify figure of speech in the following sentence: ”A child is a fire to lit, not a vase to be filled.”"
+  },
+  "AT30E05": {
+    "stem": "Choose the appropriate word to fill in the blank: What prevented her ___ coming?"
+  },
+  "AT30Q17": {
+    "stem": "P makes a profit of 12% on a transaction. Had he bought the article at 10% less and sold it for 4% less, by what percent his profit percentage would have increased?"
+  },
+  "AT30Q18": {
+    "stem": "A sum of INR 15000 is put on compound interest. This sum becomes 2 times in 5 years at this rate. What would the original sum become after 20 years?"
+  },
+  "AT30Q19": {
+    "stem": "A sum of INR 27800 is invested for 2 years in 2 different schemes, both on simple interest. The rates of interest are 14% and 11% in the 1st and 2nd schemes respectively. The total interest after 2 years is INR 7016. What sum was invested in the 2nd scheme?"
+  },
+  "AT30Q20": {
+    "stem": "A and B can finish a work in 10 days and 15 days respectively. They together work on it for 5 days and then the rest of the work is finished by C in 2 days. They get INR 450 for finishing this work. What should be the shares of A, B, and C respectively?"
+  },
+  "AT30Q21": {
+    "stem": "There are 10 people in a family: the average age of the 2 grandparents is 64 years; the average age of 2 uncles is 42 years; the average age of the 2 aunts is 38 years and the average age of 4 cousins is 16 years. What is the average age of the family members?"
+  },
+  "AT30Q22": {
+    "stem": "The median salaries of 3 B-Schools A, B and C are in the ratio 7:6:5 in the year 2019. The median salaries of these 3 B-schools are in the ratio 3:3:4 in the year 2020. If the median salary of A increased by 20% from 2019 to 2020, by what percent did the median salary of B increase?"
+  },
+  "AT30Q23": {
+    "stem": "The combined age of a mother and daughter duo is 42 years. The product of their ages, 5 years back, was 60 years. What is the present age of the mother?"
+  },
+  "AT30Q24": {
+    "stem": "A is 2 times B and B is 2 times C. The average of the reciprocals of A, B and C is 7/12. What is the value of A?"
+  },
+  "AT30Q27": {
+    "stem": "If one of the sides of a square is increased by 20% and the other side of decreased by 20% to get a rectangle, what percent of the area of the square will be the area of this rectangle?"
+  },
+  "AT30Q28": {
+    "stem": "There is a cube of edge 8 cm. This cube is immersed in a water-filled vessel with the dimension of its rectangular base (12 cm × 20 cm). By how many cms will the level of water rise in the vessel?"
+  },
+  "AT30Q32": {
+    "stem": "A bag has a total of 108 toys. These toys are of 3 different colours: black, green and white. If a toy is taken out randomly, the probabilities of getting a black and a green are 1 3 and 4 9 respectively. What is the number of white toys?"
+  },
+  "AT30Q33": {
+    "stem": "The average weight of three men A, B and C is 84 kg. D joins them and the average weight of the four becomes 80 kg. If E whose weight is 3 kg more than that of D replaces A, the average weight of B, C, D and E becomes 79 kg. The weight of A is."
+  },
+  "AT30Q34": {
+    "stem": "The sum of the digits of a number is 10. The difference between this number and a number formed with the same digits, but in the reverse order, is 18. What is the square of the number formed by reversing its digits?"
+  },
+  "AT30Q35": {
+    "stem": "We have 60, 76 and 84 loaves of bread of companies A, B and C respectively. We have to supply these bread to retail stores so that a store has the bread of just one of the companies and all the stores have the same number of loaves. What can be the minimum number of stores?"
+  },
+  "AT30L37": {
+    "stem": "Some As are Bs and some Bs are Cs. Which of the following is necessarily true? I. Some As are Cs II. All Cs are As"
+  },
+  "AT30L38": {
+    "stem": "If H < G = J and J > K, then which of the following is necessarily true? (I) H > K (II) G > K"
+  },
+  "AT30L39": {
+    "stem": "There are 40 people standing in a row. A is 12th from the left and B is 9th from the right. How many people are there in between A and B?"
+  },
+  "AT30L42": {
+    "stem": "You are facing North. You take a right turn and walk for 5 Kms. You again take a right turn and walk for 3 Kms. You now take a left turn and walk for 2 Kms. You now take a 90-degree turn to your left. Which direction are you facing now?"
+  },
+  "AT30L44": {
+    "stem": "The diagram below shows the number of people who attended seminars on Physics, Chemistry, Math and Biology. What is the number of people who attended exactly any two seminars?"
+  },
+  "AT30L45": {
+    "stem": "If P means division, T means addition, M means subtraction and D means multiplication, then the value of: 8 D 16 P 32 T 16 D 32 P 64 is:"
+  },
+  "AT30L46": {
+    "stem": "Directions: In this question, a statement is followed by two courses of action numbered I and II. Consider everything in the statement to be true and decide which of the suggested courses of action logically follow(s) for pursuing. Statement: The government of state ’Y’ has decided to remove hutments and buildings that have come up beside the roads to broaden them in city ’A’. Courses of action: I. The government of state ’Y’ should rehabilitate the affected residents of hutments/buildings. II. The government should compensate the residents of targeted houses with a reasonable amount."
+  },
+  "AT30L47": {
+    "stem": "Some have suggested a correlation between not wearing polished shoes and being lethargic – that those who don’t polish their shoes are generally more lethargic than those who do. This, however, is not the case. I work at the employment exchange and the majority of the applicants have polished shoes. Which of the following assumptions is made by the author of the argument?"
+  },
+  "AT30L50": {
+    "stem": "In the following figure, the Pentagon, the Rectangle, the Triangle and the Circle represent the number of students in a class who play Cricket, Soccer, Hockey and Baseball respectively. Which of the following is the highest?"
+  },
+  "AT30L51": {
+    "stem": "Two adjacent faces of a cube are painted red and out of the remaining sides, two opposite faces are painted green. The cube is then cut into 125 equal smaller cubes. How many smaller cubes will have at most two sides painted?"
+  },
+  "AT30L52": {
+    "stem": "Prashant forgot his five-digit ATM pin. However he remembers that the ATM PIN has a cube of a number in the 3rd place and prime numbers in the first and the last places. The even prime number is in the 1st place. He also remembers that the digit in the 3rd place is equal to the product of the digits in the 1st and the 2nd places and the sum of the digits in the 1st and the 2nd places is equal to the digit in the 4th place. The digit in the last place is half the digit in the 4th place. What is his ATM PIN?"
+  },
+  "AT30L53": {
+    "stem": "Refer to the sequence of letters given below and answer the questions that follow. N F C I O R O O I U M N T S M C T U A A N R T I E I C T O A N N T I If all the vowels from the given sequence are removed, then which letter will be the 8th letter to the right of the 5th letter to the left of the 10th letter from the right?"
+  },
+  "AT30L54": {
+    "stem": "A traveller travels 10 km towards the East from Pune. He then turns 90 degrees towards his right and travels 5 km and again takes a 90 degrees turn towards his right and walks 5 km. What direction is he now with respect to Pune?"
+  },
+  "AT30L57": {
+    "stem": "There are six persons A, B, C, D, E and F. C is the sister of F. B is the brother of E’s husband. D is the father of A and the grandfather of F. There are two fathers, three brothers and a mother in the group. How many male members are there in the group?"
+  },
+  "AT30L58": {
+    "stem": "I. Yes: Studies have shown that breathing in vehicular pollution reaches dangerous levels when the exposure is more than five hours a day. II. No: Breathing in vehicular pollution for more than five hours a day does not lead to lung cancer as revealed in a study analyzing vehicular pollution. Which statement is strong?"
+  },
+  "AT31E01": {
+    "stem": "Directions: In the question below, each passage consists of six sentences. The first and sixth sentences are given in the beginning. The middle four sentences in each have been removed and jumbled up. These are labeled as P, Q, R, and S. Find out the proper order for the four sentences. S1: In the middle of one side of the square sits the Chairman of the committee, the most important person in the room. P: For a committee is not just a mere collection of individuals. Q: On him rests much of the responsibility for the success or failure of the committee. R: While this is happening we have an opportunity to get the ‘feel’ of this committee. S: As the meeting opens, he runs briskly through a number of formalities. S6: From the moment its members meet, it begins to have a sort of nebulous life of its own."
+  },
+  "AT31E04": {
+    "stem": "In the following question, choose the word which is the exact OPPOSITE of the given word: ENORMOUS"
+  },
+  "AT31E05": {
+    "stem": "Direct speech: “If you don’t keep quiet I shall shoot you”, he said to her in a calm voice. Convert to Indirect speech."
+  },
+  "AT31E06": {
+    "stem": "Indirect speech: I told him that he was not working hard. Identify the correct direct speech form."
+  },
+  "AT31L16": {
+    "stem": "A, B, C, D, E, F, and G are members of a sports club who enjoy a variety of activities, including Carrom, Table Tennis, Badminton, Bridge, Hockey, Football, and Lawn Tennis, albeit not necessary in that order. They all have distinct musical preferences, such as Sitar, Guitar, Harmonium, Flute, Tabla, Banjo, and Santoor, though not necessarily in that order. B enjoys playing Carrom and Banjo. E enjoys playing bridge but not the harmonium or the tabla. Sitar is played by the person who plays hockey. F does not play table tennis or lawn tennis. A is a badminton and flute player. Tabla is not played by those who play lawn tennis. G plays hockey and C plays the Harmonium. Which of the following game–person–instrument pairings is absolutely correct?"
+  },
+  "AT31L17": {
+    "stem": "Statement: ”You are hereby appointed as a programmer with a probation period of one year and your performance will be reviewed at the end of the period for confirmation.” — A line in an appointment letter. Assumptions: I. The performance of an individual generally is not known at the time of appointment offer. II. Generally, an individual tries to prove his worth in the probation period."
+  },
+  "AT31L18": {
+    "stem": "Statement: In a one-day cricket match, the total runs made by a team were 200. Out of these, 160 runs were made by spinners. Conclusions: I. 80% of the team consists of spinners. II. The opening batsmen were spinners."
+  },
+  "AT31L19": {
+    "stem": "Statement: Should India encourage exports, when most things are insufficient for internal use itself? Arguments: I. Yes. We have to earn foreign exchange to pay for our imports. II. No. Even selective encouragement would lead to shortages."
+  },
+  "AT31L22": {
+    "stem": "Two statements are given. Identify the cause–effect relationship, if any. I. The prices of petrol and diesel in the domestic market have remained unchanged for the past few months. II. The crude oil prices in the international market have gone up substantially in the last few months."
+  },
+  "AT31L23": {
+    "stem": "Two statements are given. Identify the cause–effect relationship, if any. I. The prices of petrol and diesel in the domestic market have remained unchanged for the past few months. II. The crude oil prices in the international market have gone up substantially in the last few months."
+  },
+  "AT31L24": {
+    "stem": "Pointing to a photograph of a boy Mr. Ram said, “He is the son of the only son of my mother.” How is Mr. Ram related to that boy?"
+  },
+  "AT31L25": {
+    "stem": "Ravi is the son of Aman’s father’s sister. Sahil is the son of Divya who is the mother of Gaurav and grandmother of Aman. Ashok is the father of Tanya and grandfather of Ravi. Divya is the wife of Ashok. How is Ravi related to Divya?"
+  },
+  "AT31L26": {
+    "stem": "The angle between the minute hand and the hour hand of a clock when the time is 4:20 is:"
+  },
+  "AT31L31": {
+    "stem": "Statement: A large number of people in ward X of the city are diagnosed to be suffering from a fatal malaria type. Courses of Action: I. The city municipal authority should take immediate steps to carry out extensive fumigation in ward X. II. The people in the area should be advised to take steps to avoid mosquito bites."
+  },
+  "AT31L32": {
+    "stem": "Statement: Severe drought is reported to have set in several parts of the country. Courses of Action: I. Government should immediately make arrangement for providing financial assistance to those affected. II. Food, water, and fodder should immediately be sent to all these areas to save the people and cattle."
+  },
+  "AT31L35": {
+    "stem": "There are 8 houses in a line and in each house, only one boy lives with the conditions as given below: Jack is not the neighbour of Siman. Harry is just next to the left of Larry. There is at least one to the left of Larry. Paul lives in one of the two houses in the middle. Mike lives in between Paul and Larry. If at least one lives to the right of Robert and Harry is not between Taud and Larry, then which one of the following statements is not correct?"
+  },
+  "AT31L36": {
+    "stem": "Direction: Study the following information carefully to answer these questions. A, B, C, D, E, F and G are members of a sports club and have a liking for different games, viz Carrom, Table Tennis, Badminton, Bridge, Hockey, Football and Lawn Tennis but not necessarily in the same order. Each one of them has a liking for different musical instruments, viz Sitar, Guitar, Harmonium, Flute, Tabla, Banjo, and Santoor, not necessarily in the same order. B likes Carrom and Banjo. E likes to play Bridge but not Harmonium or Tabla. The one who plays Hockey plays Sitar. F plays Guitar but not Table Tennis or Lawn Tennis. A plays badminton and Flute. The one who plays Lawn Tennis does not play Tabla. C plays Harmonium and G plays Hockey. Question: D plays which game?"
+  },
+  "AT31L37": {
+    "stem": "Arrange the given words in the sequence in which they occur in the dictionary and choose the correct sequence:"
+  },
+  "AT31L38": {
+    "stem": "Choose the alternative that closely resembles the mirror image of the given combination: ANS43Q12"
+  },
+  "AT31L39": {
+    "stem": "Find out from amongst the four alternatives how the pattern would appear when the transparent sheet is folded at the dotted vertical line (right-edge axis). The figure (X) shows the pattern before folding; choose the correct folded appearance from (1)–(4)."
+  },
+  "AT31Q42": {
+    "stem": "A, B and C can do a piece of work in 20, 30 and 60 days respectively. In how many days can A do the work if he is assisted by B and C on every third day?"
+  },
+  "AT31Q43": {
+    "stem": "Two students appeared at an examination. One of them secured 9 marks more than the other and his marks was 56% of the sum of their marks. The marks obtained by them are:"
+  },
+  "AT31Q44": {
+    "stem": "A fruit seller had some apples. He sells 40% apples and still has 420 apples. Originally, he had:"
+  },
+  "AT31Q45": {
+    "stem": "A sum of money at simple interest amounts to Rs. 815 in 3 years and to Rs. 854 in 4 years. The sum is:"
+  },
+  "AT31Q46": {
+    "stem": "Mr. Thomas invested an amount of Rs. 13,900 divided in two different schemes A and B at the simple interest rate of 14% p.a. and 11% p.a. respectively. If the total amount of simple interest earned in 2 years is Rs. 3,508, what was the amount invested in Scheme B?"
+  },
+  "AT31Q47": {
+    "stem": "Two numbers are respectively 20% and 50% more than a third number. The ratio of the two numbers is:"
+  },
+  "AT31Q48": {
+    "stem": "In the first 10 overs of a cricket game, the run rate was only 3.2. What should be the run rate in the remaining 40 overs to reach the target of 282 runs?"
+  },
+  "AT31Q50": {
+    "stem": "The cost price of 20 articles is the same as the selling price of x articles. If the profit is 25%, then the value of x is:"
+  },
+  "AT31Q51": {
+    "stem": "What is the average amount of interest per year which the company had to pay during this period?"
+  },
+  "AT31Q52": {
+    "stem": "The total amount of bonus paid by the company during the given period is approximately what percent of the total amount of salary paid during this period?"
+  },
+  "AT31Q53": {
+    "stem": "From a group of 7 men and 6 women, five persons are to be selected to form a committee so that at least 3 men are there on the committee. In how many ways can it be done?"
+  },
+  "AT31Q55": {
+    "stem": "Two ships are sailing in the sea on the two sides of a lighthouse. The angle of elevation of the top of the lighthouse is observed from the ships as 30◦and 45◦respectively. If the lighthouse is 100 m high, the distance between the two ships is:"
+  },
+  "AT31Q56": {
+    "stem": "A train running at the speed of 60 km/hr crosses a pole in 9 seconds. What is the length of the train?"
+  },
+  "AT31Q57": {
+    "stem": "A right triangle with sides 3 cm, 4 cm and 5 cm is rotated about the side of 3 cm to form a cone. The volume of the cone so formed is:"
+  },
+  "AT31Q58": {
+    "stem": "A hall is 15 m long and 12 m broad. If the sum of the areas of the floor and the ceiling is equal to the sum of the areas of four walls, the volume of the hall is:"
+  },
+  "AT31Q59": {
+    "stem": "Find the greatest number that will divide 43, 91, 183 so as to leave the same remainder in each case."
+  },
+  "AT32E01": {
+    "stem": "The given sentence is in active/passive voice. Change the voice of the sentence. Select the correct option from the sentence below. She has preserved all the old letters of her dead lover."
+  },
+  "AT32E02": {
+    "stem": "Identify the figure of speech in the following sentence: ”The stars danced in the night sky.”"
+  },
+  "AT32E03": {
+    "stem": "Identify the type of clause in the sentence: ”Although she tried her best, she couldn’t win the competition.”"
+  },
+  "AT32E06": {
+    "stem": "Identify the adverb and adjective in the following sentence: ”The cat quickly climbed the tall tree.”"
+  },
+  "AT32E08": {
+    "stem": "Identify the countable and uncountable nouns in the following sentence: ”There are two books on the shelf, and I need some advice.”"
+  },
+  "AT32E09": {
+    "stem": "Fill in the blank with the correct preposition: She is allergic......... cats."
+  },
+  "AT32E10": {
+    "stem": "Fill in the blank with the appropriate conjunction: I will attend the meeting,............ I have to finish this report first."
+  },
+  "AT32E11": {
+    "stem": "Choose the correct option to complete the sentence: The weather was so............... that we decided to have a picnic in the park."
+  },
+  "AT32E12": {
+    "stem": "Identify the error in the following sentence and choose the correct option: ”The team have been practicing every day for the upcoming tournament.”"
+  },
+  "AT32E15": {
+    "stem": "Fill in the blanks with the correct articles: I saw........... interesting movie last night. It was............. thriller that kept me on............. edge of............... seat."
+  },
+  "AT32E16": {
+    "stem": "In a family, there are three generations — grandparents, parents, and grandchildren. Anil’s mother’s brother is married to Shreya’s sister. Shreya’s maternal grandmother is Anil’s father’s mother-in-law. What is the relationship between Anil and Shreya?"
+  },
+  "AT32E17": {
+    "stem": "Rahul said, “My father’s sister’s husband is the only son of Mary’s grandfather.” How is Mary related to Rahul?"
+  },
+  "AT32E18": {
+    "stem": "In a family gathering, there are three pairs of siblings — Ram and Shyam, Sita and Geeta, and Anita and Priya. Ram’s father is married to Geeta’s mother. Sita’s brother is married to Priya. What is the relationship between Ram and Priya?"
+  },
+  "AT32E19": {
+    "stem": "Statement: Over the past decade, the average temperature in City X has increased by 2 degrees Celsius. Which of the following can be reasonably inferred from the statement?"
+  },
+  "AT32E20": {
+    "stem": "Statement: The company’s new marketing strategy led to a 20% increase in sales within the first quarter. Which of the following assumptions is necessary for this conclusion?"
+  },
+  "AT32E21": {
+    "stem": "Argument: The government should invest in renewable energy sources because they are environmentally friendly and can lead to long-term sustainability. Which of the following, if true, would most strengthen the argument?"
+  },
+  "AT32E32": {
+    "stem": "Arrange these words in descending lexicographical (dictionary) order: Elephant, Cherry, Banana, Apple."
+  },
+  "AT32E33": {
+    "stem": "Arrange these words in descending lexicographical (dictionary) order: Sunflower, Ocean, Rainbow, Mountain."
+  },
+  "AT32E36": {
+    "stem": "Statement: Increasing the minimum wage will improve the overall economy. Arguments: I. Higher wages lead to increased consumer spending, which boosts economic activity. II. Employers will struggle to afford increased wages, leading to job losses. III. The government should focus on other economic policies rather than raising the minimum wage. Which of the following is a strong argument?"
+  },
+  "AT32E37": {
+    "stem": "Statement: Regular exercise is essential for maintaining good health. Arguments: I. Many successful people do not prioritize regular exercise, yet they are healthy. II. People with busy lifestyles cannot find time for regular exercise. III. Scientific studies consistently show the health benefits of regular exercise. Which of the following is a strong argument?"
+  },
+  "AT32E38": {
+    "stem": "A person starts walking towards the east and covers a distance of 4 km. Then, the person turns right and walks 3 km. After that, the person turns left and covers 5 km. Finally, the person turns left again and walks 2 km. In which direction is the person now with respect to the starting point?"
+  },
+  "AT32E39": {
+    "stem": "A car travels 10 km towards the north, then turns left and covers 5 km. After that, it turns right and travels 8 km. Finally, the car turns left and covers 3 km. In which direction is the car now with respect to the starting point?"
+  },
+  "AT32E42": {
+    "stem": "A printing press is assigned the task of printing a certain number of books. The press has three machines: A, B, and C, each working at a different speed. If all three machines work together, they complete the task in 4 hours. If machine C is not used, the task is completed in 6 hours. If only machines A and B are used, the task is completed in 9 hours. How many hours would it take for machine C alone to complete the entire task?"
+  },
+  "AT32E45": {
+    "stem": "In a group of 5 students, how many ways can the positions of president, vice-president, and treasurer be filled?"
+  },
+  "AT32E46": {
+    "stem": "In a division sum, the divisor d = 457, the quotient q = 110, and the remainder r = 242. Find the dividend."
+  },
+  "AT32E47": {
+    "stem": "Three bells ring once every 12 minutes, 20 minutes and 36 minutes respectively. If all of them ring together at 6:30 a.m., at what time will they next ring together on the same morning?"
+  },
+  "AT32E49": {
+    "stem": "In a collection of coins, the ratio of the number of 2-rupee coins to 5-rupee coins to 1-rupee coins is 3: 4: 5. If the total value of these coins is |18.75, how much money is represented by the 5-rupee coins?"
+  },
+  "AT32E50": {
+    "stem": "Rubina could get equal number of |55, |85 and |105 tickets for a movie. She spends |2940 for all the tickets. How many of each did she buy?"
+  },
+  "AT32E51": {
+    "stem": "Six–elevenths of a first number equals twenty-two percent of a second number. The second number equals one-fourth of a third number. If the third number is 2400, then what is 45% of the first number?"
+  },
+  "AT32E52": {
+    "stem": "From a bank, Ram and Shyam together took loans under simple interest and lent the total to Mohan at 2% higher simple interest. After 4 years, Ram’s total money earned (after paying the bank interest) was |400 more than Shyam’s. By how much was the amount borrowed by Ram more than that borrowed by Shyam?"
+  },
+  "AT32E53": {
+    "stem": "|160000 is divided into two equal parts. One part is invested in a scheme giving 12% interest compounded annually for 2 years. The other part is invested in a scheme offering simple interest of 13% for 2 years. Find the difference between the interest earned in the two schemes."
+  },
+  "AT32E54": {
+    "stem": "A principal of $25000 is invested at 7% p.a., compounded semi-annually. Find the total amount after 1.5 years."
+  },
+  "AT34E01": {
+    "stem": "In the question below, each passage consists of six sentences. The first (S1) and sixth (S6) sentences are fixed. The middle four sentences P, Q, R, S are jumbled. Find the proper order of the four sentences. S1: The library is a place where knowledge is preserved and shared with all. P: Students and researchers often visit to find useful information for their studies. Q: It houses thousands of books, journals, and digital resources on various subjects. R: The peaceful environment helps visitors focus and absorb knowledge effectively. S: Librarians play a crucial role in organizing and maintaining these resources. S6: Thus, the library serves as a treasure trove of wisdom for generations."
+  },
+  "AT34E04": {
+    "stem": "In the following question, choose the word which is the exact OPPOSITE of the given word. ARDENT"
+  },
+  "AT34E10": {
+    "stem": "In the following question, choose the word which best expresses the meaning of the given word. BENEVOLENT"
+  },
+  "AT34E12": {
+    "stem": "The manager’s decision to fire the employee was seen as a act of revenge rather than a professional choice."
+  },
+  "AT34E13": {
+    "stem": "Despite his repeated failures, the entrepreneur remained in his pursuit of success."
+  },
+  "AT34E14": {
+    "stem": "Choose the pair that best expresses the same relationship as: FLORIST: FLOWERS"
+  },
+  "AT34Q16": {
+    "stem": "On a certain principal, CI and SI at a certain rate of interest for 2 years is |16560 and |14400 respectively. Find the principal and rate of interest per annum."
+  },
+  "AT34Q17": {
+    "stem": "x + y + z = 850. If x is reduced by 100, y by 25, and z by 50, then (x −100): (y −25) = 1: 2 and (y −25): (z −50) = 5: 6. Find the original value of x + y."
+  },
+  "AT34Q19": {
+    "stem": "Average monthly expenditure for January–June is |3200. He spends |3000 (July), |3600 (Aug), |3900 (Sept), |4200 (Oct). If November’s expenditure is 50% of December’s and the average for the entire year is |3200, find November’s expenditure."
+  },
+  "AT34Q20": {
+    "stem": "Ram and Shyam are 10 km apart. They both see a hot-air balloon making angles of elevation 60◦and 30◦respectively. What is the height at which the balloon could be flying?"
+  },
+  "AT34Q21": {
+    "stem": "A manufacturer makes 1500 articles at the cost of 120 paisa per article. He fixes the selling price such that if only 1200 articles are sold, he makes 80% profit on the total outlay. However, 240 articles get spoilt and he sells the remaining stock at this price. Find the actual profit percentage on total outlay."
+  },
+  "AT34Q23": {
+    "stem": "In a box, there are 3 red marbles, 3 blue marbles and 7 green marbles. If 2 marbles are picked randomly, find the probability of picking two non-green marbles."
+  },
+  "AT34Q24": {
+    "stem": "|45000 is deposited at compound interest for 4 years. The rates are 6% (1st year), then increase by 1% each year (so 7%, 8%, 9%). Find the approximate amount at the end of 4 years."
+  },
+  "AT34Q25": {
+    "stem": "A shopkeeper marks 30% above cost and allows a 15% discount. He also uses a faulty balance: sells “1 kg” but delivers only 800 g. Find his actual profit percentage."
+  },
+  "AT34Q26": {
+    "stem": "Ritu wants to make a trapezium such that AB is parallel to CD. ∠ABC = 90◦and ∠BAD = 45◦. Lengths: CD = 5 cm and BC = 4 cm. Find the area of the trapezium."
+  },
+  "AT34Q27": {
+    "stem": "If 100 fewer students had applied and 50 fewer were selected, the ratio selected:unselected would be 7: 4. In reality, the ratio selected:unselected was 3: 2. How many students had applied?"
+  },
+  "AT34Q28": {
+    "stem": "Find the smallest number between 2000 and 3000 that is exactly divisible by 21, 24 and 28."
+  },
+  "AT34Q29": {
+    "stem": "Based on the given pattern find the next term of the given series: 5, 6, 16, 57, 244, 1245,?"
+  },
+  "AT34Q30": {
+    "stem": "There are 3 different types of rice weighing 435, 493, and 551 kg respectively. The rice is packed in bags so that no two types are mixed and all bags are of equal size. Find the least number of bags."
+  },
+  "AT34Q31": {
+    "stem": "|776 is divided among 300 students (boys and girls). Each boy gets |2.40 and each girl gets |2.80. Find the number of girls."
+  },
+  "AT34Q33": {
+    "stem": "Below is the Export and Import data of a company. Which year has the lowest percentage fall in imports from the previous year?"
+  },
+  "AT34Q34": {
+    "stem": "Two oranges, three bananas and four apples cost |15. Three oranges, two bananas and one apple cost |10. How much will I pay for 3 oranges, 3 bananas and 3 apples?"
+  },
+  "AT34Q35": {
+    "stem": "Two equal glasses filled with mixtures of alcohol and water in the proportions of 2: 1 and 1: 1 respectively were emptied into a third glass. What is the proportion of alcohol and water in the third glass?"
+  },
+  "AT34L37": {
+    "stem": "Three thieves M, B and V each make one statement; only one statement is true. M: I am innocent. B: I am innocent. V: B is involved. Who was involved in the robbery?"
+  },
+  "AT34L38": {
+    "stem": "A clock is correct on Monday at 3:00 AM but gains 2 minutes per hour. What time will it show when the actual time is 7:30 PM on Tuesday?"
+  },
+  "AT34L39": {
+    "stem": "Find the missing code: L1#1O2∼2, J2#2Q3∼3, ___, F4#4U5∼5, D5#5W6∼6"
+  },
+  "AT34L40": {
+    "stem": "A introduces B: “She is the wife of the grandson of the father of my father.” What is B’s relation to A?"
+  },
+  "AT34L42": {
+    "stem": "Find the correct number that will complete the series: 14, 26, 36, 44, 50, ___, 56."
+  },
+  "AT34L43": {
+    "stem": "Statement: Company has made it Compulsory to mark online attendance using facial recognition software — Notice in an office. Assumptions: 1) Notice will be read"
+  },
+  "AT34L44": {
+    "stem": "Earthquake happened in the ocean. Due to the earthquake, Tsunami waves occurred. Due to the Tsunami there were 192 deaths and loss of 7 million USD of property. Identify the effects."
+  },
+  "AT34L45": {
+    "stem": "Statements: Some M are L. All H are W. Some W are M. Conclusions: I. All M are W II. Some H are L III. Some W are H"
+  },
+  "AT34L46": {
+    "stem": "How is Mrs. Mohan related to Sumit? Adhir Mishra has three children: Urmila, Raghu, and Sumit. Sumit married Roma, the eldest daughter of Mr. and Mrs. Mohan."
+  },
+  "AT34L47": {
+    "stem": "What is the surname of Sohan? Sohan and Shivendar are sons of Sumit and Roma. Sumit’s father is Adhir Mishra."
+  },
+  "AT34L48": {
+    "stem": "Raj travelled from a point X straight to Y at a distance of 80 m. He turned right and walked 50 m, then again turned right and walked 70 m. Finally, he turned right and walked 50 m. How far is he from the starting point?"
+  },
+  "AT34L49": {
+    "stem": "If they are arranged in descending order of their ages, who will be in the third position?"
+  },
+  "AT34L50": {
+    "stem": "If they are arranged in ascending order of their height, who will be in the fourth position?"
+  },
+  "AT34L51": {
+    "stem": "If it is possible to make a meaningful word with the second, the fifth and the eighth letters of the word ‘CARETAKER’, which of the following will be the first letter of that word? If no such word can be made, give X as answer. If more than one such word can be made, give M as the answer."
+  },
+  "AT34L52": {
+    "stem": "Which among the following regions represent the graduates or teachers but not politicians?"
+  },
+  "AT34L55": {
+    "stem": "There are four Trees - Lemon, Coconut, Mango and Neem each at a different corner of a rectangular plot. A well is located at one corner and a cabin at another corner. Lemon and Coconut trees are on either side of the gate, which is located at the centre of side, opposite to the side, extremes of which the well and cabin are located. The mango tree is not at the corner where the cabin is located. Which of the following pairs can be diagonally opposite to each other in the plot?"
+  },
+  "AT34L57": {
+    "stem": "Select the combination of numbers so that letters arranged accordingly will form a meaningful word."
+  },
+  "AT33E01": {
+    "stem": "In the question below, each passage consists of six sentences. The first (S1) and sixth (S6) sentences are fixed. The middle four sentences P, Q, R, S are jumbled. Find the proper order of the four sentences. S1: The library is a place where knowledge is preserved and shared with all. P: Students and researchers often visit to find useful information for their studies. Q: It houses thousands of books, journals, and digital resources on various subjects. R: The peaceful environment helps visitors focus and absorb knowledge effectively. S: Librarians play a crucial role in organizing and maintaining these resources. S6: Thus, the library serves as a treasure trove of wisdom for generations."
+  },
+  "AT33E04": {
+    "stem": "In the following question, choose the word which is the exact OPPOSITE of the given word. ARDENT"
+  },
+  "AT33E10": {
+    "stem": "In the following question, choose the word which best expresses the meaning of the given word. BENEVOLENT"
+  },
+  "AT33E12": {
+    "stem": "The manager’s decision to fire the employee was seen as a act of revenge rather than a professional choice."
+  },
+  "AT33E13": {
+    "stem": "Despite his repeated failures, the entrepreneur remained in his pursuit of success."
+  },
+  "AT33E14": {
+    "stem": "Choose the pair that best expresses the same relationship as: FLORIST: FLOWERS"
+  },
+  "AT33Q16": {
+    "stem": "On a certain principal, CI and SI at a certain rate of interest for 2 years is |16560 and |14400 respectively. Find the principal and rate of interest per annum."
+  },
+  "AT33Q17": {
+    "stem": "x + y + z = 850. If x is reduced by 100, y by 25, and z by 50, then (x −100): (y −25) = 1: 2 and (y −25): (z −50) = 5: 6. Find the original value of x + y."
+  },
+  "AT33Q19": {
+    "stem": "Average monthly expenditure for January–June is |3200. He spends |3000 (July), |3600 (Aug), |3900 (Sept), |4200 (Oct). If November’s expenditure is 50% of December’s and the average for the entire year is |3200, find November’s expenditure."
+  },
+  "AT33Q20": {
+    "stem": "Ram and Shyam are 10 km apart. They both see a hot-air balloon making angles of elevation 60◦and 30◦respectively. What is the height at which the balloon could be flying?"
+  },
+  "AT33Q21": {
+    "stem": "A manufacturer makes 1500 articles at the cost of 120 paisa per article. He fixes the selling price such that if only 1200 articles are sold, he makes 80% profit on the total outlay. However, 240 articles get spoilt and he sells the remaining stock at this price. Find the actual profit percentage on total outlay."
+  },
+  "AT33Q23": {
+    "stem": "In a box, there are 3 red marbles, 3 blue marbles and 7 green marbles. If 2 marbles are picked randomly, find the probability of picking two non-green marbles."
+  },
+  "AT33Q24": {
+    "stem": "|45000 is deposited at compound interest for 4 years. The rates are 6% (1st year), then increase by 1% each year (so 7%, 8%, 9%). Find the approximate amount at the end of 4 years."
+  },
+  "AT33Q25": {
+    "stem": "A shopkeeper marks 30% above cost and allows a 15% discount. He also uses a faulty balance: sells “1 kg” but delivers only 800 g. Find his actual profit percentage."
+  },
+  "AT33Q26": {
+    "stem": "Ritu wants to make a trapezium such that AB is parallel to CD. ∠ABC = 90◦and ∠BAD = 45◦. Lengths: CD = 5 cm and BC = 4 cm. Find the area of the trapezium."
+  },
+  "AT33Q27": {
+    "stem": "If 100 fewer students had applied and 50 fewer were selected, the ratio selected:unselected would be 7: 4. In reality, the ratio selected:unselected was 3: 2. How many students had applied?"
+  },
+  "AT33Q28": {
+    "stem": "Find the smallest number between 2000 and 3000 that is exactly divisible by 21, 24 and 28."
+  },
+  "AT33Q29": {
+    "stem": "Based on the given pattern find the next term of the given series: 5, 6, 16, 57, 244, 1245,?"
+  },
+  "AT33Q30": {
+    "stem": "There are 3 different types of rice weighing 435, 493, and 551 kg respectively. The rice is packed in bags so that no two types are mixed and all bags are of equal size. Find the least number of bags."
+  },
+  "AT33Q31": {
+    "stem": "|776 is divided among 300 students (boys and girls). Each boy gets |2.40 and each girl gets |2.80. Find the number of girls."
+  },
+  "AT33Q32": {
+    "stem": "Find √ 46x2 · 25 y/2 · 9 · z4."
+  },
+  "AT33Q33": {
+    "stem": "Below is the Export and Import data of a company. Which year has the lowest percentage fall in imports from the previous year?"
+  },
+  "AT33Q34": {
+    "stem": "Two oranges, three bananas and four apples cost |15. Three oranges, two bananas and one apple cost |10. How much will I pay for 3 oranges, 3 bananas and 3 apples?"
+  },
+  "AT33Q35": {
+    "stem": "Two equal glasses filled with mixtures of alcohol and water in the proportions of 2: 1 and 1: 1 respectively were emptied into a third glass. What is the proportion of alcohol and water in the third glass?"
+  },
+  "AT33L42": {
+    "stem": "Find the correct number that will complete the series: 14, 26, 36, 44, 50, ___, 56."
+  },
+  "AT33L43": {
+    "stem": "Statement: Company has made it Compulsory to mark online attendance using facial recognition software — Notice in an office. Assumptions: 1) Notice will be read"
+  },
+  "AT33L44": {
+    "stem": "Earthquake happened in the ocean. Due to the earthquake, Tsunami waves occurred. Due to the Tsunami there were 192 deaths and loss of 7 million USD of property. Identify the effects."
+  },
+  "AT33L45": {
+    "stem": "Statements: Some M are L. All H are W. Some W are M. Conclusions: I. All M are W II. Some H are L III. Some W are H"
+  },
+  "AT33L46": {
+    "stem": "How is Mrs. Mohan related to Sumit? Adhir Mishra has three children: Urmila, Raghu, and Sumit. Sumit married Roma, the eldest daughter of Mr. and Mrs. Mohan."
+  },
+  "AT33L47": {
+    "stem": "What is the surname of Sohan? Sohan and Shivendar are sons of Sumit and Roma. Sumit’s father is Adhir Mishra."
+  },
+  "AT33L48": {
+    "stem": "Raj travelled from a point X straight to Y at a distance of 80 m. He turned right and walked 50 m, then again turned right and walked 70 m. Finally, he turned right and walked 50 m. How far is he from the starting point?"
+  },
+  "AT33L49": {
+    "stem": "If they are arranged in descending order of their ages, who will be in the third position?"
+  },
+  "AT33L50": {
+    "stem": "If they are arranged in ascending order of their height, who will be in the fourth position?"
+  },
+  "AT33L51": {
+    "stem": "If it is possible to make a meaningful word with the second, the fifth and the eighth letters of the word ‘CARETAKER’, which of the following will be the first letter of that word? If no such word can be made, give X as answer. If more than one such word can be made, give M as the answer."
+  },
+  "AT33L52": {
+    "stem": "Which among the following regions represent the graduates or teachers but not politicians?"
+  },
+  "AT33L55": {
+    "stem": "There are four Trees - Lemon, Coconut, Mango and Neem each at a different corner of a rectangular plot. A well is located at one corner and a cabin at another corner. Lemon and Coconut trees are on either side of the gate, which is located at the centre of side, opposite to the side, extremes of which the well and cabin are located. The mango tree is not at the corner where the cabin is located. Which of the following pairs can be diagonally opposite to each other in the plot?"
+  },
+  "AT33L57": {
+    "stem": "Select the combination of numbers so that letters arranged accordingly will form a meaningful word."
+  },
+  "AT35E02": {
+    "stem": "The startup would not have secured the funding its innovative business model and the founder’s compelling pitch."
+  },
+  "AT35E03": {
+    "stem": "The old bureaucratic system was a labyrinth of red tape, where a single request could take months to be processed."
+  },
+  "AT35E04": {
+    "stem": "The old library in Pune contained several recondite texts on ancient Indian philosophy that were accessible only to a handful of scholars."
+  },
+  "AT36Q03": {
+    "stem": "The political opinion piece in the newspaper was a critique of the gov- ernment’s foreign policy, aiming to a strong public reaction."
+  },
+  "AT36Q04": {
+    "stem": "The policy was considered a resounding success by almost all economic analysts. Identify the part of speech of ’resounding’."
+  },
+  "AT36Q05": {
+    "stem": "During the annual board meeting in Kolkata, a major was the company’s lackluster performance in overseas markets."
+  },
+  "AT36Q06": {
+    "stem": "The startup pitch was a disorganized mess of disconnected ideas. The presen- tation was a train wreck from the very first slide. Identify the figure of speech."
+  },
+  "AT36Q07": {
+    "stem": "The CEO’s perspicacious analysis of market trends allowed the company to pivot its strategy before competitors, securing an advantage. Identify the Synonym."
+  },
+  "AT36Q10": {
+    "stem": "A committee of 3 is to be formed from 5 men and 4 women. It must contain exactly 2 men and 1 woman. How many ways can it be done?"
+  },
+  "AT36Q11": {
+    "stem": "Find a number that leaves remainder 3 when divided by 7, and 2 when divided by 5."
+  },
+  "AT36Q15": {
+    "stem": "In an MBA entrance exam, 55% failed in QA, & 45% failed in VA, and 25% pass in both QA & VA. Find the % of students who failed in both the subjects."
+  },
+  "AT36Q16": {
+    "stem": "A shopkeeper marks up the price by 25% and then gives a discount of 20%. If Cost price is Rs. 800, find the Selling Price."
+  },
+  "AT36Q17": {
+    "stem": "In a Geometric Progression, 3rd term is 12, and 6th term is 96. Find sum of first 5 terms."
+  },
+  "AT36Q18": {
+    "stem": "A certain sum of money, invested at certain rate of Compound Interest, com- pounded annually, Amounts to Rs.8820 in 2 yrs and Rs. 9261 in 3 yrs. Find the Principal."
+  },
+  "AT36Q19": {
+    "stem": "Priya is organizing seating arrangements for a panel discussion in Mumbai. She has 6 panelists: 2 men & 4 women. They need to be seated in a row such that no two men sit together. In how many ways can this seating arrangement be made?"
+  },
+  "AT36Q24": {
+    "stem": "8 people A - H are sitting in line facing north. I. D sits immediate to the right of A. II. E sits at the left end. III. C sits 3rd to the left of D. IV. B sits immediate right of E. V. H, B & G sits together with H in middle. VI. F sits immediately left of A. Which of the following is the correct arrangement?"
+  },
+  "AT36Q25": {
+    "stem": "In a certain coding language: ’Study for exam’ →Pa Co Ta ’Exam is tough’ →ga ni sa ’study tough subject’ →lo sa ma Find the code for ’tough’."
+  },
+  "AT36Q27": {
+    "stem": "A person’s birthday on 21st July was on Wednesday. On what day will the Christmas fall in the same year?"
+  },
+  "AT36Q28": {
+    "stem": "4 Pilots L, M, N and O flew in F-16, F-22, F-35 and SU-57. They finished on ranks 1 to 4. Following is known: (1) O finished 2 ranks below L. (2) The F-35 pilot finished immediately before M. (3) N finished 2nd flying F-16. (4) L did not fly SU-57. Find who flew F-22?"
+  },
+  "AT36Q30": {
+    "stem": "A is father of B. C is daughter of B. D is brother of B. E is son of C. How is A related to E?"
+  },
+  "AT36Q37": {
+    "stem": "A can do a work in 12 days and B in 18 days. if they start work together, and after 2 days B leaves then how many days will it take for the work to get completed?"
+  },
+  "AT36Q39": {
+    "stem": "A cylinder has base radius of 7 m and height of 1 m. How much water can it hold? (given: 1000 lt = 1 m3)"
+  },
+  "AT37Q04": {
+    "stem": "If a man covers 1/3rd of the distances at speeds of 10, 20, and 60 km/hr each. Find his average speed."
+  },
+  "AT37Q06": {
+    "stem": "If there are two red and blue dice. Find the probability when the sum of the dice is a prime number, where the number on red is more than blue."
+  },
+  "AT30E06": {
+    "stem": "Which conjunction can fill in the following sentence? He had a severe tooth pain ___ he visited a doctor."
+  },
+  "AT30E07": {
+    "stem": "Which adverb can be filled in the following sentence? He appeared ___ excited to see his mother."
+  },
+  "AT30E08": {
+    "stem": "Fill in the blank with the most appropriate word. A ___ of singers."
+  },
+  "AT30E09": {
+    "stem": "Fill in the blank to make the sentence grammatically and contextually correct. The world ___ a better place to live."
+  },
+  "AT30E11": {
+    "stem": "Fill in the blank with the appropriate word. He apologized ___ for the delay."
+  },
+  "AT30E12": {
+    "stem": "Fill in the blank with the appropriate phrase. A ship was ___ in the harbor during the storm."
+  },
+  "AT31E12": {
+    "stem": "Fate smiles ___ those who untiringly grapple with the stark realities of life."
+  },
+  "AT31E13": {
+    "stem": "The miser gazed ___ at the pile of gold coins in front of him."
+  },
+  "AT30L41": {
+    "stem": "Find the missing term in the series: A15, B10, ___, D3."
+  },
+  "AT31L30": {
+    "stem": "In this series, you will be looking at both the letter pattern and the number pattern. Fill the blank in the middle of the series or the end of the series. Series: SCD, TEF, UGH, ___, WKL."
+  },
+  "AT32E13": {
+    "stem": "Arrange the words in the correct order to form a grammatically sound sentence: (a) went (b) to (c) the (d) library (e) I (f) yesterday.",
+    "options": [
+      "(A) e, a, b, c, d, f",
+      "(B) a, b, c, d, e, f",
+      "(C) f, e, d, c, b, a",
+      "(D) c, a, e, f, d, b"
+    ],
+    "answer": 0,
+    "explanation": "e, a, b, c, d, f gives “I went to the library yesterday.” The other orders are not grammatically sound."
+  },
+  "AT32E22": {
+    "stem": "Situation: There is an increasing trend of teenage substance abuse in a community. Which of the following is the least appropriate course of action?",
+    "answer": 2,
+    "explanation": "Random drug tests for all teenagers are invasive, raise ethical and legal concerns, and are not the most appropriate standalone course of action. Stricter laws, awareness programmes and rehabilitation centres address deterrence, prevention and support respectively."
+  },
+  "AT32E27": {
+    "stem": "Six friends — Alice, Bob, Carol, David, Eve, and Frank — are sitting in a row facing south. Each has a different favorite subject: History, Math, English, Science, Geography, and Art. They also have different pets: Dog, Cat, Rabbit, Parrot, Turtle, and Goldfish. The information: (1) Alice, who likes Science, is at one of the ends. (2) Frank sits third to the left of Alice. (3) Bob, who likes History, is not at any end. (4) The Geography-lover sits second to the right of Carol. (5) Eve, who has a Rabbit, is at one of the ends. (6) David is sitting between Eve and Alice. (7) The Math-lover is sitting next to the person with a Goldfish. (8) Carol, who likes English, is not sitting next to Bob. (9) The person with a Cat sits immediately right of the Math-lover. (Remember: facing south, “right” is our left.) Based on the given information, who likes Math, and what is their pet?"
+  },
+  "AT31L29": {
+    "stem": "Statements: I. All Actors are Musicians. II. No Musician is a Singer. III. Some Singers are Dancers. IV. Some Dancers are Musicians. Conclusions: I. Some Actors are Singers. II. Some Dancers are Actors. III. No Actor is a Singer. Which of the following conclusions follow?",
+    "options": [
+      "(A) Only I follows",
+      "(B) Only II follows",
+      "(C) Either I or III follows",
+      "(D) Neither I nor II follows"
+    ],
+    "answer": 2,
+    "explanation": "Statements I and II imply that no Actor is a Singer, so Conclusion III follows. Conclusions I and III are contradictory, so either I or III follows; Conclusion II does not follow. Hence option C."
+  },
+  "AT34Q32": {
+    "stem": "Find √(4^(6x²) · 25^(y/2) · 9 · z⁴).",
+    "options": [
+      "(A) 4^(3x²) · 5^y · 3z⁴",
+      "(B) 4^(3x²) · 5^(y/2) · 9z²",
+      "(C) 4^(6x) · 25^(y/4) · 9z²",
+      "(D) 4^(3x²) · 5^(y/2) · 3z²"
+    ],
+    "answer": 3,
+    "explanation": "√(4^(6x²)) = 4^(3x²), √(25^(y/2)) = 5^(y/2), √9 = 3, and √(z⁴) = z². The product is 4^(3x²) · 5^(y/2) · 3z²."
+  },
+  "PY23Q45": {
+    "stem": "It is given that k^4 + 1/k^4 = 47 (where k > 0). Find the value of k^3 + 1/k^3.",
+    "explanation": "k⁴ + 1/k⁴ = 47 ⇒ (k² + 1/k²)² = 49 ⇒ k² + 1/k² = 7 ⇒ (k + 1/k)² = 9 ⇒ k + 1/k = 3. Then k³ + 1/k³ = 3³ − 3·3 = 18."
+  },
+  "PY23Q57": {
+    "stem": "Given that (a + 1)(b + 1) = 91, where a and b are positive integers greater than 0. Find the value of a + b.",
+    "explanation": "(a + 1)(b + 1) = 91. With a, b > 0, the factor pair is 7 × 13 (or 13 × 7), so {a, b} = {6, 12} and a + b = 18."
+  },
+  "AP112012": {
+    "stem": "Fill in the blanks with the most appropriate word from the options given. My boss let me _____ time off work."
+  },
+  "AP112068": {
+    "stem": "Identify the correct phrasal verb from the list given below in the given sentence: The team continued to slack off on their responsibilities, causing the manager to __________ on them."
+  },
+  "AP112014": {
+    "stem": "Fill in the blanks with the appropriate words. Seema got used ___________ on the right hand side as she had been living in the US for 5 years."
+  },
+  "AP112065": {
+    "stem": "Identify the figure of speech in the below-given sentence. I am feeling awfully good today."
+  },
+  "AP112066": {
+    "stem": "Select the antonym of Diffidence."
+  },
+  "AP112067": {
+    "stem": "Select the option which best captures the meaning of the compound word given below: Thoroughfare"
+  },
+  "AP112069": {
+    "stem": "Select the word with the correct spelling."
+  },
+  "AP112070": {
+    "stem": "Identify the origin/source of the given word below: Check"
+  },
+  "AP112071": {
+    "stem": "Which of the following statements are grammatically correct? A) Looking around the class, only a few hands were raised in response B) I was under the impression that the firm was being managed by the engineer from China C) Being the first born, she has always had a lot of responsibility on her shoulders"
+  },
+  "AP112072": {
+    "stem": "Choose the sentence in which the word ‘fall is incorrectly used. FALL"
+  },
+  "AP112073": {
+    "stem": "The MBA (1) is hardly a prerequisite for success, but it (2) certainly helps (3), and it has been getting more important (4) in recent years. Most (5) MBA programs equip their graduates to understand how (6) to deal with many of the important questions that their organizations will need to tackle (7) over time, and (8) that they will face in their careers. The above italicized numbered words will be correctly represented by the following parts of speech:"
+  },
+  "AP112074": {
+    "stem": "Four sentences are given below. These sentences, when rearranged in proper order, form a logical and meaningful paragraph. Rearrange the sentences and choose the correct order as the answer. A. One of the most prominent and romantic characters in the history of the Oriental world is Cyrus the Great. B. The territory over which Cyrus bore rule extended nearly three thousand miles from east to west, and fifteen hundred miles from north to south. C. He was the founder and organizer of the greatest empire the world has seen. D. Even with such a big empire, it is a matter of regret that so little is really known of the Persian hero, both in the matter of events and also of exact dates."
+  },
+  "AP112011": {
+    "stem": "Identify the source of the phrase given below. \"De Facto\""
+  },
+  "AP112039": {
+    "stem": "Three inferences are given based on the following statement. Decide which inferences are valid and accordingly choose the correct option. Following the directions of Delhi High Court, the ECI has now directed all the political parties not to use public funds or public place to carry out any activity that would amount to propagating the party symbol Statement I: Earlier all parties used to use public funds for propagating party symbols. Statement II: The directions of the ECI are binding on the political parties. Statement III: Propagating party symbol influences the voters."
+  },
+  "AP112040": {
+    "stem": "Statement: Over consumption of coke has been linked to many unpleasant side effects, including hair loss. Which of the following, if true, does the most to weaken the author’s claim?"
+  },
+  "AP112041": {
+    "stem": "In the question below, a statement is given, followed by two courses of action numbered I and II. A course of action is a practicable and feasible step or administrative decision for follow-up, improvement or further action concerning the problem, policy, etc. Based on the information in the statement, you have to assume everything in the statement to be true and decide which of the suggested courses of action logically follow(s). Situation: A multinational corporation is experiencing low employee engagement and high turnover rates among its senior executives. Option 1: Offer financial incentives and salary raises to senior executives to improve job satisfaction and retention. Option 2: Implement a comprehensive leadership development program to nurture and enhance the skills of senior executives."
+  },
+  "AP112042": {
+    "stem": "In the question below, a statement is given, followed by two courses of action numbered I and II. A course of action is a practicable and feasible step or administrative decision for follow-up, improvement or further action concerning the problem, policy, etc. Based on the information in the statement, you have to assume everything in the statement to be true and decide which of the suggested courses of action logically follow(s) to pursue. Statement: The crime rate in a city has increased drastically, causing fear and insecurity among residents. Course of Action I: Increase the presence of police patrols in high-crime areas and implement stricter law enforcement measures. Course of Action II: Launch community outreach programs and initiatives to promote crime prevention and create a sense of unity and responsibility among residents."
+  },
+  "AP112043": {
+    "stem": "In each of the following questions, a statement is followed by two courses of action. A course of action is taken for redressal, follow up, etc. Read the statement carefully and choose the correct answer accordingly. Statement: The residents of Anna colony are complaining about the menace caused by the excessive number of street dogs. Conclusion I: The city corporation should cull the street dogs. Conclusion II: The city corporation must neuter the street dogs and relocate them to animal shelters."
+  },
+  "AP112044": {
+    "stem": "A machine codes EAT as 100 and CAT as 60. Which of the following words will be coded as 40320?"
+  },
+  "AP112045": {
+    "stem": "In a certain coded language \"PHYSICS\" is written as \"OIXTHDR\" and \"HORSE\" is written as \"GPQTD\". How will \"SNIPE\" be written in this coded language."
+  },
+  "AP112046": {
+    "stem": "Pointing to a photograph, Monica(female) said ‘The man in the photograph is the only son of my father’s only brother’s daughter’. How is Monica related to the person in the photograph?"
+  },
+  "AP112050": {
+    "stem": "Which of the following options follow the same rule as the terms given below: HD, RI, TJ, ?"
+  },
+  "AP112051": {
+    "stem": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. SB, UZ, WX, ?"
+  },
+  "AP112052": {
+    "stem": "In each of the following questions, find the odd word/letters/number pair from the given alternatives."
+  },
+  "AP112053": {
+    "stem": "In the question two statements are given, followed by two conclusions, I and II. You have to consider the statements to be true even if it seems to be at variance from commonly known facts. You have to decide which of the given conclusions, if any, follows from the given statements. Statement 1:All Circles are Rectangles Statement 2:No Circle is Triangle Conclusion I:Some Rectangles being Triangles is a Possibility Conclusion II:All Triangles are Rectangles"
+  },
+  "AP112054": {
+    "stem": "It has been 25 days since Sofu first met her friend, Kitto. Kitto had promised to meet her today, but when Sofu called, he said they could only meet on a Wednesday, 10 days from now. On which day of the week did they first meet?"
+  },
+  "AP112055": {
+    "stem": "Question: In a village, there are three types of people: Knights, Knaves, and Jokers. Knights always tell the truth, Knaves always lie, and Jokers can either tell the truth or lie. You encounter three villagers, A, B, and C. Each of them belongs to one of the three types. They make the following statements: A: \"B is a Knight.\" B: \"C is a Knave.\" C: \"A and B are of the same type.\" Determine the types of A, B, and C."
+  },
+  "AP112056": {
+    "stem": "At what time, between 3 and 4 o'clock, will the hands of a clock be together?"
+  },
+  "AP112057": {
+    "stem": "Find the time shown by the clock if the hour hand is between 8 and 9 and the minute hand is pointing in the exact opposite direction of the hour hand."
+  },
+  "AP112118": {
+    "stem": "In the following question, two statements numbered I and II are given. There may be cause and effect relationship between the two statements. These two statements may be the effect of the same cause or independent causes. These statements may be independent causes without having any relationship. I. The country has seen no major breakthrough in medical research in the past few years. II. The government, two years back, had banned patents and royalties on medicines."
+  },
+  "AP112022": {
+    "stem": "The sum of all natural numbers less than 201 which are divisible by either 5 or 6 but not by both is?"
+  },
+  "AP112023": {
+    "stem": "In a college consisting of 200 students, 112 students took the Maths Olympiad, 160 students took the Physics Olympiad and 128 students took the Chemistry Olympiad. If each student in the college takes at least one of the three exams, what is the minimum number of students who took all the three exams?"
+  },
+  "AP112024": {
+    "stem": "If the radius and height of a solid cone are increased by 10% and 20% respectively. By what percentage the volume of the cone is increased?"
+  },
+  "AP112025": {
+    "stem": "The area of a circle is 616 m². A rectangle has length equal to the circle's diameter and width equal to the circle's radius. What is the area of the rectangle?",
+    "explanation": "Circle area = 616 m² ⇒ r = 14 m. The rectangle is 28 m × 14 m, so its area is 392 m².",
+    "options": [
+      "(A) 784 m²",
+      "(B) 196 m²",
+      "(C) 392 m²",
+      "(D) Cannot be determined"
+    ]
+  },
+  "AP112026": {
+    "stem": "In the given diagram, ABCD is a square of area 300 sq. cm. If triangle ABE is an equilateral triangle. what is the radius of the circle shown in the figure ?"
+  },
+  "AP112104": {
+    "stem": "If 'DANGER' is written as 'RDEAGN' in a certain code, then how would 'PARALLEL' be written in that code?"
+  },
+  "AP112105": {
+    "stem": "Rohit is the son of Rajesh’s father’s brother’s. How is Rohit related to Rajesh?"
+  },
+  "AP112106": {
+    "stem": "Pointing to a photograph, Mukesh said, ‘This man’s father is the father in law of my sister’s husband’s mother in law. How is the man in the photograph related to Mukesh?"
+  },
+  "AP112107": {
+    "stem": "At what time, between 4 and 5 o'clock, will the minute and hour hands be together?"
+  },
+  "AP112108": {
+    "stem": "If 1st July, 1977 was a Friday, then 1st July 1970 was a",
+    "explanation": "From 1 July 1970 to 1 July 1977 there are 7 years including two leap days (1972 and 1976), so the shift is 7 × 365 + 2 = 2557 days ≡ 2 days. If 1 July 1977 was Friday, 1 July 1970 was Wednesday."
+  },
+  "AP112109": {
+    "stem": "A watch gains 7 seconds in 4 minutes and is correctly set at 10:00 AM. What time will it show at 11:00 PM on the same day?"
+  },
+  "AT33L39": {
+    "stem": "Find the missing code: L1#1O2∼2, J2#2Q3∼3, ___, F4#4U5∼5, D5#5W6∼6"
+  },
+  "AT31E14": {
+    "stem": "Choose the pair that best expresses the same relationship as: DIVA : OPERA"
+  },
+  "AT31E15": {
+    "stem": "Choose the pair that best expresses the same relationship as: GRAIN : SALT"
+  },
+  "PY22Q51": {
+    "stem": "The area of a circle is 616 m². A rectangle has length equal to the circle's diameter and width equal to the circle's radius. What is the area of the rectangle?",
+    "explanation": "Circle area = 616 m² ⇒ πr² = 616 ⇒ r² = 196 ⇒ r = 14 m. The rectangle is 28 m × 14 m, so its area is 392 m².",
+    "options": [
+      "(A) 784 m²",
+      "(B) 196 m²",
+      "(C) 392 m²",
+      "(D) Cannot be determined"
+    ]
+  },
+  "PY22Q57": {
+    "stem": "How many real number solutions does the equation x² + 1 = 0 have?",
+    "explanation": "x² + 1 = 0 has no real roots because x² = −1 is impossible for real x. Hence the number of real solutions is 0."
+  },
+  "PY24Q41": {
+    "stem": "If N = a × b, where a and b are distinct prime numbers, then what is the number of factors of N³ / b²?",
+    "explanation": "N³ / b² = (a³b³)/b² = a³b. The number of factors is (3 + 1)(1 + 1) = 8."
+  },
+  "PY24E13": {
+    "stem": "Choose the sentence in which the word ‘fall’ is incorrectly used."
+  },
+  "AP14490": {
+    "stem": "The angle between the long and short hands of a clock is represented by P. Find [P at 6:00 + P at 18:00] / P at 12:00.",
+    "explanation": "At 12:00 the hands coincide, so P = 0. The required expression has P at 12:00 in the denominator, so it is undefined. Hence option D."
+  },
+  "AP112114": {
+    "stem": "A statement is given followed by two assumptions numbered I and II. Decide which of the assumptions follow from the statement. Statement: After the Reserve Bank of India’s adoption of a flexible inflation-targeting framework from August 2016, the rules of monetary policy have changed in India, with the central bank becoming even more focused on anchoring inflation and inflation expectations than ever before. Assumptions: I. There was a perceived need or rationale for the RBI to shift its monetary policy framework in 2016, suggesting that the previous rules may have been inadequate. II. Monetary policy can be adjusted and adapted to changing economic conditions and goals, such as inflation targeting."
+  },
+  "AP112115": {
+    "stem": "Effect: At least twenty school children were seriously injured while going for a school picnic during the weekend. Which of the following can be a probable cause of the above effect?"
+  },
+  "PY24L33": {
+    "stem": "An operator ⋆ is defined by a ⋆ b = a^b. Given 2 ⋆ 5 = 32, what is the value of 4 ⋆ (1/2)?",
+    "explanation": "4^(1/2) = √4 = 2, so option C."
+  },
+  "AP112112": {
+    "stem": "An operator ⋆ is defined by a ⋆ b = a^b. Given 2 ⋆ 5 = 32, what is the value of 4 ⋆ (1/2)?",
+    "explanation": "4^(1/2) = √4 = 2, so option C."
+  },
+  "AT31E02": {
+    "stem": "Idiom: To make a clean breast of it"
+  },
+  "AT33L40": {
+    "stem": "A introduces B: “She is the wife of the grandson of the father of my father.” What is B’s relation to A?"
+  },
+  "AT33L53": {
+    "stem": "Which among the following regions represent the graduate politicians but not the members of Parliament?"
+  },
+  "AT34L53": {
+    "stem": "Which among the following regions represent the graduate politicians but not the members of Parliament?"
+  },
+  "AP14504": {
+    "stem": "If the geometric mean between a and b is (a^(n+1) + b^(n+1)) / (a^n + b^n), then the value of n is:"
+  },
+  "AP14521": {
+    "stem": "If log X = log 4.8 − log 1.6 and log Y = log 4.6 − log 2.3, then find (X + Y)."
+  },
+  "AP14463": {
+    "stem": "If log (1 + xz) = 2A and x, y and z are three consecutive numbers, find A."
+  },
+  "AP14496": {
+    "stem": "The mean of 50 values was 62. Later on, it was discovered that two values were misread as 75 and 7 instead of 57 and 70. The correct mean is:"
+  },
+  "AT32E56": {
+    "stem": "If 3^(x−y) = 27 and 3^(x+y) = 243, find the value of x."
+  }
+}

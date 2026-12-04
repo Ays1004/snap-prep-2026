@@ -756,6 +756,8 @@ function renderMaterial(prefix){
 }
 
 let mockStatusFilter = 'all';
+let resultFilter = 'all';
+let resultFilterId = null;
 
 function mockCard(n){
   const meta=mockMeta(n);
@@ -1259,11 +1261,38 @@ function renderResult(id){
   if(!r){
     view.innerHTML=`<div class="empty">Result not found. <a href="#/history">Open Progress</a> or <a href="#/mocks">take a mock</a>.</div>`; return;
   }
-  const rows=(r.rows||[]).map(row=>{
+  if(resultFilterId!==r.id){ resultFilter='all'; resultFilterId=r.id; }
+  const rows=(r.rows||[]).map((row,idx)=>{
     const q=BY_ID.get(row.id);
-    return q?{q:q,a:row.a,ok:row.ok}:null;
+    return q?{q:q,a:row.a,ok:row.ok,no:idx+1}:null;
   }).filter(Boolean);
   const removedRows=(r.rows||[]).length-rows.length;
+  const flaggedIds=new Set(Array.isArray(r.flagged)?r.flagged:[]);
+  const answeredRows=rows.filter(row=>row.a!==undefined);
+  const filterCounts={
+    all: rows.length,
+    attempted: answeredRows.length,
+    unattempted: rows.length-answeredRows.length,
+    correct: rows.filter(row=>row.ok).length,
+    incorrect: answeredRows.filter(row=>!row.ok).length,
+    flagged: rows.filter(row=>flaggedIds.has(row.q.id)).length
+  };
+  const resultFilters=[
+    {key:'all', label:'All'},
+    {key:'attempted', label:'Attempted'},
+    {key:'unattempted', label:'Unattempted'},
+    {key:'correct', label:'Correct'},
+    {key:'incorrect', label:'Incorrect'},
+    {key:'flagged', label:'Flagged'}
+  ];
+  const filteredRows=rows.filter(row=>{
+    if(resultFilter==='attempted') return row.a!==undefined;
+    if(resultFilter==='unattempted') return row.a===undefined;
+    if(resultFilter==='correct') return row.ok;
+    if(resultFilter==='incorrect') return row.a!==undefined && !row.ok;
+    if(resultFilter==='flagged') return flaggedIds.has(row.q.id);
+    return true;
+  });
   const sectionStats=Object.assign({},r.sectionStats||{});
   if(!Object.keys(sectionStats).length){
     rows.forEach(row=>{
@@ -1296,15 +1325,22 @@ function renderResult(id){
      <div class="bar-row"><div class="bar-label"><span>${esc(SECTION_LABEL[row.sec]||row.sec)}</span><b>${row.accuracy}%</b></div>
      <div class="progress-track"><div class="progress-fill" style="width:${row.accuracy}%"></div></div>
      <div class="bar-note">${row.agg.correct} correct · ${row.agg.wrong} wrong · ${row.agg.blank} blank</div></div>`).join('')}</div>`:''}
-   ${rows.length?`<h2>Review every question</h2>
-   ${rows.map((row,k)=>{const q=row.q; const ok=row.ok; const blank=row.a===undefined;
-     return `<div class="q-item"><div class="q-meta"><span class="q-id">Q${k+1} · ${q.id}</span><span>${esc(q.topic)}</span>${badge(q.difficulty)}<span class="badge ${ok?'official':'unverified'}">${blank?'blank':ok?'correct':'wrong'}</span></div>
+   ${rows.length?`<h2>Review every question <span class="badge">${filteredRows.length} of ${rows.length}</span></h2>
+   <div class="filters">
+     ${resultFilters.map(f=>`<button class="btn small ${resultFilter===f.key?'':'ghost'}" data-rfilter="${f.key}">${f.label} (${filterCounts[f.key]})</button>`).join('')}
+   </div>
+   ${filteredRows.length?filteredRows.map(row=>{const q=row.q; const ok=row.ok; const blank=row.a===undefined;
+     return `<div class="q-item"><div class="q-meta"><span class="q-id">Q${row.no} · ${q.id}</span><span>${esc(q.topic)}</span>${badge(q.difficulty)}<span class="badge ${ok?'official':'unverified'}">${blank?'blank':ok?'correct':'wrong'}</span>${flaggedIds.has(q.id)?'<span class="badge moderate">flagged</span>':''}</div>
       <div class="q-stem">${esc(q.stem)}</div>
       ${questionImage(q)}
       <ul class="opts">${q.options.map((o,i)=>`<li class="${i===q.answer?'correct':(i===row.a?'wrong':'')}">${esc(o)}${optionImage(q,i)}</li>`).join('')}</ul>
       <div class="answer-box"><b>Answer: ${esc(q.options[q.answer]||'unavailable')}</b> — ${esc(q.explanation)}${q.shortcut?`<div class="shortcut">Shortcut: ${esc(q.shortcut)}</div>`:''}</div>
-     </div>`;}).join('')}`
+     </div>`;}).join(''):'<div class="empty">No questions match this filter.</div>'}`
    :`<div class="alert" style="margin-top:20px"><b>${removedRows?'No questions available for review.':'No detailed review for this attempt.'}</b> ${removedRows?'All questions in this attempt were removed from the runtime bank.':'It was stored by an older version of the portal. Future attempts will keep the full question review.'}</div>`}`;
+  view.querySelectorAll('[data-rfilter]').forEach(b=>b.addEventListener('click',()=>{
+    resultFilter=b.dataset.rfilter;
+    renderResult(r.id);
+  }));
   bindGo();
   document.getElementById('again').addEventListener('click',()=>{
     const match=(r.label||'').match(/^Mock\s+(\d+)/);
